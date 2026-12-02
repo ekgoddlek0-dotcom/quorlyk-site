@@ -386,16 +386,16 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
   border-left: 3px solid var(--acc); border-radius: var(--r-s); background: color-mix(in srgb, var(--acc) 4%, var(--surface)); }
 .hub-pick ul { list-style: none; margin: 10px 0 0; padding: 0; }
 .hub-pick li + li { border-top: 1px solid var(--line); }
-.hub-pick a { display: block; padding: 10px 0; font-weight: 700; text-decoration: none; line-height: 1.45; }
+.hub-pick a { display: block; padding: 10px 0; font-weight: 700; text-decoration: none; line-height: 1.45; color: var(--ink); }
 .hub-pick a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--acc); }
 .hub-pick small { display: block; margin-top: 3px; font-weight: 400; font-size: 13px; color: var(--muted); }
 .hub-list { list-style: none; margin: 0; padding: 0; }
 .hub-list li { border-bottom: 1px solid var(--line); }
-.hub-list a { display: block; padding: 13px 0; font-weight: 700; text-decoration: none; line-height: 1.45; }
+.hub-list a { display: block; padding: 13px 0; font-weight: 700; text-decoration: none; line-height: 1.45; color: var(--ink); }
 .hub-list a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--acc); }
 .hub-list small { display: block; margin-top: 4px; font-weight: 400; font-size: 13.5px; line-height: 1.6; color: var(--muted); }
 .hub-more { margin: 12px 0 0; font-size: 14.5px; }
-.hub-more a { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; text-decoration: none; }
+.hub-more a { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; text-decoration: none; color: var(--ink); }
 .hub-sub { margin: 34px 0 0; padding: 22px 20px; border: 1px solid color-mix(in srgb, var(--acc) 20%, var(--line));
   border-radius: var(--r); background: color-mix(in srgb, var(--acc) 5%, var(--surface)); }
 .hub-sub p { margin: 0 0 12px; font-size: 15px; color: var(--ink-2); }

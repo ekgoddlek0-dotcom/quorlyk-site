@@ -22,5 +22,7 @@
     <a class="chans-a" href="{{ ch.shop.url }}{{ utm }}" data-ch="shop" rel="noopener"><i class="ph ph-shopping-bag"></i><b>{{ ch.shop.name }}</b><small>{{ ch.shop.handle }}</small></a>
     {%- endif %}
   </div>
+  {%- unless page.url == "/hub/" %}
   <p class="chans-f"><a href="{{ '/hub/' | relative_url }}">채널·링크 한 장에 보기<i class="ph ph-arrow-right"></i></a></p>
+  {%- endunless %}
 </aside>
