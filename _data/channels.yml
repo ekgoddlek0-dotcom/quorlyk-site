@@ -2,7 +2,8 @@
 # 글 하단·허브(/hub/)·바닥글이 모두 이 파일만 본다. 주소나 아이디가 바뀌면 여기만 고치면 된다.
 # 확인 근거: 2026-12-02 quorlyk-hub 화면(윤민호님 PC가 2시간마다 갱신) + quorlyk-business 코드(블로그공장.py CHANNELS·링크페이지.py).
 # 인스타그램: '오늘의 장면' 실제 계정 @riankim__로 2026-12-02 윤민호님 확정(그 전에는 tuna_saury/rian__이 섞여 있었다).
-# ⚠ 틱톡·스레드는 허브 화면에 걸려 있던 tuna_saury 주소 그대로 둔다(틱톡 핸들은 @tunasaury — 인스타와 다른 계정).
+# 스레드: 2026-12-02 윤민호님이 인스타와 동일한 @riankim__로 확정(그 전에는 tuna_saury).
+# ⚠ 틱톡은 허브 화면에 걸려 있던 tuna_saury 주소 그대로 둔다(틱톡 핸들은 @tunasaury — 인스타·스레드와 다른 계정).
 hub: "https://quorlyk.com/hub/"
 
 youtube:
@@ -19,8 +20,8 @@ tiktok:
   url: "https://www.tiktok.com/@tunasaury"
 threads:
   name: "스레드"
-  handle: "@tuna_saury"
-  url: "https://www.threads.com/@tuna_saury"
+  handle: "@riankim__"
+  url: "https://www.threads.com/@riankim__"
 blog:
   name: "네이버 블로그"
   handle: "quorlyk"
