@@ -57,7 +57,7 @@ layout: default
     {% assign money_fill = site.posts | where: "category", "money" | where_exp: "p", "p.url != page.url" %}
     <section class="related" aria-label="함께 보면 좋은 글">
       <h2>함께 보면 좋은 글</h2>
-      <div class="grid">{% for p in rel limit: 3 %}{% include card.html post=p %}{% endfor %}{% assign left = 4 | minus: rel.size %}{% if left > 0 %}{% for p in money_fill limit: left %}{% include card.html post=p %}{% endfor %}{% endif %}</div>
+      <div class="grid">{% for p in rel limit: 4 %}{% include card.html post=p %}{% endfor %}{% assign left = 4 | minus: rel.size %}{% if left > 0 %}{% for p in money_fill limit: left %}{% include card.html post=p %}{% endfor %}{% endif %}</div>
     </section>
 
     {% include channels.html %}
