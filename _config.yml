@@ -23,9 +23,9 @@ social:
 email: "quorlyk@daum.net"
 
 # 측정 (2026-11-26) — 값이 비어 있으면 _includes/analytics.html이 아무것도 넣지 않는다.
-# GA4 측정 ID를 여기에 넣으면 모든 페이지에 gtag가 들어간다. 예: google_analytics: "G-AB12CD34EF"
+# GA4 속성 → 데이터 스트림 → 설치 안내의 Google 태그 ID를 넣으면 모든 페이지에 태그가 들어간다. 예: google_analytics: "G-AB12CD34EF"
 # 넣은 뒤에는 /privacy/ 2항(통계 쿠키)이 함께 바뀌는지 화면에서 확인할 것.
-google_analytics: "G-8BTWKLSGW8"
+google_analytics: "G-K56ZQ1C8KJ"
 # Search Console 'HTML 태그' 방식 인증 코드(content="..." 안의 값). 넣으면 <meta>가 들어간다.
 google_site_verification: "lecy4gTFT8jAiQF5vT47pTFt0xzuiSDN1Tu-1-ytrbc"
 
