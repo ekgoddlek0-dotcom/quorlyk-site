@@ -28,6 +28,10 @@ email: "quorlyk@daum.net"
 google_analytics: "G-K56ZQ1C8KJ"
 # Search Console 'HTML 태그' 방식 인증 코드(content="..." 안의 값). 넣으면 <meta>가 들어간다.
 google_site_verification: "lecy4gTFT8jAiQF5vT47pTFt0xzuiSDN1Tu-1-ytrbc"
+# 애드센스 광고 단위 (2026-12-02) — 지금은 스크립트만 있고 광고 단위가 0개다.
+# 애드센스 > 광고 > 광고 단위별 > 디스플레이 광고에서 하나 만들고 'data-ad-slot' 숫자만 아래에 넣으면
+# 모든 글의 본문 위·본문 끝에 자동으로 들어간다(_includes/adslot.html). 승인 뒤 자동 광고를 켜도 된다.
+adsense_slot: ""
 
 # 전환 동선 링크 (2026-11-26 실제 응답 확인한 주소만. 바뀌면 여기만 고치면 글·바닥글·문의에 모두 반영)
 newsletter_name: "쿼릭 생활정보"

@@ -1,0 +1,35 @@
+# 쿼릭 채널 주소 한 곳 (2026-12-02)
+# 글 하단·허브(/hub/)·바닥글이 모두 이 파일만 본다. 주소나 아이디가 바뀌면 여기만 고치면 된다.
+# 확인 근거: 2026-12-02 quorlyk-hub 화면(윤민호님 PC가 2시간마다 갱신) + quorlyk-business 코드(블로그공장.py CHANNELS·링크페이지.py).
+# ⚠ 아직 확정하지 못한 것: '오늘의 장면' 인스타·틱톡 핸들. 코드에는 moveworksai 브랜드가 riankim__(블로그공장.py)·rian__(링크페이지.py)로
+#   갈리고, 허브 화면은 tuna_saury를 쓴다. 아래는 허브 화면에 실제로 걸려 있던 주소만 넣었다 — 확정되면 이 파일에서 바꾼다.
+hub: "https://quorlyk.com/hub/"
+
+youtube:
+  name: "유튜브"
+  handle: "1분극장"
+  url: "https://www.youtube.com/channel/UCIPPJyjADY1U_M1wbyjJrBw"
+instagram:
+  name: "인스타그램"
+  handle: "@tuna_saury"
+  url: "https://www.instagram.com/tuna_saury/"
+tiktok:
+  name: "틱톡"
+  handle: "@tunasaury"
+  url: "https://www.tiktok.com/@tunasaury"
+threads:
+  name: "스레드"
+  handle: "@tuna_saury"
+  url: "https://www.threads.com/@tuna_saury"
+blog:
+  name: "네이버 블로그"
+  handle: "quorlyk"
+  url: "https://blog.naver.com/quorlyk"
+clip:
+  name: "네이버 클립"
+  handle: "@quorlyk"
+  url: "https://clip.naver.com/@quorlyk"
+shop:
+  name: "쇼핑 링크 모음"
+  handle: "번호로 찾기"
+  url: "https://link.inpock.co.kr/sallaemallae___"

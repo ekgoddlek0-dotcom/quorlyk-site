@@ -1,0 +1,26 @@
+{%- comment -%}
+채널 연결 블록 (2026-12-02)
+· 글과 허브에서 우리 채널로 나가는 유일한 통로. 주소는 _data/channels.yml에서만 온다.
+· 모든 링크에 UTM을 붙여 GA4에서 '어느 글에서 어느 채널로 나갔는지'가 잡히게 한다.
+  include: source(기본 quorlyk) · medium(기본 site) · content(기본 page.slug) · compact(작게 쓸 때 true)
+{%- endcomment -%}
+{%- assign ch = site.data.channels -%}
+{%- assign src = include.source | default: "quorlyk" -%}
+{%- assign med = include.medium | default: "site" -%}
+{%- assign cnt = include.content | default: page.slug | default: "" -%}
+{%- assign utm = "?utm_source=" | append: src | append: "&amp;utm_medium=" | append: med | append: "&amp;utm_campaign=cross&amp;utm_content=" | append: cnt -%}
+<aside class="chans{% if include.compact %} chans-sm{% endif %}" aria-label="다른 채널에서 보기">
+  <p class="chans-h"><span class="label">다른 채널에서도</span> 영상·짧은 글은 채널에서 먼저 올라옵니다</p>
+  <div class="chans-g">
+    <a class="chans-a" href="{{ ch.youtube.url }}{{ utm }}" data-ch="youtube" rel="noopener"><i class="ph ph-youtube-logo"></i><b>{{ ch.youtube.name }}</b><small>{{ ch.youtube.handle }}</small></a>
+    <a class="chans-a" href="{{ ch.instagram.url }}{{ utm }}" data-ch="instagram" rel="noopener"><i class="ph ph-instagram-logo"></i><b>{{ ch.instagram.name }}</b><small>{{ ch.instagram.handle }}</small></a>
+    <a class="chans-a" href="{{ ch.tiktok.url }}{{ utm }}" data-ch="tiktok" rel="noopener"><i class="ph ph-tiktok-logo"></i><b>{{ ch.tiktok.name }}</b><small>{{ ch.tiktok.handle }}</small></a>
+    <a class="chans-a" href="{{ ch.threads.url }}{{ utm }}" data-ch="threads" rel="noopener"><i class="ph ph-threads-logo"></i><b>{{ ch.threads.name }}</b><small>{{ ch.threads.handle }}</small></a>
+    <a class="chans-a" href="{{ ch.blog.url }}{{ utm }}" data-ch="naverblog" rel="noopener"><i class="ph ph-pencil-simple-line"></i><b>{{ ch.blog.name }}</b><small>{{ ch.blog.handle }}</small></a>
+    <a class="chans-a" href="{{ ch.clip.url }}{{ utm }}" data-ch="naverclip" rel="noopener"><i class="ph ph-film-strip"></i><b>{{ ch.clip.name }}</b><small>{{ ch.clip.handle }}</small></a>
+    {%- if include.shop %}
+    <a class="chans-a" href="{{ ch.shop.url }}{{ utm }}" data-ch="shop" rel="noopener"><i class="ph ph-shopping-bag"></i><b>{{ ch.shop.name }}</b><small>{{ ch.shop.handle }}</small></a>
+    {%- endif %}
+  </div>
+  <p class="chans-f"><a href="{{ '/hub/' | relative_url }}">채널·링크 한 장에 보기<i class="ph ph-arrow-right"></i></a></p>
+</aside>

@@ -1,0 +1,33 @@
+---
+layout: null
+permalink: /api/posts.json
+sitemap: false
+---
+{%- comment -%}
+쿼릭 글 목록 JSON (2026-12-02)
+· 윤민호님 PC의 블로그공장.py·sns공장.py가 이 주소를 읽어, 글 주제와 가장 맞는 quorlyk.com 글을 찾아 링크한다.
+· Jekyll이 배포할 때마다 다시 만들므로 글을 올리면 저절로 최신이 된다. 손으로 고치지 말 것.
+· 필드: title · url(절대) · category · cat · date · summary · words(제목 낱말) · sources(출처 수)
+{%- endcomment -%}
+{
+  "site": "{{ site.url }}",
+  "generated": "{{ site.time | date_to_xmlschema }}",
+  "count": {{ site.posts.size }},
+  "posts": [
+{%- for p in site.posts %}
+    {
+      "title": {{ p.title | jsonify }},
+      "url": "{{ site.url }}{{ p.url }}",
+      "slug": {{ p.slug | jsonify }},
+      "category": {{ p.category | jsonify }},
+      "cat": {{ site.data.cats[p.category].name | jsonify }},
+      "date": "{{ p.date | date: '%Y-%m-%d' }}",
+      "summary": {{ p.summary | default: "" | jsonify }},
+      "description": {{ p.description | default: "" | jsonify }},
+      "words": {{ p.title | split: " " | jsonify }},
+      "tags": {% if p.tags %}{{ p.tags | jsonify }}{% else %}[]{% endif %},
+      "sources": {{ p.sources | size }}
+    }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+  ]
+}

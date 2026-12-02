@@ -46,11 +46,19 @@
     <p class="foot-links">
       <a href="{{ '/about/' | relative_url }}">소개</a>
       <a href="{{ '/archive/' | relative_url }}">모든 글</a>
+      <a href="{{ '/hub/' | relative_url }}">채널·링크</a>
       <a href="{{ '/editorial/' | relative_url }}">편집 원칙</a>
       <a href="{{ '/contact/' | relative_url }}">문의</a>
       <a href="{{ '/privacy/' | relative_url }}">개인정보처리방침</a>
       <a href="{{ '/terms/' | relative_url }}">이용약관</a>
-      <a href="{{ site.newsletter_url | default: 'https://quorlyk.substack.com/subscribe' }}" rel="noopener">{{ site.newsletter_name | default: '쿼릭 생활정보' }} 뉴스레터 구독</a>
+      <a href="{{ site.newsletter_url | default: 'https://quorlyk.substack.com/subscribe' }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">{{ site.newsletter_name | default: '쿼릭 생활정보' }} 뉴스레터 구독</a>
+    </p>
+    <p class="foot-chans">
+      <a href="{{ site.data.channels.youtube.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">유튜브</a>
+      <a href="{{ site.data.channels.instagram.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">인스타그램</a>
+      <a href="{{ site.data.channels.tiktok.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">틱톡</a>
+      <a href="{{ site.data.channels.threads.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">스레드</a>
+      <a href="{{ site.data.channels.blog.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">네이버 블로그</a>
     </p>
     <p class="foot-copy">© {{ site.time | date: '%Y' }} 쿼릭</p>
   </div>
@@ -84,5 +92,19 @@
   new IntersectionObserver(function (e) { top.classList.toggle('show', e[0].boundingClientRect.top < 0); }).observe(sentinel);
 })();
 </script>
+{% if site.google_analytics != "" %}
+<script>
+{% comment %}나가는 클릭 측정 (2026-12-02): 어느 글에서 어느 채널(밖)로 나갔는지 GA4 이벤트로 남긴다. {% endcomment %}
+(function () {
+  if (typeof gtag !== 'function') return;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var label = a.getAttribute('data-ch') || '';
+    gtag('event', 'outbound_click', { link_domain: a.hostname, link_url: a.href, channel: label, from_page: location.pathname });
+  }, true);
+})();
+</script>
+{% endif %}
 </body>
 </html>

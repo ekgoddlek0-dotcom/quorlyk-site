@@ -1,0 +1,79 @@
+---
+layout: page
+title: "쿼릭 한 장 — 돈 되는 정리와 채널"
+description: "지원금·환급·세금 정리와 영상·SNS 채널을 한 장에 모았습니다."
+permalink: /hub/
+noindex: true
+---
+{%- comment -%}
+통합 허브 (2026-12-02) — 인스타·틱톡 프로필 링크로 걸어 두는 한 장.
+· 영상·짧은 글에서 온 사람을 quorlyk.com의 긴 정리(애드센스가 붙는 글)로 넘기는 것이 이 페이지의 일이다.
+· ?c=money / ?c=travel / ?c=life 또는 ?k=키워드로 들어오면 /api/posts.json에서 그 주제 글을 골라 맨 위에 보여 준다.
+· 광고는 넣지 않는다(탐색 목적 화면 — 애드센스 정책).
+{%- endcomment -%}
+{%- assign money = site.posts | where: "category", "money" -%}
+{%- assign travel = site.posts | where: "category", "travel" -%}
+
+<p class="hub-lede"><b>영상·짧은 글에서 보셨다면, 전체 정리는 여기 있습니다.</b> 금액·기간·신청처를 공공기관 자료로 확인해 글로 정리하고, 글마다 확인 날짜와 출처를 적습니다.</p>
+
+<div id="hub-pick" class="hub-pick" hidden>
+  <p class="label" id="hub-pick-h">지금 보시는 내용의 전체 정리</p>
+  <ul id="hub-pick-list"></ul>
+</div>
+
+<h2>받을 수 있는 돈 — 먼저 볼 정리</h2>
+<ul class="hub-list">
+  {%- for p in money limit: 6 %}
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary | truncate: 70 }}</small></a></li>
+  {%- endfor %}
+</ul>
+<p class="hub-more"><a href="{{ '/category/money/' | relative_url }}">돈·지원금 글 전체 {{ money.size }}편<i class="ph ph-arrow-right"></i></a></p>
+
+<h2>여행·나들이</h2>
+<ul class="hub-list">
+  {%- for p in travel limit: 4 %}
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary | truncate: 70 }}</small></a></li>
+  {%- endfor %}
+</ul>
+<p class="hub-more"><a href="{{ '/archive/' | relative_url }}">모든 글 {{ site.posts.size }}편 보기<i class="ph ph-arrow-right"></i></a></p>
+
+{% include channels.html source="hub" medium="hub" content="hub" shop=true %}
+
+{% if site.newsletter_url %}
+<div class="hub-sub">
+  <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
+  <p><b>매주 토요일, 그 주에 바뀐 돈·생활 정보만.</b> 지원금·세금·대출에서 실제로 달라진 것만 골라 보냅니다.</p>
+  <a class="btn btn-primary" href="{{ site.newsletter_url }}?utm_source=hub&amp;utm_medium=hub&amp;utm_campaign=cross" rel="noopener">무료로 구독하기<i class="ph ph-arrow-right"></i></a>
+</div>
+{% endif %}
+
+<p class="hub-fine">쿼릭은 지원금·세금·연금 같은 돈 정보와 생활 절차를 공공기관 자료로 확인해 정리합니다. 이 페이지의 글은 일반 정보이며 개인별 세무·법률 상담이 아닙니다. <a href="{{ '/about/' | relative_url }}">소개</a> · <a href="{{ '/editorial/' | relative_url }}">편집 원칙</a></p>
+
+<script>
+(function () {
+  var box = document.getElementById('hub-pick');
+  if (!box || !window.fetch) return;
+  var q = new URLSearchParams(location.search);
+  var cat = q.get('c'), kw = (q.get('k') || '').trim();
+  if (!cat && !kw) return;
+  fetch('/api/posts.json').then(function (r) { return r.json(); }).then(function (d) {
+    var posts = d.posts || [];
+    var pick = cat ? posts.filter(function (p) { return p.category === cat; }) : [];
+    if (kw) {   // 글 제목·요약에 키워드가 들어간 글을 앞으로 (영상 제목에서 온 낱말)
+      var hit = posts.filter(function (p) { return (p.title + ' ' + (p.summary || '')).indexOf(kw) >= 0; });
+      pick = hit.concat(pick);
+    }
+    pick = pick.filter(function (p, i, a) { return a.indexOf(p) === i; }).slice(0, 3);
+    if (!pick.length) return;
+    var ul = document.getElementById('hub-pick-list');
+    pick.forEach(function (p) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = p.url + '?utm_source=hub&utm_medium=hub&utm_campaign=cross&utm_content=pick';
+      a.innerHTML = p.title + '<small>' + (p.cat || '') + ' · ' + (p.date || '') + '</small>';
+      li.appendChild(a); ul.appendChild(li);
+    });
+    document.getElementById('hub-pick-h').textContent = '지금 보시는 내용의 전체 정리';
+    box.hidden = false;
+  }).catch(function () {});
+})();
+</script>

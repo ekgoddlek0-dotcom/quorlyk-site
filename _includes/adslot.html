@@ -1,0 +1,15 @@
+{%- comment -%}
+광고 자리 (2026-12-02)
+· 애드센스 승인 전에는 아무것도 그리지 않는다(빈 광고 상자·정책 위험 없음).
+· _config.yml의 adsense_slot에 애드센스 화면 '광고 → 광고 단위별 → 디스플레이 광고'에서 만든 슬롯 숫자를 넣으면
+  그때부터 모든 글에 광고 단위가 들어간다. 지금은 스크립트만 있고 광고 단위가 하나도 없어서,
+  승인이 나도 자동 광고를 켜지 않으면 광고가 뜨지 않는다.
+· include에 slot="..." 을 주면 그 값이 우선한다(글 중간·글 끝에 다른 단위를 쓰고 싶을 때).
+{%- endcomment -%}
+{%- assign adslot = include.slot | default: site.adsense_slot | default: "" | strip -%}
+{%- if adslot != "" -%}
+<div class="adslot" aria-label="광고">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9658276374250425" data-ad-slot="{{ adslot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+{%- endif -%}
