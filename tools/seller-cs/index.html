@@ -1,0 +1,104 @@
+---
+layout: page
+title: "셀러 마진 계산기·CS 답변 문구 만들기"
+description: "스마트스토어·쿠팡 판매가와 원가, 배송비, 수수료율을 넣으면 수수료·부가세 참고액·순마진·마진율을 계산하고, 배송지연·교환·환불·품절·리뷰 감사 답변 문구를 만들어 주는 무료 체험 도구입니다."
+permalink: /tools/seller-cs/
+---
+{%- comment -%}
+12-05 셀러 CS 도구. 계산·문구는 assets/seller-cs.js 가 브라우저 안에서만 만든다(서버·AI 호출 없음).
+이 페이지에는 광고 자리를 넣지 않는다(애드센스 심사 중). 가짜 후기·이용자 수 문구 금지.
+{%- endcomment -%}
+<style>
+.scs-box { margin: 0 0 34px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: var(--r-s); }
+.scs-box h2 { margin-top: 0; }
+.scs-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 0 0 16px; }
+.scs-box label { display: grid; gap: 6px; font-size: 14.5px; font-weight: 600; color: var(--ink-2); }
+.scs-box input, .scs-box select, .scs-box textarea { width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line-2, var(--line)); border-radius: var(--r-s); }
+.scs-box textarea { min-height: 260px; line-height: 1.65; }
+.scs-box .scs-check { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+.scs-box .scs-check input { width: auto; min-height: 0; }
+.scs-note { font-size: 13.5px; color: var(--muted); margin: 6px 0 0; }
+.scs-out { margin: 18px 0 0; }
+.scs-out dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin: 0; font-size: 15.5px; }
+.scs-out dt { color: var(--muted); }
+.scs-out dd { margin: 0; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.scs-left { font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.scs-pay { margin: 0 0 34px; padding: 22px; border: 2px solid var(--acc, var(--ink)); border-radius: var(--r-s); background: var(--surface); }
+.scs-pay h2 { margin-top: 0; }
+</style>
+
+<p>스마트스토어·쿠팡에 상품을 올리기 전에 한 건 팔면 얼마가 남는지 계산하고, 자주 오는 고객 문의에 보낼 답변 초안을 만드는 도구입니다. 입력한 내용은 이 브라우저 안에서만 계산되며 서버로 보내지 않습니다.</p>
+<p class="scs-left" id="scs-left">무료 체험 3회</p>
+
+<div class="scs-pay" id="scs-paywall" hidden>
+  <p class="label">무료 체험 종료</p>
+  <h2>계속 쓰시려면 월 19,000원 구독을 문의해 주세요</h2>
+  <p>이 브라우저에서 무료 체험 3회를 모두 사용했습니다. 계속 쓰시려면 크몽에서 문의해 주세요. 결제와 환불은 크몽 규정에 따라 진행됩니다.</p>
+  <p><a class="btn btn-primary" href="https://kmong.com/gig/845178?utm_source=quorlyk&amp;utm_medium=tool&amp;utm_campaign=seller_cs" rel="noopener sponsored">크몽에서 구독 문의하기</a></p>
+</div>
+
+<section class="scs-box" aria-labelledby="scs-h1">
+  <h2 id="scs-h1">마진·수수료 계산기</h2>
+  <form id="scs-calc">
+    <div class="scs-grid">
+      <label>플랫폼 기본 수수료율
+        <select id="scs-platform">
+          <option value="5.5">스마트스토어 기본값 5.5%</option>
+          <option value="10.8">쿠팡 기본값 10.8%</option>
+          <option value="0">직접 입력</option>
+        </select>
+      </label>
+      <label>수수료율(%)<input name="rate" id="scs-rate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="5.5" required></label>
+      <label>판매가(원)<input name="price" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 19900" required></label>
+      <label>상품 원가(원)<input name="cost" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 8000" required></label>
+      <label>고객이 내는 배송비(원)<input name="shipIn" type="number" inputmode="numeric" min="0" step="1" value="0"></label>
+      <label>실제 택배비(원)<input name="shipOut" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 3000" value="0"></label>
+      <label>포장·광고 등 기타 비용(원)<input name="etc" type="number" inputmode="numeric" min="0" step="1" value="0"></label>
+    </div>
+    <label class="scs-check"><input name="withVat" type="checkbox" checked> 부가세 참고액을 빼고 순마진 보기(일반과세자 가정)</label>
+    <p class="scs-note">수수료율은 기본값입니다. 직접 수정할 수 있고, 실제 수수료는 카테고리·결제 수단·유입 경로에 따라 다릅니다. 판매자 센터의 정산 내역으로 꼭 확인하세요.</p>
+    <p><button class="btn btn-primary" type="submit">계산하기</button></p>
+  </form>
+  <div class="scs-out" id="scs-calc-out" hidden aria-live="polite">
+    <dl>
+      <dt>고객 결제 금액</dt><dd id="r-paid"></dd>
+      <dt>플랫폼 수수료</dt><dd id="r-fee"></dd>
+      <dt>부가세 참고액</dt><dd id="r-vat"></dd>
+      <dt>순마진</dt><dd id="r-profit"></dd>
+      <dt>마진율(결제 금액 대비)</dt><dd id="r-margin"></dd>
+    </dl>
+    <p class="scs-note">부가세 참고액은 (결제 금액 − 원가 − 택배비 − 기타 비용 − 수수료) ÷ 11 로 낸 대략값입니다. 매입 금액이 모두 부가세 포함·세금계산서 수취분이라고 가정했고, 간이과세자·면세 상품은 다릅니다. 세금은 세무 대리인이나 국세청 안내로 확인하세요.</p>
+  </div>
+</section>
+
+<section class="scs-box" aria-labelledby="scs-h2">
+  <h2 id="scs-h2">CS 답변 문구 만들기</h2>
+  <form id="scs-reply">
+    <div class="scs-grid">
+      <label>상황
+        <select name="kind">
+          <option value="delay">배송 지연 안내</option>
+          <option value="exchange">교환 안내</option>
+          <option value="refund">환불 안내</option>
+          <option value="soldout">품절 안내</option>
+          <option value="review">리뷰 감사</option>
+        </select>
+      </label>
+      <label>고객 이름(선택)<input name="name" type="text" maxlength="20" placeholder="예: 김OO"></label>
+      <label>상품명<input name="item" type="text" maxlength="60" placeholder="예: 무선 미니 가습기"></label>
+      <label>주문번호(선택)<input name="order" type="text" maxlength="40"></label>
+      <label>스토어 이름(선택)<input name="store" type="text" maxlength="30"></label>
+    </div>
+    <label>덧붙일 내용(선택)<input name="extra" type="text" maxlength="120" placeholder="예: 12월 9일(화)에 발송 예정입니다."></label>
+    <p class="scs-note">문구는 정해진 틀에 입력값을 넣어 만듭니다(AI를 쓰지 않습니다). 보내기 전에 실제 정책·일정과 맞는지 고쳐 쓰세요.</p>
+    <p><button class="btn btn-primary" type="submit">답변 만들기</button></p>
+  </form>
+  <div class="scs-out" id="scs-reply-out" hidden>
+    <label>만들어진 답변<textarea id="scs-text" readonly></textarea></label>
+    <p><button class="btn" type="button" id="scs-copy">문구 복사</button></p>
+  </div>
+</section>
+
+<p class="cta-fine">무료 체험 횟수는 이 브라우저에만 저장됩니다. 계산 결과와 문구는 참고용이며, 플랫폼 정책·세금 판단은 각 공식 안내를 따르세요. 다른 자료는 <a href="{{ '/store/' | relative_url }}">쿼릭 스토어</a>에서 볼 수 있습니다.</p>
+
+<script src="{{ '/assets/seller-cs.js' | relative_url }}" defer></script>
