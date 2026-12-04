@@ -78,10 +78,7 @@ layout: default
   </div>
 </article>
 
-{% comment %}2026-12-04 검색 노출: Article + (본문에 실제로 보이는 자주 묻는 질문이 있으면) FAQPage 구조화 데이터. faq 는 사이트글공장.faq_items 가 본문에서 뽑은 것{% endcomment %}
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.summary | default: page.excerpt | strip_html | strip_newlines | truncate: 160 | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"dateModified":{{ page.updated | default: page.date | date_to_xmlschema | jsonify }},"author":{"@type":"Person","name":{{ site.author.name | jsonify }},"url":{{ '/about/' | absolute_url | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }}},"mainEntityOfPage":{{ page.url | absolute_url | jsonify }}{% if page.image %},"image":{{ page.image | absolute_url | jsonify }}{% endif %}}
-</script>
+{% comment %}2026-12-04 검색 노출: (본문에 실제로 보이는 자주 묻는 질문이 있으면) FAQPage 구조화 데이터 — 글 정보(BlogPosting)는 jekyll-seo-tag 가 이미 낸다. faq 는 사이트글공장.faq_items 가 본문에서 뽑은 것{% endcomment %}
 {% if page.faq %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in page.faq %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
