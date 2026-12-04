@@ -9,7 +9,7 @@
 {% include analytics.html %}
 {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <meta name="google-adsense-account" content="ca-pub-9658276374250425">
-{% comment %}11-12 애드센스 정책 '게시자 콘텐츠가 없거나 탐색 목적인 화면에 광고 금지': 첫 화면도 글 목록(탐색 화면)이라 광고 코드는 글에만{% endcomment %}{% if page.layout == 'post' %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9658276374250425" crossorigin="anonymous"></script>{% endif %}
+{% comment %}12-04 대표님 재심사 지시: 애드센스 스니펫은 모든 페이지 head 에(사이트 확인용). 광고 자리(adslot)는 여전히 글에만{% endcomment %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9658276374250425" crossorigin="anonymous"></script>
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
