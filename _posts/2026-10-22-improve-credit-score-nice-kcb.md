@@ -21,6 +21,7 @@ sources:
   - name: "여신금융협회: 신용대출상품 공시"
     url: "https://gongsi.crefia.or.kr/portal/financialProdInfo/creditLendingProd"
 enriched: 2026-11-26
+last_modified_at: 2026-11-26
 ---
 같은 사람의 신용점수인데 NICE와 KCB 화면에 서로 다른 숫자가 표시됩니다. 신용점수 올리는 방법을 찾는 개인이라면 먼저 두 회사의 평가내역을 확인하고 연체 관리와 성실납부정보 제출부터 시작하면 됩니다. 지원금을 신청하는 제도가 아니므로 지급액이나 공통 신청 마감일은 없으며 점수가 얼마나 오르는지도 개인별로 다릅니다.
 
@@ -100,7 +101,5 @@ KCB는 자동화평가에 대한 설명을 요구할 수 있고 평가에 이용
 - 점수 조회 후 미납·대출 잔액·카드 거래내역을 먼저 확인합니다.
 - 비금융정보 제출은 활용 가능한 방법이지만 상승 폭과 반영 시점을 보장하지 않습니다.
 - 잘못된 기초정보는 확인 자료를 준비해 정정 절차를 문의해야 합니다.
-
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하세요.
 
 공식 사이트 안내: [NICE지키미](https://www.credit.co.kr/ib20/mnu/BZWMFPNSC10) · [KCB 올크레딧](https://www.allcredit.co.kr/screen/sc0682112929) · [서민금융진흥원](https://www.kinfa.or.kr/financialLife/onlineFinancialDiagnosis.do)

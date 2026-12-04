@@ -72,6 +72,4 @@ sources:
 
 다른 생활 지원까지 찾으려면 [보조금24·복지로에서 정부 지원금 조회하는 순서](/government-benefits-subsidy24-bokjiro-guide-2026/)를 참고할 수 있습니다. 조회 결과를 확인한 뒤에는 각 제도의 실제 신청처에서 접수 여부를 따로 확인해야 합니다.
 
-개인 상황에 따라 다르니 공식 기관에서 최종 확인해야 합니다.
-
 신청 전 최신 조건과 제출 서류는 [고용24 육아휴직급여 공식 안내](https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000251&systId=SI00000402)에서 재확인하시기 바랍니다.

@@ -46,7 +46,7 @@ sources:
 
 모바일 동의는 보건복지부가 2026년 10월 30일부터 도입한 기능이며, 국민연금공단은 11월 20일 보도자료에서 이를 다시 안내했습니다. 신청 화면, 수급 기준과 지급액은 **2026년 11월 22일 확인 기준**이므로 실제 신청할 때 공식 안내를 다시 확인하십시오. [보건복지부 시행 안내](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787046) · [국민연금공단 11월 20일 보도자료](https://ma.nps.or.kr/pnsgdnc/nscvrgdata/getOHAE0002M1.do?hmpgBbsCd=BS20240145&hmpgCd=01&menuId=MN24000898&pageIndex=1&pstId=ZZ202600000000001275&searchGbu=&searchText=&sortSe=FR)
 
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하십시오. [복지로 공식 사이트](https://www.bokjiro.go.kr/)
+[복지로 공식 사이트](https://www.bokjiro.go.kr/)
 
 ## 바로가기
 

@@ -17,6 +17,7 @@ sources:
   - name: "대한항공: 기내 환경 가이드"
     url: "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/travel-tips/environment?hl=zh-hk"
 enriched: 2026-12-04
+last_modified_at: 2026-12-04
 ---
 비행기에 술을 가져갈 수 있지만, 국제선에서는 병에 조금만 남았어도 용기가 100mL를 넘으면 일반적인 기내 액체류 반입 기준을 통과하지 못합니다. 위탁은 도수가 중요합니다. 인천공항 안내상 알코올 도수 24% 초과·70% 이하 술은 1인당 5L까지 위탁할 수 있고, 70% 초과는 기내·위탁 모두 불가합니다. 가져온 술을 마시는 것은 별개이며, 대한항공은 개인 소지 주류의 기내 음용을 금지합니다.
 
@@ -70,7 +71,5 @@ enriched: 2026-12-04
 면세점 술 역시 구매와 음용을 구분해야 합니다. 봉인 상태로 운송하도록 허용된 술을 ‘기내에서 마셔도 되는 술’로 해석할 수는 없습니다. 술병을 가방에 넣을 수 있다는 답을 받았더라도, 뚜껑을 여는 순간에는 다른 규정이 적용되는 것입니다.
 
 공항 반입 기준은 인천공항, 면세품 봉인은 판매점, 기내 음용은 운항 항공사의 공식 안내를 대조했습니다. 출발 전에는 예약한 항공편의 최신 수하물·서비스 안내를 다시 확인하는 것이 필요합니다.
-
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다.
 
 [출발 전 인천국제공항 공식 주류 반입 기준 확인하기](https://www.airport.kr/ap_ko/907/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXBfa28lMkY5NDYlMkYxMzg0MjMlMkZhcnRjbFZpZXcuZG8lM0Y%3D)

@@ -56,7 +56,7 @@ sources:
 
 고용보험 자격취득신고나 보수총액신고가 늦었다면 지원 신청을 접수한 달과 실제 지원이 시작되는 달이 달라질 수 있습니다. 이때는 해당 신고를 한 달의 고용보험료부터 지원합니다. 일용근로자는 사업주가 기한 안에 제출한 근로내용확인신고서에 본인 이름이 있는지도 확인해야 합니다. [두루누리 신고 기한별 적용 기준](https://www.insurancesupport.or.kr/durunuri/intro.php)
 
-2026년 11월 21일 확인 기준입니다. 개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다. [두루누리 공식 신청 안내](https://insurancesupport.or.kr/request/step.php)
+2026년 11월 21일 확인 기준입니다. [두루누리 공식 신청 안내](https://insurancesupport.or.kr/request/step.php)
 
 ## 바로가기
 

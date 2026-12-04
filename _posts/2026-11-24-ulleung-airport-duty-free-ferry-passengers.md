@@ -45,7 +45,7 @@ sources:
 
 울릉공항 개항일이 공지되면 면세점 안내에서 자신의 출발편이 대상인지부터 보면 됩니다. 구매 가능일과 한도, 당일 수령 장소도 확인하면 됩니다. 왕복 배편이라면 안내에 나온 항만이 돌아오는 배가 출발하는 항만과 같은지 보면 됩니다. 항공편으로 돌아올 계획이고 주류 구매를 고려한다면 구매 조건을 확인한 뒤 [비행기 주류 기내·위탁 반입 기준](/alcohol-on-plane-carry-on-checked-baggage-rules/)도 함께 확인할 수 있습니다. [경상북도 울릉공항 관련 보도자료](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) · [아주경제의 운영 계획 보도](https://www.ajunews.com/view/20261122094051322)
 
-개항 계획과 지정면세점 추진 현황은 **2026년 11월 24일 확인 기준**입니다. 개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다.
+개항 계획과 지정면세점 추진 현황은 **2026년 11월 24일 확인 기준**입니다.
 
 [경상북도 공식 보도자료에서 울릉공항과 여객선 관련 안내 확인](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=)
 

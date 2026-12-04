@@ -50,7 +50,7 @@ sources:
 
 인천시는 두 번째 방문부터 기본 상담을 하고 위기 상황이 확인되면 필요한 복지서비스로 연결합니다. 첫 방문 뒤에도 식비가 부족하다면 다음 이용 때 어떤 항목이 부족한지, 사정은 어떤지 말해 보세요. 예를 들어 식료품을 받아도 당장 생활비를 마련하기 어렵다면 [긴급복지 생계지원](/emergency-welfare-livelihood-support-eligibility-application/)을 함께 문의할 수 있습니다. 식료품 지원이 계속 필요하다면 인천시가 연계하는 기존 푸드뱅크·마켓 이용도 상담할 수 있습니다. [인천시 재이용 안내](https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014700435) · [보건복지부 복지 연계 안내](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787109&pWise=mSub&pWiseSub=C2)
 
-2026년 11월 30일 확인 기준입니다. 개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다.
+2026년 11월 30일 확인 기준입니다.
 
 [전국푸드뱅크에서 가까운 그냥드림 코너와 운영시간 확인](https://www.foodbank1377.org/introduce/foodbankGngvMap.do)
 

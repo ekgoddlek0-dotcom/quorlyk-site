@@ -19,6 +19,7 @@ sources:
   - name: "김포시: 지방세 증명서 발급 민원사무편람"
     url: "https://m1.gimpo.go.kr/portal/selectBbsNttView.do?bbsNo=303&deleteAt=N&key=2677&nttNo=744470&pageIndex=6&pageUnit=10&searchCnd=all"
 enriched: 2026-11-28
+last_modified_at: 2026-11-28
 ---
 조세 체납 확인용 납세증명서는 국세용 한 장으로 지방세까지 증명할 수 없습니다. 본인이 온라인으로 신청할 때 국세는 홈택스·손택스, 지방세는 정부24를 이용하며 두 증명서 모두 발급 수수료가 없습니다. 정해진 모집 마감일이 있는 신청이 아니라 제출 일정에 맞춰 발급하는 서류로, 유효기간은 원칙적으로 발급일부터 30일이지만 실제 증명서에 적힌 만료일을 확인해야 합니다.
 
@@ -86,7 +87,5 @@ enriched: 2026-11-28
 - 국세는 홈택스·손택스, 지방세는 정부24·위택스에서 온라인 신청이 가능합니다.
 - 두 증명서의 발급 수수료는 없으며 온라인 신청은 본인만 가능합니다.
 - 유효기간은 원칙적으로 30일이지만 최종 제출 전에는 증명서에 표시된 만료일을 확인해야 합니다.
-
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하세요.
 
 공식 발급 안내: [국세 납세증명서](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000011&HighCtgCD=&tp_seq=01) · [지방세 납세증명서](https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000056&HighCtgCD=A09002)

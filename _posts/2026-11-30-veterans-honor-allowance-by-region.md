@@ -55,7 +55,7 @@ sources:
 
 지급액·주소 기준·입금일은 **2026년 11월 30일 확인 기준**입니다. 방문 전 주소지 시·군·구의 최신 공고에서 다시 확인하시기 바랍니다.
 
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다. [복지로 지자체 보훈명예수당 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001423)
+[복지로 지자체 보훈명예수당 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001423)
 
 ## 바로가기
 

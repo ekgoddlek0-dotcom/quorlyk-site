@@ -61,7 +61,7 @@ sources:
 
 2026년 12월 3일 확인 기준입니다. 시행일과 기존 예약에 적용되는 범위는 최종 고시가 게시되면 시행일과 부칙에서 다시 확인하십시오.
 
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하십시오. [국가법령정보센터 소비자분쟁해결기준](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=36810&efYd=0)
+[국가법령정보센터 소비자분쟁해결기준](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulId=36810&efYd=0)
 
 ## 바로가기
 

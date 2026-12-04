@@ -53,7 +53,7 @@ sources:
 
 원하는 객실에 대기 신청이 표시되면 신청 후 `마이페이지 → 예약신청내역 → 대기신청내역`에서 내 순위를 확인할 수 있습니다. 기존 예약자가 취소해야 다음 순번에 예약 기회가 돌아옵니다. 여행일이 고정돼 있다면 대기를 걸어 두고 같은 날 바로 예약할 수 있는 다른 시설도 조회할 만합니다. 여름 숙박을 찾는다면 7월 15일~8월 24일에는 별도 성수기 추첨 일정이 적용됩니다. [숲나들e 예약 FAQ](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
 
-개인 상황에 따라 다르니 공식 기관에서 최종 확인하시기 바랍니다. [숲나들e 공식 사이트에서 최신 공지·빈 객실·요금 확인](https://www.foresttrip.go.kr/)
+[숲나들e 공식 사이트에서 최신 공지·빈 객실·요금 확인](https://www.foresttrip.go.kr/)
 
 ## 바로가기
 
