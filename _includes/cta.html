@@ -16,3 +16,12 @@
     <a class="cta-link" href="{{ '/contact/' | relative_url }}">오류 제보·문의하기<i class="ph ph-arrow-up-right"></i></a>
   </div>
 </aside>
+{%- comment -%}12-04 피클 상품퍼널 §3.6: front matter product: 가 있을 때만 그 상품 1개(사이트글공장이 문맥 일치할 때만 쓴다). 크몽 직접 말고 /store/ 를 거친다.{%- endcomment -%}
+{%- if page.product -%}{%- assign pr = site.data.products | where: "id", page.product | first -%}{%- if pr -%}
+<aside class="cta product-card" aria-label="쿼릭 유료 상품 소개">
+  <p class="label">유료 상품 소개 · 쿼릭(무브웍스AI) 제작</p>
+  <h2>{{ pr.title }}</h2>
+  <p>{{ pr.pitch | default: pr.claim }}</p>
+  <a class="cta-link" href="{{ '/store/' | relative_url }}?utm_source=quorlyk&utm_medium=site&utm_campaign=product_{{ pr.kmong }}&utm_content={{ page.slug }}#{{ pr.id }}">목차·가격 보기<i class="ph ph-arrow-up-right"></i></a>
+</aside>
+{%- endif -%}{%- endif -%}

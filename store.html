@@ -1,0 +1,29 @@
+---
+layout: page
+title: "쿼릭 스토어 — 직접 만든 정리 자료와 서비스"
+description: "쿼릭(무브웍스AI)이 직접 만든 유료 전자책과 서비스를 소개합니다. 목차·대상·가격을 확인하고 크몽에서 구매할 수 있습니다."
+permalink: /store/
+---
+{%- comment -%}
+12-04 피클 상품퍼널 지시서 §3.6. 상품 데이터는 _data/products.yml(상품퍼널.py export 가 만든다 — 손으로 고치지 말 것).
+블로그·SNS는 크몽 주소를 직접 쓰지 않고 이 페이지(#상품id)를 거친다. 이 페이지에는 광고 자리를 넣지 않는다.
+{%- endcomment -%}
+<p class="ad-note"><strong>이 페이지는 유료 상품 소개입니다.</strong> 쿼릭(무브웍스AI)이 직접 만든 자료·서비스이며, 결제와 환불은 크몽에서 크몽 규정에 따라 진행됩니다.</p>
+
+{% for p in site.data.products %}
+<section class="store-item" id="{{ p.id }}">
+  <h2>{{ p.title }}</h2>
+  <p>{{ p.claim }}</p>
+  {% if p.inside %}<h3>무엇이 들어 있나</h3>
+  <ul>{% for x in p.inside %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+  {% if p.for_who %}<h3>이런 분께 맞습니다</h3>
+  <ul>{% for x in p.for_who %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+  {% if p.free_part %}<h3>무료로 볼 수 있는 부분</h3>
+  <p>{{ p.free_part }} — 관련 내용은 <a href="{{ '/category/money/' | relative_url }}">돈·지원금 글</a>에서 무료로 정리해 두었습니다.</p>{% endif %}
+  <h3>가격·전달 방식</h3>
+  <p>{{ p.price | divided_by: 1000 }},{{ p.price | modulo: 1000 | prepend: '000' | slice: -3, 3 }}원{% if p.kind == "service" %}~{% endif %} · 판매자 {{ p.seller }} · 결제·전달·환불은 크몽 규정을 따릅니다(크몽 상품 페이지에서 확인).</p>
+  <p><a class="btn btn-primary" href="{{ p.url }}" rel="noopener sponsored">크몽에서 목차·미리보기 보고 구매하기</a></p>
+</section>
+{% endfor %}
+
+<p class="cta-fine">숫자·기간은 글을 쓴 시점의 공식 자료 기준입니다. 구매 전에 크몽 상세의 목차와 미리보기를 확인하세요.</p>
