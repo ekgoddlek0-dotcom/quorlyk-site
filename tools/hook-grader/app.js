@@ -1,14 +1,11 @@
 import { grade, rewrites } from './grader.js';
 
-// TODO: replace '#' with your real checkout links (Gumroad product URL / Polar checkout URL).
-const GUMROAD_URL = '#';
-const POLAR_URL = '#';
+const GUMROAD_URL = 'https://quorlyk.gumroad.com/l/global-creator-tracker';
 const FREE_PER_DAY = 3;
 const KEY = 'hookgrader-usage';
 
 const $ = (id) => document.getElementById(id);
-$('gumroad').href = GUMROAD_URL;
-$('polar').href = POLAR_URL;
+for (const id of ['gumroad', 'cta-gumroad']) $(id).href = GUMROAD_URL;
 
 const today = () => new Date().toISOString().slice(0, 10);
 function used() {
