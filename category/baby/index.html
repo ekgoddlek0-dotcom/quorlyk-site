@@ -1,0 +1,22 @@
+---
+layout: default
+cat: baby
+title: 임신·출산·육아
+description: "임신 바우처부터 첫만남이용권·부모급여·아동수당, 2027년 아이맞이지원금까지 출산·육아 지원을 공식 자료 기준으로 정리합니다."
+noindex: true
+sitemap: false
+---
+{% assign c = site.data.cats["baby"] %}
+{% assign posts = site.posts | where: "category", "baby" %}
+<section class="cat-head wrap-wide cat-baby">
+  <i class="ph {{ c.icon }}"></i>
+  <h1>{{ c.name }}</h1>
+  <p>{{ c.desc }}</p>
+</section>
+<section class="wrap-wide">
+  {% if posts.size > 0 %}
+  <div class="card-grid">{% for p in posts %}{% include card.html post=p %}{% endfor %}</div>
+  {% else %}
+  <div class="empty-state"><i class="ph {{ c.icon }}"></i><p>첫 글을 준비하고 있습니다. 다른 주제의 글을 먼저 둘러보세요.</p><a class="btn" href="{{ '/' | relative_url }}">첫 화면으로</a></div>
+  {% endif %}
+</section>

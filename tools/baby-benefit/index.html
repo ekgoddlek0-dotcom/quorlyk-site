@@ -1,0 +1,95 @@
+---
+layout: page
+cat: baby
+title: "임신·출산·육아 지원금 계산기 (2026·2027 타임라인)"
+description: "출생 시기·출생 순위·지역·양육 방식·육아휴직·혼인신고 여부를 넣으면 2026년 현행과 2027년 예산 기준 출산·육아 지원금을 국가 보편·근로 조건부·혼인지원금으로 나눠 보여 주고, 신청 시기와 신청처를 순서대로 정리합니다."
+permalink: /tools/baby-benefit/
+---
+{%- comment -%}
+12-05 대표님 지시. 계산은 assets/baby-benefit.js 가 브라우저 안에서만(서버·AI 호출 없음). 광고 자리는 넣지 않는다(애드센스 심사 중, head 스니펫은 layout default).
+2027년 수치는 예산 기준·법안 심사 중 — 아래 고지를 빼지 않는다. 단일 총액으로 합치지 않는다.
+{%- endcomment -%}
+<style>
+.bb-warn { margin: 0 0 24px; padding: 16px 18px; border: 2px solid #c2410c; border-radius: var(--r-s); background: color-mix(in srgb, #c2410c 7%, var(--surface)); font-size: 15px; line-height: 1.6; }
+.bb-warn b { display: block; margin-bottom: 4px; }
+.bb-box { margin: 0 0 30px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--ink); border-radius: var(--r-s); }
+.bb-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 0 0 14px; }
+.bb-box label { display: grid; gap: 6px; font-size: 14.5px; font-weight: 600; color: var(--ink-2); }
+.bb-box select { width: 100%; min-height: 44px; padding: 8px 12px; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-s); }
+.bb-box .bb-check { display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 6px 0; }
+.bb-out section { margin: 0 0 26px; }
+.bb-out table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.bb-out th, .bb-out td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.bb-out td:last-child, .bb-out th:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; }
+.bb-out td small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.bb-note { font-size: 13.5px; color: var(--muted); }
+.bb-sum { font-weight: 700; margin: 8px 0 0; }
+.bb-steps { padding-left: 1.2em; }
+.bb-steps li { margin: 0 0 12px; }
+.bb-steps b { display: inline-block; min-width: 5.5em; }
+.bb-steps small { display: block; color: var(--muted); }
+</style>
+
+<div class="bb-warn" role="note">
+  <b>먼저 확인하세요</b>
+  2027년 예산은 확정됐지만(12월 2일), 지급 근거 법안(아동기본수당법)은 아직 국회 심사 중입니다. 우대지역 대상은 시행령이 정해지지 않았습니다. 2027년 금액은 정부 발표 기준 예상치이고 법 통과 과정에서 바뀔 수 있습니다.
+</div>
+
+<p>아이가 태어나는 시기와 출생 순위, 사는 지역, 양육 방식을 고르면 받을 수 있는 지원금을 세 묶음으로 나눠 보여 줍니다. 현금·바우처·지역사랑상품권은 쓰는 방법이 달라서 한 금액으로 합치지 않았습니다. 입력한 내용은 이 브라우저 안에서만 계산하고 어디에도 보내지 않습니다.</p>
+
+<section class="bb-box" aria-labelledby="bb-h">
+  <h2 id="bb-h">조건 고르기</h2>
+  <form id="bb-form">
+    <div class="bb-grid">
+      <label>출생 시기
+        <select name="born">
+          <option value="2026">2026년생 (현행 제도)</option>
+          <option value="2027a">2027년 1~6월생</option>
+          <option value="2027b" selected>2027년 7월 이후 출생</option>
+        </select>
+      </label>
+      <label>출생 순위
+        <select name="order">
+          <option value="1">첫째</option>
+          <option value="2">둘째</option>
+          <option value="3">셋째 이상</option>
+        </select>
+      </label>
+      <label>사는 지역
+        <select name="region">
+          <option value="base">기본</option>
+          <option value="pref">우대지역 (예상, 시행령 전)</option>
+        </select>
+      </label>
+      <label>0~1세 양육 방식
+        <select name="care">
+          <option value="home">가정양육</option>
+          <option value="daycare">어린이집</option>
+        </select>
+      </label>
+      <label>육아휴직 사용
+        <select name="leave">
+          <option value="0">사용 안 함</option>
+          <option value="1">부모 중 한 명</option>
+          <option value="2">부모 두 명</option>
+        </select>
+      </label>
+    </div>
+    <label class="bb-check"><input name="mom" type="checkbox"> 출산하는 엄마가 고용보험에 가입한 근로자예요 (출산전후휴가 급여)</label>
+    <label class="bb-check"><input name="wed" type="checkbox"> 2027년 1월 1일 이후 혼인신고를 해요 (혼인지원금)</label>
+    <p><button class="btn btn-primary" type="submit">지원금 계산하기</button></p>
+  </form>
+</section>
+
+<div class="bb-out" id="bb-out" hidden aria-live="polite">
+  <section id="bb-uni"></section>
+  <section id="bb-work"></section>
+  <section id="bb-wed"></section>
+  <section id="bb-steps"></section>
+  <p class="bb-note">근로 조건부 금액은 법정 상한액입니다. 실제 급여는 통상임금과 휴직 기간에 따라 줄어듭니다. 지자체가 따로 주는 출산축하금은 넣지 않았습니다. 최종 금액과 신청 방법은 복지로·정부24·고용24 공고로 확인하세요.</p>
+</div>
+
+<h2>함께 보면 좋은 글</h2>
+<p><a href="{{ '/baby-benefit-2026-2027-timeline/' | relative_url }}">2026·2027 출산·육아 지원금 정리: 아이맞이지원금부터 신청 순서까지</a></p>
+
+<script src="{{ '/assets/baby-benefit.js' | relative_url }}" defer></script>
