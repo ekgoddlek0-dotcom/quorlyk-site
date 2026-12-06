@@ -56,3 +56,50 @@
   - 교환
   - 배송 문의
   disclosure: 이 글은 쿼릭(무브웍스AI)이 판매하는 유료 서비스를 소개합니다.
+- id: gumroad-creator-tracker
+  kind: digital
+  title: Global Creator Tracker — 크리에이터 수익 관리 엑셀(영어판)
+  short: 크리에이터 수익 관리 엑셀(영어판)
+  price: 0
+  url: https://quorlyk.gumroad.com/l/global-creator-tracker
+  seller: Quorlyk
+  claim: 유튜브·틱톡·인스타·제휴 수익을 한 파일에서 모아 보는 엑셀 통합 문서(영어판)
+  pitch: 유튜브·틱톡·인스타·제휴 수익을 한 엑셀에 모아 보는 크리에이터용 관리 파일(영어판, 9.99달러).
+  match_words:
+  - 크리에이터 수익
+  - 유튜브 수익
+  - 쇼츠 수익
+  - 틱톡 수익
+  - 인스타 수익
+  - 애드센스 수익
+  - 제휴 수익
+  - 쿠팡 파트너스 수익
+  - 수익화
+  - 수익 창출
+  - 부업 수익
+  - 채널 수익
+  disclosure: 이 글은 쿼릭이 만든 유료 엑셀 파일(영어판)을 소개합니다. 결제·환불은 Gumroad 규정을 따릅니다.
+  market: Gumroad
+  price_text: 9.99달러
+- id: tool-hook-grader
+  kind: tool
+  title: Hook Grader — 쇼츠 첫 문장 채점기(무료·영어판)
+  short: 쇼츠 첫 문장 채점기(무료)
+  price: 0
+  url: https://quorlyk.com/tools/hook-grader/
+  seller: Quorlyk
+  claim: 쇼츠·릴스 첫 문장(훅)이나 대본을 브라우저 안에서 규칙으로 채점하는 무료 도구(영어판, 입력은 기기 밖으로 안 나감)
+  pitch: 쇼츠 첫 문장을 올리기 전에 무료로 채점해 볼 수 있는 도구(영어판, 입력은 기기 밖으로 안 나감).
+  match_words:
+  - 후킹
+  - 훅
+  - 첫 문장
+  - 첫 3초
+  - 쇼츠 제목
+  - 쇼츠 대본
+  - 릴스 대본
+  - 썸네일 문구
+  - 숏폼 대본
+  - 숏폼 제목
+  disclosure: 아래 도구는 쿼릭이 직접 만든 무료 도구입니다.
+  price_text: 무료

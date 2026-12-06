@@ -21,8 +21,10 @@ permalink: /store/
   {% if p.free_part %}<h3>무료로 볼 수 있는 부분</h3>
   <p>{{ p.free_part }} — 관련 내용은 <a href="{{ '/category/money/' | relative_url }}">돈·지원금 글</a>에서 무료로 정리해 두었습니다.</p>{% endif %}
   <h3>가격·전달 방식</h3>
-  <p>{{ p.price | divided_by: 1000 }},{{ p.price | modulo: 1000 | prepend: '000' | slice: -3, 3 }}원{% if p.kind == "service" %}~{% endif %} · 판매자 {{ p.seller }} · 결제·전달·환불은 크몽 규정을 따릅니다(크몽 상품 페이지에서 확인).</p>
-  <p><a class="btn btn-primary" href="{{ p.url }}" rel="noopener sponsored">크몽에서 목차·미리보기 보고 구매하기</a></p>
+  {%- assign mk = p.market | default: "크몽" -%}
+  <p>{% if p.price_text %}{{ p.price_text }}{% else %}{{ p.price | divided_by: 1000 }},{{ p.price | modulo: 1000 | prepend: '000' | slice: -3, 3 }}원{% if p.kind == "service" %}~{% endif %}{% endif %} · 판매자 {{ p.seller }}{% if p.kind != "tool" %} · 결제·전달·환불은 {{ mk }} 규정을 따릅니다({{ mk }} 상품 페이지에서 확인){% endif %}.</p>
+  {% if p.kind == "tool" %}<p><a class="btn btn-primary" href="{{ p.url }}?utm_source=quorlyk&amp;utm_medium=site&amp;utm_campaign=product_{{ p.id }}&amp;utm_content=store">무료로 써 보기</a></p>
+  {% else %}<p><a class="btn btn-primary" href="{{ p.url }}" rel="noopener sponsored">{{ mk }}에서 {% if mk == "크몽" %}목차·미리보기 보고 {% endif %}구매하기</a></p>{% endif %}
 </section>
 {% endfor %}
 
