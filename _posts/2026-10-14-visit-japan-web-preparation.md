@@ -17,6 +17,10 @@ sources:
 linked: skip
 enriched: 2026-12-05
 last_modified_at: 2026-12-05
+related:
+  - "/korea-festival-schedule-by-region-date/"
+  - "/korea-travel-course-visitkorea-guide/"
+  - "/alcohol-on-plane-carry-on-checked-baggage-rules/"
 ---
 일본 여행을 준비하면서 Visit Japan Web 계정만 만들고 등록을 마쳤다고 생각하기 쉽습니다. 계정 생성, 여권 정보 입력, 이번 여행 등록, 신고 내용 확인은 서로 다른 단계입니다. 출발 전에 이번 일정에 맞는 정보를 넣고 QR코드를 표시할 수 있는지까지 확인해 두면 공항에서 다시 입력하는 일을 줄일 수 있습니다.
 

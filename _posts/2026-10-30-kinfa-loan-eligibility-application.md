@@ -24,6 +24,10 @@ sources:
     url: "https://www.kinfa.or.kr/financialProduct/employeeHessalLoan.do"
 enriched: 2026-11-30
 last_modified_at: 2026-11-30
+related:
+  - "/earned-income-child-tax-credit-2026/"
+  - "/youth-leap-account-eligibility-contribution-early-withdrawal/"
+  - "/youth-monthly-rent-support-eligibility-application/"
 ---
 서민금융진흥원 대출은 상품마다 대상이 다릅니다. 예를 들어 연소득 3,500만원 이하라면 햇살론일반을, 해당 소득 기준을 충족하는 19~34세 청년이라면 햇살론유스를 확인할 수 있습니다. 한도는 각각 최대 1,500만원과 동일인 최대 1,200만원이며, 상품별 신청처와 심사 결과에 따라 실제 이용 여부가 결정됩니다.
 

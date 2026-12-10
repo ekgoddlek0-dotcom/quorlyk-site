@@ -16,6 +16,10 @@ sources:
     url: "https://job.gg.go.kr/thema/exprcDtl.do?cntntsSeCd=03&currentPageNo=1&orderByType=&pageType=list&seq=6040&tabId=cate_policy"
   - name: "문화체육관광부: 청년문화예술패스 추가 발급 안내"
     url: "https://www.mcst.go.kr/site/s_policy/govPolicy/performView.jsp?pSeq=1127"
+related:
+  - "/national-learning-card-work24-training-guide/"
+  - "/youth-culture-arts-pass-2026-guide/"
+  - "/veterans-honor-allowance-by-region/"
 ---
 문화누리카드 지원금은 15만 원입니다. 카드는 **11월 30일 오후 6시까지 발급받고 12월 31일까지** 쓸 수 있습니다. 2026년에는 2020년 12월 31일까지 태어난 기초생활수급자와 차상위계층이 대상입니다. 일부 출생연도에는 1만 원을 더 받을 수 있습니다. 신규 발급은 주민센터, 문화누리카드 누리집 또는 앱에서 신청할 수 있습니다. 주민등록 주소지의 시·군·구 예산이 소진되면 11월 30일 전에도 접수가 끝날 수 있습니다. **2026년 11월 21일 확인 기준**입니다. [문화체육관광부 발급 안내](https://www.laiis.go.kr/utl/web/pdfview.do?path=%2FJAHBBS_NM_PR_202603100223277742)
 

@@ -16,6 +16,10 @@ sources:
     url: "https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535"
   - name: "한국불교문화사업단: 템플스테이 공식 예약 홈페이지"
     url: "https://www.templestay.com/"
+related:
+  - "/korea-festival-schedule-by-region-date/"
+  - "/domestic-travel-booking-transport-admission-guide/"
+  - "/national-recreation-forest-reservation-guide/"
 ---
 연말 템플스테이, 하룻밤에 8만 원을 내면 새벽 예불도 꼭 해야 할까요? 남양주 묘적사 휴식형은 성인 1인 1박 8만 원이고 명상과 예불은 자율 참여입니다. 경기도가 안내한 같은 사찰의 체험형은 1인 1박 9만 원입니다. 묘적사 휴식형은 템플스테이 공식 홈페이지에서 시작일 3일 전까지 신청할 수 있습니다. 공지된 운영기간은 2026년 12월 31일까지입니다. 미성년자는 혼자 예약할 수 없습니다. 요금과 일정은 **2026년 11월 23일 확인 기준**입니다. [묘적사 휴식형 상세 안내](https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535) · [경기도 프로그램 안내](https://gnews.gg.go.kr/news/news_detail.do?SchMonth=&SchYear=&number=202611040917232941C049&page=1&s_code=C049)
 

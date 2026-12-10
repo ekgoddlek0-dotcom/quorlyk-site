@@ -20,6 +20,10 @@ sources:
     url: "https://www.mohw.go.kr/menu.es?mid=a10708010300"
   - name: "속초시: 기초생활보장 신청기간 및 절차"
     url: "https://www.sokcho.go.kr/sc/fields/welfare/living/basic"
+related:
+  - "/youth-monthly-rent-support-eligibility-application/"
+  - "/livelihood-benefit-eligibility-median-income-application-202/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
 ---
 주거급여 수급 자격을 갖춘 서울 1인 가구라도 월 36만9,000원이 그대로 입금되는 것은 아닙니다. 2026년 선정 기준은 월 소득인정액 123만834원 이하이며 임차가구 지원액은 지역별 상한·실제 임차료·자기부담분으로 결정됩니다. 신청은 연중 가능하고 주민등록 주소지 행정복지센터나 복지로에서 접수합니다. [복지로 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201)와 [속초시 신청 안내](https://www.sokcho.go.kr/sc/fields/welfare/living/basic)에 따른 내용입니다.
 

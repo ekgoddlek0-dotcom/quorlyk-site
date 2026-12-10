@@ -12,6 +12,10 @@ sources:
     url: "https://reservation.knps.or.kr"
   - name: "국립공원공단: 국립공원 야영장 운영 및 시설 안내"
     url: "https://www.knps.or.kr"
+related:
+  - "/domestic-travel-booking-transport-admission-guide/"
+  - "/national-recreation-forest-reservation-guide/"
+  - "/national-park-trail-reservation-guide/"
 ---
 국립공원 야영장은 누구나 이용할 수 있으며, 국립공원공단 예약시스템(reservation.knps.or.kr)에서 사전 예약을 거쳐야 입실할 수 있습니다. 이용 요금은 야영지 유형과 시기에 따라 다르며, 가장 수요가 많은 자동차야영장(텐트 사이트) 기준 비수기 주중 1박 1만 5,000원, 성수기·주말 1박 1만 9,000원입니다(2026년 11월 26일 확인 기준, 세부 공원·시설별 요금은 공식 홈페이지 재확인 필요).
 

@@ -14,6 +14,10 @@ sources:
     url: "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001164"
   - name: "찾기쉬운 생활법령정보: 기초생활보장 생계급여 수급자 선정기준"
     url: "https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=672&ccfNo=2&cciNo=1&cnpClsNo=1"
+related:
+  - "/single-parent-child-care-allowance-2026/"
+  - "/housing-benefit-eligibility-rental-support-application-2026/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
 ---
 2026년 생계급여는 가구의 소득인정액이 기준 중위소득 32% 이하이고 부양의무자 기준을 충족하면 받을 수 있습니다. 2026년 기준 선정기준액은 1인 가구 월 82만 556원, 4인 가구 월 207만 8,316원이며, 선정기준액에서 가구의 소득인정액을 뺀 차액이 매달 20일 현금으로 지급됩니다. 신청은 연중 상시 가능하며 주소지 관할 읍·면·동 행정복지센터(주민센터) 방문 또는 온라인 복지로 누리집에서 접수합니다.
 

@@ -16,6 +16,10 @@ sources:
     url: "https://www.jeonju.go.kr/wansangu/planweb/board/view.9is?boardUid=ff8080818990c349018b1dbaa78e4b41&contentUid=ff8080818990c349018b041a87373953&dataUid=9be517a89eb4c412019ff0a5078f755d"
   - name: "한국자활복지개발원 자산형성포털: 사업소개"
     url: "https://hope.welfareinfo.or.kr/bsns/bsnsIntrcnAcc.do"
+related:
+  - "/youth-monthly-rent-support-eligibility-application/"
+  - "/veterans-honor-allowance-by-region/"
+  - "/livelihood-benefit-eligibility-median-income-application-202/"
 ---
 **청년내일저축계좌 11월분 납입 기한은 23일 월요일까지입니다.** 올해 선발된 청년이 이날까지 10만 원 이상 저축하면 11월분 정부지원금 30만 원이 적립됩니다. 2026년 신규 접수는 5월 4일부터 20일까지 복지로와 주소지 시·군·구 내 읍·면·동 행정복지센터에서 받았습니다. 대상은 월 근로·사업소득이 10만 원 이상이고 가구 소득인정액이 기준 중위소득 50% 이하인 만 15~39세 청년입니다. 2026년 11월 20일 확인 기준으로 복지로가 안내한 올해 모집 기간은 지났습니다. [복지로 모집 안내](https://m.bokjiro.go.kr/ssis-tem/cms/mob/news/news/1309724_1122.html) · [전주시 월별 납입 일정](https://www.jeonju.go.kr/wansangu/planweb/board/view.9is?boardUid=ff8080818990c349018b1dbaa78e4b41&contentUid=ff8080818990c349018b041a87373953&dataUid=9be517a89eb4c412019ff0a5078f755d)
 

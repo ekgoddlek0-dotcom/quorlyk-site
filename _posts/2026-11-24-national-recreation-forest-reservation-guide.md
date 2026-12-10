@@ -18,6 +18,10 @@ sources:
     url: "https://www.foresttrip.go.kr/com/cm/fileDownload.do?ATTCH_FILE_ID=181543&ATTCH_FILE_MSTER_ID=FILEMSTER_00160900"
   - name: "숲나들e: 자연휴양림 통합플랫폼 이용약관"
     url: "https://foresttrip.go.kr/pot/mc/ms/insertStplatAgreeView.do?hmpgId=FRIP"
+related:
+  - "/national-park-campsite-reservation-fees/"
+  - "/domestic-travel-booking-transport-admission-guide/"
+  - "/national-park-trail-reservation-guide/"
 ---
 12월 31일에 묵을 국립자연휴양림을 찾는다면 **11월 25일 오전 9시**에 숲나들e를 확인하면 됩니다. 숲나들e 회원은 로그인해 12월 30·31일에 남은 시설을 선착순으로 예약할 수 있습니다. 12월분 주말 추첨과 당첨자 결제는 이미 끝났습니다. 숙박료는 객실과 날짜에 따라 다릅니다. 국립지리산자연휴양림의 4인실 ‘덕평봉’은 1박에 비수기 주중 4만 5천 원, 성수기·주말 8만 2천 원입니다. 일정과 요금은 **2026년 11월 24일 확인 기준**입니다. [12월 예약 공지](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448) · [국립지리산자연휴양림 요금표](https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0190&menuId=004002005&ruleId=205)
 

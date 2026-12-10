@@ -16,6 +16,10 @@ sources:
     url: "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309157_1114.html"
   - name: "국가법령정보센터: 장애인연금법 일부개정법률 및 부칙"
     url: "https://www.law.go.kr/lsInfoP.do?lsiSeq=291327"
+related:
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/veterans-honor-allowance-by-region/"
+  - "/bokjiro-basic-pension-spouse-mobile-consent/"
 ---
 장애인연금과 장애수당 차이는 같은 기초생활수급자라도 한 사람은 월 6만 원, 다른 사람은 월 최대 43만 9,700원을 받을 수 있다는 데서 드러납니다. 18세 이상 등록장애인 중 장애인연금법상 중증이고 소득인정액이 단독 월 140만 원·부부 월 224만 원 이하라면 장애인연금을, 법상 중증에 해당하지 않으면서 기초생활수급자나 차상위계층이라면 장애수당을 확인할 차례입니다. 장애수당은 보장시설 수급자의 경우 월 3만 원입니다. 두 급여 모두 연중 전국 읍·면·동 주민센터나 복지로에서 신청할 수 있으며, 지급은 원칙적으로 신청한 달부터 계산합니다. [보건복지부 장애인연금 안내](https://www.mohw.go.kr/menu.es?mid=a10710030100) · [보건복지부 장애수당 안내](https://www.mohw.go.kr/menu.es?mid=a10710030200)
 

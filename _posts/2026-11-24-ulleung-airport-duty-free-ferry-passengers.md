@@ -16,6 +16,10 @@ sources:
     url: "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1022613567"
   - name: "아주경제: 울릉공항 지정면세점, 여객선 관광객은 혜택 못 받나"
     url: "https://www.ajunews.com/view/20261122094051322"
+related:
+  - "/domestic-travel-booking-transport-admission-guide/"
+  - "/national-recreation-forest-reservation-guide/"
+  - "/bukhansan-beginner-hiking-trails/"
 ---
 울릉도 왕복 배표를 끊었다면 지금은 울릉공항 지정면세점을 이용할 수 없습니다. **2026년 11월 24일 확인 기준**, 울릉공항은 아직 개항하지 않았고 지정면세점도 운영을 시작하지 않았습니다. 개항 후 여객선 승선권으로 구매할 수 있을지는 미정입니다. 울릉도에 적용할 면세 구매 한도, 구매 시작일, 매장이나 예약 접수처도 공개된 자료에서 확인할 수 없습니다. [경상북도 울릉공항 관련 보도자료](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) · [아주경제의 한국공항공사 취재](https://www.ajunews.com/view/20261122094051322)
 

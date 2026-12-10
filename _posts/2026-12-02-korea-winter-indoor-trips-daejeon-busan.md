@@ -14,6 +14,10 @@ sources:
     url: "https://www.mmk.or.kr/"
   - name: "공공기관 알리오플러스: 국립해양박물관 시설 정보"
     url: "https://www.alioplus.go.kr/facilities/facltDetail.do?facltSeq=2399&typ=region"
+related:
+  - "/seoul-public-museums-admission-reservation/"
+  - "/gyeongnam-winter-coastal-trip-geoje/"
+  - "/korea-travel-course-visitkorea-guide/"
 ---
 12월 겨울 실내 여행지에서 토요일 오후 5시 30분에 도착하면, 대전 국립중앙과학관은 관람이 끝나고 부산 국립해양박물관은 본관 입장 마감까지 1시간이 남습니다. 낮에 방문한다면 두 곳 모두 무료 전시를 볼 수 있습니다. 대전에서 창의나래관·천체관 같은 유료관을 이용하려면 과학관 누리집에서 예약하고 발권합니다. 부산에서 어린이박물관을 찾는 개인 관람객은 누리집 중단 기간에 2층 안내데스크에서 당일 선착순으로 접수합니다. 요금과 운영시간, 접수 방식은 2026년 12월 2일 확인 기준입니다. [대전 관람 안내](https://science.go.kr/mps/cntnts/1021/moveCntnts.do) · [부산 운영 안내](https://www.mmk.or.kr/) · [부산 관람료 안내](https://www.alioplus.go.kr/facilities/facltDetail.do?facltSeq=2399&typ=region)
 

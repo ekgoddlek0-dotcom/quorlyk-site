@@ -18,6 +18,10 @@ sources:
     url: "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B14&prdDvcd=T"
   - name: "국립공원공단: 북한산국립공원 코스별 난이도와 실시간 통제정보"
     url: "https://public.knps.or.kr/front/portal/visit/visitCourseSubMain.do?menuNo=7020092&parkId=121500&parkNavGb=epil_viewNews&vnewsId=VNEWSM002186"
+related:
+  - "/national-park-trail-reservation-guide/"
+  - "/domestic-travel-booking-transport-admission-guide/"
+  - "/national-recreation-forest-reservation-guide/"
 ---
 11월 북한산 첫 산행은 대서문에서 돌아서면 왕복 1.6km입니다. 북한산국립공원 입장료는 무료이고, 대서문 구간과 둘레길 내시묘역길은 개방 시간에 별도 예약 없이 걸을 수 있습니다. 지하철 3호선 구파발역에서 704번 버스로 갈아타고 북한산성입구에 내리면 두 코스에 접근할 수 있습니다. [서울관광재단 북한산국립공원 안내](https://korean.visitseoul.net/area/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/KOP000369) · [서울시 내시묘역길 교통 안내](https://mediahub.seoul.go.kr/archives/2020039)
 

@@ -18,6 +18,10 @@ sources:
     url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
 enriched: 2026-11-24
 last_modified_at: 2026-11-24
+related:
+  - "/national-tax-refund-check-hometax-application/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/government-benefits-subsidy24-bokjiro-guide-2026/"
 ---
 국민연금은 가입기간이 10년 이상이면 출생연도별 지급개시연령부터 노령연금을 받을 수 있으며, 개인별 예상 월 수령액은 국민연금공단 홈페이지나 ‘내 곁에 국민연금’ 앱에서 본인 인증 후 확인할 수 있습니다. 실제 수령은 요건을 갖춘 뒤 별도로 청구해야 하며, 신청처는 공단 지사·홈페이지·앱 등입니다. 아래 내용은 **2026년 10월 18일 확인 기준**으로, 신청 전 공식 사이트에서 최신 안내를 재확인해야 합니다.
 

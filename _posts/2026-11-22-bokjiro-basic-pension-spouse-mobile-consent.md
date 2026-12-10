@@ -16,6 +16,10 @@ sources:
     url: "https://ma.nps.or.kr/pnsgdnc/nscvrgdata/getOHAE0002M1.do?hmpgBbsCd=BS20240145&hmpgCd=01&menuId=MN24000898&pageIndex=1&pstId=ZZ202600000000001275&searchGbu=&searchText=&sortSe=FR"
   - name: "국민연금공단: 기초연금서비스"
     url: "https://www.nps.or.kr/pbcpgdnc/mainbiz/getOHAG0059M0.do"
+related:
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/disability-pension-vs-disability-allowance/"
+  - "/government-benefits-subsidy24-bokjiro-guide-2026/"
 ---
 기초연금 신청서를 한 사람이 복지로에서 작성하면 금융정보 제공 동의 화면은 배우자의 휴대폰에서도 열 수 있습니다. 국민연금공단이 11월 20일 소개한 방식으로, **배우자는 자기 휴대폰에 온 안내 문자 속 링크를 눌러 동의**하면 됩니다. 2026년 11월 22일 확인 기준, 만 65세 이상이고 월 소득인정액이 단독가구 247만 원, 부부가구 395만 2,000원 이하면 소득 기준을 충족합니다. 단독가구 지급액은 월 최대 34만 9,700원입니다. 만 65세 생일이 든 달의 한 달 전부터 복지로에서 신청할 수 있고, 이미 만 65세 이상이라면 연중 신청할 수 있습니다. 방문 신청은 행정복지센터나 국민연금공단 지사에서 받습니다. [복지로 개편 안내](https://blog.bokjiro.go.kr/1920) · [국민연금공단 기초연금 안내](https://www.nps.or.kr/pbcpgdnc/mainbiz/getOHAG0059M0.do)
 

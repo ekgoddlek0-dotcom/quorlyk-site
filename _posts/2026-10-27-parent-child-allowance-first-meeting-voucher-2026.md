@@ -24,6 +24,10 @@ sources:
     url: "https://www.kihasa.re.kr/api/kihasa/file/download?seq=26102"
 enriched: 2026-11-30
 last_modified_at: 2026-11-30
+related:
+  - "/parental-leave-benefit-eligibility-amount-application/"
+  - "/energy-voucher-eligibility-amount-application-usage/"
+  - "/earned-income-child-tax-credit-2026/"
 ---
 부모급여·아동수당은 출생 후 60일 이내 신청 여부에 따라 출생월부터 받을 수 있는지가 달라집니다. 부모급여는 0세 월 100만원·1세 월 50만원, 아동수당은 기본 월 10만원에 지역별 추가액이 있으며 첫만남이용권은 첫째 200만원·둘째 이상 300만원입니다. 출생신고와 함께 주민센터 또는 정부24의 행복출산 원스톱 서비스로 통합 신청할 수 있으며 아래 내용은 **2026년 10월 27일 확인 기준**입니다.
 

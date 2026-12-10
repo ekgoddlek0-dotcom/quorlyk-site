@@ -18,6 +18,10 @@ sources:
     url: "https://fsc.go.kr/po010101/73610"
 enriched: 2026-12-06
 last_modified_at: 2026-12-06
+related:
+  - "/kinfa-loan-eligibility-application/"
+  - "/improve-credit-score-nice-kcb/"
+  - "/national-tax-refund-check-hometax-application/"
 ---
 대출 이자가 부담된다면 먼저 내 계약에 적용된 **우대금리**와 대출 후 달라진 신용상태를 확인해야 합니다. 우대금리는 금융회사가 정한 조건에 따라 대출금리를 낮춰 주는 항목입니다. 대출을 받은 뒤 취업·승진이나 신용평점 상승 등으로 신용상태가 좋아졌다면 대출받은 금융회사에 **금리인하요구권**도 신청할 수 있습니다. 인하 폭은 정해져 있지 않고 심사 결과에 따라 달라집니다. 신청은 해당 금융회사 영업점에서 할 수 있으며, 개인대출은 모바일·인터넷뱅킹도 이용할 수 있습니다.
 

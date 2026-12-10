@@ -18,6 +18,10 @@ sources:
     url: "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/travel-tips/environment?hl=zh-hk"
 enriched: 2026-12-04
 last_modified_at: 2026-12-04
+related:
+  - "/overseas-travel-insurance-guide/"
+  - "/visit-japan-web-preparation/"
+  - "/national-park-trail-reservation-guide/"
 ---
 비행기에 술을 가져갈 수 있지만, 국제선에서는 병에 조금만 남았어도 용기가 100mL를 넘으면 일반적인 기내 액체류 반입 기준을 통과하지 못합니다. 위탁은 도수가 중요합니다. 인천공항 안내상 알코올 도수 24% 초과·70% 이하 술은 1인당 5L까지 위탁할 수 있고, 70% 초과는 기내·위탁 모두 불가합니다. 가져온 술을 마시는 것은 별개이며, 대한항공은 개인 소지 주류의 기내 음용을 금지합니다.
 

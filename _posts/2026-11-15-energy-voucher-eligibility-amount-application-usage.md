@@ -18,6 +18,10 @@ sources:
     url: "https://www.energyv.or.kr/info/apl_info.do"
   - name: "한국에너지공단: 에너지바우처 사용안내"
     url: "https://www.energyv.or.kr/info/use_info.do"
+related:
+  - "/parent-child-allowance-first-meeting-voucher-2026/"
+  - "/parental-leave-benefit-eligibility-amount-application/"
+  - "/housing-benefit-eligibility-rental-support-application-2026/"
 ---
 겨울 난방비 에너지바우처, 1인 세대 지원액 295,200원은 매달 받는 돈이 아니라 2026년도 총액입니다. 생계·의료·주거·교육급여 수급자이면서 본인 또는 세대원이 노인·영유아 등 지정 조건에 해당해야 합니다. 지원액은 세대당 총 295,200~701,300원이며 신청은 2026년 12월 31일까지 주민등록상 거주지 행정복지센터 또는 복지로에서 가능합니다. 겨울 사용 기한은 2027년 5월 31일입니다. [정부 신청 안내](https://www.korea.kr/news/policyNewsView.do?newsId=148966678)
 

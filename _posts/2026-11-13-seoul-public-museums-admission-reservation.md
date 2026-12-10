@@ -16,6 +16,10 @@ sources:
     url: "https://museum.seoul.go.kr/www/guide/vis.jsp?sso=ok"
   - name: "서울시립미술관: 야외조각전시 및 서소문본관 관람 안내"
     url: "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=181116"
+related:
+  - "/korea-winter-indoor-trips-daejeon-busan/"
+  - "/gyeonggi-public-arboretums-admission-closing-days/"
+  - "/national-park-trail-reservation-guide/"
 ---
 11월 서울 가볼만한 곳으로 서울시립미술관 서소문본관을 골랐다면, 주말 오후 5시 30분 도착은 늦습니다. 동절기 주말에는 오후 6시에 관람을 마치지만 입장은 오후 5시까지입니다. 무료 전시를 찾는 일반 관람객은 국립중앙박물관 상설전시, 서울역사박물관, 서울시립미술관의 무료 전시를 살펴볼 수 있습니다. 다만 유료 특별전은 별도이며 국립중앙박물관 어린이박물관은 무료여도 온라인 예약이 필수입니다. 예약은 관람일 14일 전 00시부터 공식 예약 화면에서 가능합니다.
 

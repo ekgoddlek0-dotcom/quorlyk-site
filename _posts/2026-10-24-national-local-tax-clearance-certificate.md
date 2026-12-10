@@ -20,6 +20,10 @@ sources:
     url: "https://m1.gimpo.go.kr/portal/selectBbsNttView.do?bbsNo=303&deleteAt=N&key=2677&nttNo=744470&pageIndex=6&pageUnit=10&searchCnd=all"
 enriched: 2026-11-28
 last_modified_at: 2026-11-28
+related:
+  - "/national-tax-refund-check-hometax-application/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/parent-child-allowance-first-meeting-voucher-2026/"
 ---
 조세 체납 확인용 납세증명서는 국세용 한 장으로 지방세까지 증명할 수 없습니다. 본인이 온라인으로 신청할 때 국세는 홈택스·손택스, 지방세는 정부24를 이용하며 두 증명서 모두 발급 수수료가 없습니다. 정해진 모집 마감일이 있는 신청이 아니라 제출 일정에 맞춰 발급하는 서류로, 유효기간은 원칙적으로 발급일부터 30일이지만 실제 증명서에 적힌 만료일을 확인해야 합니다.
 

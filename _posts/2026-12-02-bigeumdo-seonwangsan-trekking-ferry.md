@@ -18,6 +18,10 @@ sources:
     url: "https://island.theksa.co.kr/"
   - name: "한국해양교통안전공단: 여객선 운항증명서 발급 조회"
     url: "https://www.komsa.or.kr/prog/crtfctSailing/kor/sub03_0206/list.do?searchJbcd=F"
+related:
+  - "/gyeongnam-winter-coastal-trip-geoje/"
+  - "/korail-naeilro-pass-price-seat-reservation/"
+  - "/bukhansan-beginner-hiking-trails/"
 ---
 상암마을에 차를 세우고 선왕산을 넘으면 산행은 하트전망대에서 끝납니다. **신안 비금도 선왕산 트레킹**은 상암마을에서 그림산과 선왕산을 거쳐 하누넘해수욕장과 하트전망대까지 잇는 **7.4km, 약 4시간** 코스로 잡을 수 있습니다. 비금도 배편은 암태 **남강 → 비금 가산**부터 조회하면 됩니다. 일반 여행객은 한국해운조합 여객선예매에서 방문일의 양방향 배편과 운임을 확인하고, 온라인 예매가 열려 있는 편의 승선권을 살 수 있습니다. 실제 결제액은 선택한 편의 일반 여객 운임을 기준으로 확인합니다. [선왕산 산행길잡이](https://www.cnuhch.com/uploads/board/B0033/202501210103084660.pdf#page=19) · [한국해운조합 여객선예매](https://island.theksa.co.kr/)
 

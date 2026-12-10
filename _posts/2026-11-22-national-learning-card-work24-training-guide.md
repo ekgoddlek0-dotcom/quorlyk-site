@@ -14,6 +14,10 @@ sources:
     url: "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?action=trnnCrsInf0Post.do"
   - name: "고용24: 국민취업지원제도 취업지원신청 소개"
     url: "https://www.work24.go.kr/ua/z/z/1300/selectEmssRqutIntro.do"
+related:
+  - "/culture-nuri-card-eligibility-benefits-where-to-use-2026/"
+  - "/national-employment-support-type1-type2-allowance/"
+  - "/kinfa-loan-eligibility-application/"
 ---
 국민내일배움카드에 기본 한도 300만 원이 있어도 승인 훈련비가 60만 원이고 본인부담률이 15%인 과정에는 9만 원을 직접 냅니다. 발급 제외 조건에 해당하지 않는 구직자와 재직자 등은 고용24 또는 거주지 관할 고용센터에서 상시 신청할 수 있습니다. 기본 한도 300만 원은 5년간 쓸 수 있고 추가 지원 요건을 충족하면 총 500만 원까지 받을 수 있습니다. 11·12월에 들을 수업은 고용24에서 개강일을 지정해 찾고 모집 여부는 과정별로 확인하면 됩니다. [고용24 카드 발급안내](https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do) · [고용24 훈련 통합검색](https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?action=trnnCrsInf0Post.do)
 

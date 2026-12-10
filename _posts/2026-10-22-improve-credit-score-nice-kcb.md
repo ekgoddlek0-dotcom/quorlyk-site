@@ -22,6 +22,10 @@ sources:
     url: "https://gongsi.crefia.or.kr/portal/financialProdInfo/creditLendingProd"
 enriched: 2026-11-26
 last_modified_at: 2026-11-26
+related:
+  - "/loan-preferential-interest-rate-reduction-request/"
+  - "/national-tax-refund-check-hometax-application/"
+  - "/kinfa-loan-eligibility-application/"
 ---
 같은 사람의 신용점수인데 NICE와 KCB 화면에 서로 다른 숫자가 표시됩니다. 신용점수 올리는 방법을 찾는 개인이라면 먼저 두 회사의 평가내역을 확인하고 연체 관리와 성실납부정보 제출부터 시작하면 됩니다. 지원금을 신청하는 제도가 아니므로 지급액이나 공통 신청 마감일은 없으며 점수가 얼마나 오르는지도 개인별로 다릅니다.
 

@@ -22,6 +22,10 @@ sources:
     url: "https://www.gwangjin.go.kr/portal/main/contents.do?menuNo=200792"
 enriched: 2026-11-27
 last_modified_at: 2026-11-27
+related:
+  - "/gift-tax-children-deduction-filing/"
+  - "/freelancer-comprehensive-income-tax-filing/"
+  - "/housing-subscription-first-priority-income-deduction/"
 ---
 상속세가 0원이어도 부모님 집의 취득세는 따로 생길 수 있습니다. 집을 상속받은 자녀는 전체 상속재산과 공제로 상속세를 계산하고 주택 취득에 대한 취득세도 별도로 확인해야 하며, 일반적인 국내 상속의 신고·납부 기한은 모두 사망한 달의 말일부터 6개월 이내입니다. 상속세는 홈택스 또는 관할 세무서, 취득세는 집 소재지 관할 시·군·구에서 처리하는 세금입니다.
 

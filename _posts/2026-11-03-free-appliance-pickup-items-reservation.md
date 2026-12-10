@@ -20,6 +20,10 @@ sources:
     url: "https://www.gwanak.go.kr/site/enews/news/news_view.do?aid=12594&newsid=1628"
 enriched: 2026-12-03
 last_modified_at: 2026-12-03
+related:
+  - "/bulky-waste-disposal-report-fees-location/"
+  - "/driving-license-renewal-online-guide/"
+  - "/move-in-report-fixed-date-online/"
 ---
 냉장고는 1개만 있어도 폐가전 무상 방문수거를 신청할 수 있습니다. 폐가전 처리를 원하는 국민이 이용하는 무료 서비스이며 공식 배출예약 사이트 또는 전화 1599-0903에서 신청합니다. 신청할 때 배출 품목과 수량, 희망 날짜를 정하고 수거 담당자와 일정을 조정합니다. 작은 가전은 별도의 수량 기준이 있으므로 물건을 밖으로 옮기기 전에 대상부터 확인해야 합니다. [정부 서비스 안내](https://gonggam.korea.kr/gonggamWeb/publication/pdf/2026_K_ladder_of_hope.pdf)
 

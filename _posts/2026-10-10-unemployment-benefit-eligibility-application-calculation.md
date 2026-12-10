@@ -28,6 +28,10 @@ sources:
     url: "https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systClId=SC00000254&systCnntId=CI00001715&systId=SI00000411&upprSystClId="
 enriched: 2026-11-20
 last_modified_at: 2026-11-20
+related:
+  - "/parental-leave-benefit-eligibility-amount-application/"
+  - "/national-employment-support-type1-type2-allowance/"
+  - "/maternity-spouse-childbirth-leave-benefits/"
 ---
 실업급여 중 구직급여는 일반 상용근로자 기준으로 퇴사 전 18개월 동안 피보험단위기간이 180일 이상이고, 비자발적 퇴사 등 요건을 충족하며 재취업활동을 하는 사람이 대상입니다. 2026년 적용 대상자의 하루 지급액은 8시간 근로 기준 하한 66,048원·상한 68,100원이며, 지급일수는 120~270일입니다. 퇴사 후 고용24에서 구직등록과 교육을 진행하고 거주지 관할 고용센터에서 신청해야 하며, 원칙적으로 퇴사 다음 날부터 12개월 안에 지급까지 마쳐야 합니다.
 

@@ -18,6 +18,10 @@ sources:
     url: "https://www.nts.go.kr/nts/na/ntt/selectNttList.do?bbsId=30000&mi=2243"
 enriched: 2026-12-04
 last_modified_at: 2026-12-04
+related:
+  - "/national-tax-refund-check-hometax-application/"
+  - "/year-end-tax-deduction-preparation/"
+  - "/earned-income-child-tax-credit-2026/"
 ---
 소득세를 포함해 **3.3%를 떼고 보수를 받았어도 종합소득세 신고가 끝난 것은 아닙니다.** 사업소득이 있는 프리랜서는 원칙적으로 다음 해에 신고하며 납부액이나 환급액은 소득·경비·공제와 미리 낸 세금에 따라 달라집니다. 홈택스에서 처리할 수 있고 2025년 소득의 일반 정기신고 기한은 2026년 6월 1일까지였습니다. 지금 미신고 사실을 알았다면 기한후신고를 확인해야 합니다. [국세청 종합소득세 안내](https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7664&mi=2224)
 

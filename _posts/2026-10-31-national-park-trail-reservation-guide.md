@@ -20,6 +20,10 @@ sources:
     url: "https://res.knps.or.kr/bbs/notice/20260604014324558.pdf"
 enriched: 2026-12-01
 last_modified_at: 2026-12-01
+related:
+  - "/korea-festival-schedule-by-region-date/"
+  - "/seoul-public-museums-admission-reservation/"
+  - "/everland-admission-all-day-pass-price-discount/"
 ---
 주말에 북한산 우이령을 걷는다면 국립공원 탐방로 예약부터 확인해야 합니다. 예약 대상 구간을 이용할 사람은 국립공원공단 예약시스템에서 신청하며, 일반적인 마감은 이용 전날 오후 2시 전이지만 우이령과 노고단은 당일 오후 4시까지 예약할 수 있습니다. 탐방로 예약 자체의 요금은 확인한 공식 안내에서 명확히 확인되지 않아 단정할 수 없으며, 아래 운영일·시간과 규정은 **2026년 10월 31일 확인 기준**입니다.
 

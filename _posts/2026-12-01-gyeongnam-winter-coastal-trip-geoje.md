@@ -14,6 +14,10 @@ sources:
     url: "https://access.visitkorea.or.kr/ms/detail.do?cotId=23a94ebe-019f-423b-928f-74950545e5ed"
   - name: "거제시: 거제 파노라마 케이블카 시설 및 이용안내"
     url: "https://tour.geoje.go.kr/index.geoje?menuCd=DOM_000008502004017000"
+related:
+  - "/korea-winter-indoor-trips-daejeon-busan/"
+  - "/korea-travel-course-visitkorea-guide/"
+  - "/bigeumdo-seonwangsan-trekking-ferry/"
 ---
 12월 경남 가볼만한 곳을 찾는다면, 거제에서는 풍차가 선 바닷가 언덕까지 입장료 0원으로 걸을 수 있습니다. 겨울 바다를 가까이서 보고 싶은 날에는 상시 개방하는 바람의언덕에 예약 없이 가면 됩니다. 높은 곳에서 섬과 해안선을 보고 싶다면 거제 파노라마 케이블카의 일반 캐빈이 대안입니다. 한국관광공사 안내 요금은 성인 1명 1만 8천 원이며, 거제시 관광 안내에 연결된 운영사 홈페이지에서 온라인 예매로 들어갈 수 있습니다. 케이블카를 고른 날에는 현장에 도착하기 전에 매표 마감 시각부터 확인하는 편이 좋습니다. [한국관광공사 거제 여행코스](https://access.visitkorea.or.kr/cos/detail.do?cotId=d3a8af91-07e7-4a75-987e-b57993c62f7e) · [거제시 케이블카 이용안내](https://tour.geoje.go.kr/index.geoje?menuCd=DOM_000008502004017000)
 

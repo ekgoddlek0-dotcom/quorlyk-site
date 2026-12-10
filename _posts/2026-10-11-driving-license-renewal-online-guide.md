@@ -20,6 +20,10 @@ sources:
     url: "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110202&flSeq=152756091"
 enriched: 2026-11-21
 last_modified_at: 2026-11-21
+related:
+  - "/passport-reissue-guide/"
+  - "/move-in-report-fixed-date-online/"
+  - "/free-appliance-pickup-items-reservation/"
 ---
 운전면허 갱신은 1종과 70세 이상 2종이면 적성검사 대상이며, 70세 미만 2종은 신체검사 없이 갱신하는 절차입니다. 일반 면허증 기준 수수료는 적성검사 16,000원, 2종 갱신 10,000원이며, 신청 기간은 안전운전 통합민원 마이페이지에서 확인합니다. 온라인 신청은 안전운전 통합민원에서 진행하고, 새 면허증은 본인이 방문해 수령하는 방식입니다.
 

@@ -20,6 +20,10 @@ sources:
     url: "https://www.fss.or.kr/main/prc/is/sub/is014.jsp"
 enriched: 2026-11-28
 last_modified_at: 2026-11-28
+related:
+  - "/electricity-progressive-rates-welfare-discount/"
+  - "/driving-license-renewal-online-guide/"
+  - "/kma-hourly-weather-rain-probability-feels-like-temperature/"
 ---
 자동차 보험 갱신 안내 문자를 받았다면 보험료만 비교하지 말고 할인 특약부터 확인하는 것이 좋습니다. 마일리지·블랙박스·자녀 할인은 대부분의 손해보험사가 운영하지만, 그냥 갱신하면 적용되지 않거나 서류를 내지 않아 할인을 못 받는 경우가 있습니다. 이 글은 세 가지 특약의 대상과 조건, 제출 서류, 비교하는 곳을 2026년 10월 24일 확인 기준으로 정리했습니다.
 

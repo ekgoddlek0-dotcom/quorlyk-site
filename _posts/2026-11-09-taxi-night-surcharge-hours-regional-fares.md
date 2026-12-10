@@ -16,6 +16,10 @@ sources:
     url: "https://www.busan.go.kr/depart/ahtaxi03"
   - name: "뉴스1: 택시비, 심야 이어 요일별 할증도 가능해진다…국토부 훈령 개정 추진"
     url: "https://www.news1.kr/realestate/general/6346045"
+related:
+  - "/electricity-progressive-rates-welfare-discount/"
+  - "/kma-hourly-weather-rain-probability-feels-like-temperature/"
+  - "/dementia-center-free-screening-eligibility-reservation-cost/"
 ---
 택시 할증, 서울에서는 밤 11시에 중형택시를 타면 기본요금부터 6,700원입니다. 심야 할증 시작은 서울 밤 10시, 부산 밤 11시이며 모두 다음 날 오전 4시까지입니다. 요일별 할증은 도입 근거를 마련한다는 추진 보도로, 이번 금요일부터 전국 택시비가 오른다는 뜻은 아닙니다. 별도 신청하는 제도가 아니라 해당 운행에 적용되는 요금입니다. 서울 금액은 [서울시 공식 안내](https://mediahub.seoul.go.kr/archives/2006817)를 기준으로 확인했습니다.
 

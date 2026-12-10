@@ -18,6 +18,10 @@ sources:
     url: "https://www.moel.go.kr/miniWageMain.do"
   - name: "고용노동부: 최저임금 근로자의 최소한의 권리"
     url: "https://www.moel.go.kr/mainpop2.do"
+related:
+  - "/health-insurance-calculation-employee-regional-dependent/"
+  - "/parental-leave-benefit-eligibility-amount-application/"
+  - "/unemployment-benefit-eligibility-application-calculation/"
 ---
 **2027년 최저임금은 시급 10,700원입니다. 월 2,236,300원은 주 40시간·월 209시간 기준으로 환산한 금액입니다.** 적용 기간은 2027년 1월 1일부터 12월 31일까지이며 원칙적으로 근로자를 사용하는 모든 사업장에 적용됩니다. 지원금처럼 따로 신청하는 제도가 아니므로 신청 기간이나 접수처는 없습니다. 아래 내용은 **2026년 11월 12일 확인 기준**입니다. [고용노동부 발표](https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744)와 [최저임금위원회 결정현황](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do)을 근거로 작성했습니다.
 

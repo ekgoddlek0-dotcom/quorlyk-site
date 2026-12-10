@@ -18,6 +18,10 @@ sources:
     url: "https://www.kca.go.kr/odr/pg/ma/pgProcssInfo2.do"
   - name: "한국소비자원: 온라인 피해구제 신청"
     url: "https://www.kca.go.kr/odr/pg/pr/aiCnSutList.do"
+related:
+  - "/korea-festival-schedule-by-region-date/"
+  - "/national-recreation-forest-reservation-guide/"
+  - "/korail-naeilro-pass-price-seat-reservation/"
 ---
 국내 숙박 예약 일방 취소로 총요금의 200%를 배상받는 기준은 **2026년 12월 3일 확인 기준, 시행일이 아직 확인되지 않았습니다.** 12월 3일은 공정거래위원회 개정안의 의견 제출 마감일입니다. 개정안은 정해진 축제·공연·체육행사가 열리는 지방자치단체에서 행사계획 발표 뒤 숙박업체가 정당한 사유 없이 예약을 취소하면, 계약금을 돌려주고 총 숙박요금의 두 배를 추가로 배상하는 내용입니다. 이미 예약이 취소됐다면 지금 1372에 상담할 수 있습니다. [공정거래위원회 개정안](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789325)
 

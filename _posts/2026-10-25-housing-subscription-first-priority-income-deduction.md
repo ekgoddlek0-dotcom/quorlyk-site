@@ -16,6 +16,10 @@ sources:
     url: "https://oland.kbstar.com/quics?cc=b030657%3Ab029684&isNew=N&page=C029533&prcode=DP01000620"
 enriched: 2026-11-29
 last_modified_at: 2026-11-29
+related:
+  - "/year-end-tax-deduction-preparation/"
+  - "/youth-leap-account-eligibility-contribution-early-withdrawal/"
+  - "/parental-leave-benefit-eligibility-amount-application/"
 ---
 연말정산을 앞두고 주택청약종합저축에 300만원을 넣었더라도 청약 1순위와 소득공제가 모두 보장되는 것은 아닙니다. 1순위는 주택 종류·지역에 따른 가입기간과 납입 요건으로 판단하며 소득공제는 총급여 7천만원 이하인 무주택 세대의 세대주 또는 그 배우자인 근로자 등이 대상입니다. 공제액은 최대 120만원이며 2026년 납입분은 가입은행에 2027년 2월 말까지 무주택확인서를 제출하고 연말정산 때 회사에 증빙을 내는 방식입니다.
 

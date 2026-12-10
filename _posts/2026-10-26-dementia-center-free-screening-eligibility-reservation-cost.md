@@ -21,6 +21,10 @@ sources:
 linked: skip
 enriched: 2026-12-05
 last_modified_at: 2026-12-05
+related:
+  - "/vehicle-inspection-reservation-change-guide/"
+  - "/driving-license-renewal-online-guide/"
+  - "/bulky-waste-disposal-report-fees-location/"
 ---
 치매 검사비 0원, 병원 뇌영상 촬영까지 모두 무료라는 뜻일까요? 치매안심센터의 인지선별검사는 무료이지만, 대상 연령은 지역 안내를 확인해야 하고 이후 병원 검사에는 별도의 지원 조건과 한도가 있습니다. 부모님 검사를 신청하려면 거주지 치매안심센터에 대상 여부와 예약일을 먼저 문의하면 됩니다. 김포시는 조기검진을 연중 운영한다고 안내합니다.
 

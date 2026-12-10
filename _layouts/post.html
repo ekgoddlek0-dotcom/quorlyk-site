@@ -46,6 +46,17 @@ layout: default
 
     <p class="ai-note"><small>자료 정리에 AI 도구를 썼고, 숫자·기준은 운영자가 공식 출처와 대조했습니다. <a href="{{ '/editorial/' | relative_url }}">작성 원칙</a></small></p>
 
+    {% comment %}2026-12-10 E-E-A-T: 모든 글 하단에 작성·검수자, 편집 기준, 공식 출처 수, 최종 확인일, 분류 허브{% endcomment %}
+    {% assign checked = page.last_modified_at | default: page.updated | default: page.date %}
+    <aside class="byline-box" aria-label="작성 정보">
+      <p><b>작성·검수</b> <a href="{{ '/about/#operator' | relative_url }}" rel="author">{{ site.author.name }}</a>
+      · <b>편집 기준</b> <a href="{{ '/editorial/' | relative_url }}">공식 자료 대조·정정 원칙</a>
+      {% if page.sources %}· <b>공식 출처</b> <a href="#sources">{{ page.sources.size }}곳</a>{% endif %}
+      · <b>최종 확인</b> <time datetime="{{ checked | date_to_xmlschema }}">{{ checked | date: '%Y.%m.%d' }}</time></p>
+      <p><small>금액·기간은 확인일 기준이며 바뀔 수 있습니다. 틀린 곳은 <a href="{{ '/contact/' | relative_url }}">문의</a>로 알려 주시면 고치고 수정일을 적습니다.
+      같은 분류 글 모음: <a href="{{ '/category/' | append: page.category | append: '/' | relative_url }}">{{ catname }}</a></small></p>
+    </aside>
+
     <div class="share">
       <span>이 글이 도움이 됐다면</span>
       <button type="button" class="btn" id="share"><i class="ph ph-share-network"></i>공유하기</button>

@@ -8,6 +8,8 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 defaults:
+  - scope: {path: "tools/hook-grader"}
+    values: {sitemap: false}
   - scope: {path: "", type: posts}
     values: {layout: post}
   - scope: {path: ""}
@@ -38,3 +40,6 @@ newsletter_name: "쿼릭 생활정보"
 newsletter_url: "https://quorlyk.substack.com/subscribe"
 newsletter_archive: "https://quorlyk.substack.com/archive"
 kmong_url: "https://kmong.com/gig/845178"
+
+# 2026-12-10 사이트 폴더 안 작업 파일은 공개하지 않는다
+exclude: [dns대기.log, dns대기.py, README.md, Gemfile, Gemfile.lock, node_modules, vendor]

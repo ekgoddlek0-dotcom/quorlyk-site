@@ -16,6 +16,10 @@ sources:
     url: "https://info.korail.com/info/selectBbsNttList.do?bbsNo=205&integrDeptCode=&key=817&pageIndex=7&searchCnd=all&searchCtgry=&searchKrwd="
   - name: "한국철도공사: 자유여행패스 이용약관"
     url: "https://www.korail.com/file/cubedata/COMMON/jfile/202504/18/2025041819647fb8f38770.pdf#page=52"
+related:
+  - "/korail-train-ticket-booking-refund-fees/"
+  - "/bigeumdo-seonwangsan-trekking-ferry/"
+  - "/korea-accommodation-cancellation-200-percent-compensation/"
 ---
 12월 기차여행에 내일로 패스 7만 원을 결제해도, 탈 열차의 좌석은 아직 정해지지 않습니다. **만 29세 이하 청년권은 선택 3일권 7만 원·연속 7일권 8만 원, 연령 제한 없는 일반권은 각각 10만 원·11만 원**입니다. 이용 시작일 7일 전부터 코레일+에서 구매할 수 있으며, 탑승 전에는 열차별 좌석권이나 입석권을 따로 발권해야 합니다. 2026년 12월 3일 확인 기준입니다. [코레일 요금·예매 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
 

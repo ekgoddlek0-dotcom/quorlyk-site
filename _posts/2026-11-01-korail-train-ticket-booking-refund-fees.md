@@ -18,6 +18,10 @@ sources:
     url: "https://www.korail.com/"
 enriched: 2026-12-02
 last_modified_at: 2026-12-02
+related:
+  - "/everland-admission-all-day-pass-price-discount/"
+  - "/korail-naeilro-pass-price-seat-reservation/"
+  - "/national-park-trail-reservation-guide/"
 ---
 코레일 기차표를 잘못 샀다면 **결제 후 10분 이내, 열차 출발 30분 전까지** 반환할 수 있는지 먼저 확인하십시오. 코레일은 이 조건에서 철도 통합회원에게 하루 2회까지 환불 위약금을 면제한다고 안내합니다. 기차표는 코레일+ 앱이나 코레일 홈페이지에서 예매할 수 있으며, 스마트폰 승차권은 출발 전 온라인으로 반환할 수 있습니다. 일반 승차권의 시점별 수수료는 이번에 확인한 공식 자료만으로 전체 구간을 확정하지 못했으므로 반환 화면에서 직접 확인해야 합니다.
 

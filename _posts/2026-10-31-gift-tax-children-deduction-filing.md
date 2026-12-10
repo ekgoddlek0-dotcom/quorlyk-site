@@ -20,6 +20,10 @@ sources:
     url: "https://www.nts.go.kr/webtv/na/ntt/selectNttInfo.do?mi=10675&nttSn=1335073"
 enriched: 2026-12-01
 last_modified_at: 2026-12-01
+related:
+  - "/inherited-parent-house-taxes-filing/"
+  - "/freelancer-comprehensive-income-tax-filing/"
+  - "/year-end-tax-deduction-preparation/"
 ---
 성년 자녀에게 현금 1억원을 처음 증여한다면 증여세 산출세액은 500만원입니다. 이전 10년간 받은 증여가 없고 다른 공제를 적용하지 않은 계산이며, 기한 내 신고하면 신고세액공제를 반영해 485만원이 됩니다. 증여받은 자녀가 증여일이 속한 달의 말일부터 3개월 이내에 홈택스나 관할 세무서에 신고합니다.
 

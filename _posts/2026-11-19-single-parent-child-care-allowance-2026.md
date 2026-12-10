@@ -14,6 +14,10 @@ sources:
     url: "https://www.bokjiro.go.kr"
   - name: "찾기쉬운 생활법령정보: 한부모가족 지원"
     url: "https://easylaw.go.kr"
+related:
+  - "/livelihood-benefit-eligibility-median-income-application-202/"
+  - "/disability-pension-vs-disability-allowance/"
+  - "/housing-benefit-eligibility-rental-support-application-2026/"
 ---
 한부모가족 아동양육비는 기준 중위소득 63% 이하인 저소득 한부모가족과 조손가족에게 만 18세 미만(취학 시 만 22세 미만) 자녀 1인당 월 21만 원을 지원하는 제도입니다. 만 24세 이하 청소년 한부모가족(기준 중위소득 65% 이하)은 자녀 1인당 월 35만 원을 받습니다. 신청은 연중 상시 가능하며, 읍·면·동 행정복지센터 방문 또는 복지로 누리집에서 온라인으로 접수합니다. 2026년 11월 19일 확인 기준이며, 세부 선정 기준은 매년 고시에 따라 달라질 수 있으므로 복지로와 여성가족부 안내를 함께 확인하시기 바랍니다.
 

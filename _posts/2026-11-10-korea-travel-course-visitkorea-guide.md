@@ -18,6 +18,10 @@ sources:
     url: "https://korean.visitkorea.or.kr/travelmonth/event.do"
   - name: "문화체육관광부: ‘2026 여행가는 가을’ 선포"
     url: "https://www.mcst.go.kr/site/s_notice/news/newsView.jsp?pRo=3&pSeq=5899"
+related:
+  - "/korea-festival-schedule-by-region-date/"
+  - "/accessible-tourism-wheelchair-stroller-guide/"
+  - "/national-park-trail-reservation-guide/"
 ---
 11월 가을여행, 가고 싶은 장소는 골랐는데 방문 순서가 비어 있다면 대한민국 구석구석의 ‘여행코스’부터 확인하면 됩니다. 한국관광공사가 운영하는 국내 여행 정보 서비스로, 공개된 코스는 별도 여행 신청이나 결제 없이 살펴볼 수 있습니다. 실제 여행비는 교통·숙박·입장료 등에 따라 달라지며 예약이 필요한 시설은 해당 운영처에서 따로 확인합니다. 출발점은 [대한민국 구석구석 공식 홈페이지](https://korean.visitkorea.or.kr/main/main.do)입니다.
 

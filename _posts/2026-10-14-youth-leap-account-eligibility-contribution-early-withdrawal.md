@@ -30,6 +30,10 @@ sources:
     url: "https://www.fsc.go.kr/no010101/87953"
 enriched: 2026-11-22
 last_modified_at: 2026-11-22
+related:
+  - "/youth-monthly-rent-support-eligibility-application/"
+  - "/kinfa-loan-eligibility-application/"
+  - "/housing-subscription-first-priority-income-deduction/"
 ---
 청년도약계좌에 지금 가입할 수 있는지부터 확인해야 합니다. **2026년 10월 14일 확인 기준, 신규 가입은 2025년 12월 31일까지 운영한 뒤 중단됐으며 기존 계좌는 월 70만원 한도·5년 만기·정부기여금 월 최대 3만 3천원 구조입니다.** 새 상품을 찾는 사람은 청년미래적금의 별도 모집 일정을, 이미 가입한 사람은 해지 시점과 사유에 따른 혜택 차이를 먼저 확인해야 합니다.
 

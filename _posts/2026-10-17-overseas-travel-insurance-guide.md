@@ -20,6 +20,10 @@ sources:
     url: "https://day.hanainsure.co.kr/download/prd?instype=15011&spctype=0&type=agree"
 enriched: 2026-11-24
 last_modified_at: 2026-11-24
+related:
+  - "/alcohol-on-plane-carry-on-checked-baggage-rules/"
+  - "/everland-admission-all-day-pass-price-discount/"
+  - "/korea-festival-schedule-by-region-date/"
 ---
 해외여행자보험은 여행 중 치료·입원이나 국내 이송에 대비하려는 사람이 출국 전에 확인할 보험입니다. 보험료는 개인 정보와 여행 일정, 선택한 보장을 넣어 조회해야 하며 보험다모아에서 비교하거나 보험사 공식 홈페이지·대리점·공항 내 보험회사 창구에서 가입할 수 있습니다. 고를 때는 해외 의료비와 구조·송환 보장을 먼저 확인하고 휴대품·항공 지연 특약의 지급 조건을 살펴보는 순서가 적절합니다.
 

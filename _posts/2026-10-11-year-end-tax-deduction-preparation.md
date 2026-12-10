@@ -26,6 +26,10 @@ sources:
     url: "https://ems.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7702&mi=2290"
 enriched: 2026-11-22
 last_modified_at: 2026-11-22
+related:
+  - "/freelancer-comprehensive-income-tax-filing/"
+  - "/housing-subscription-first-priority-income-deduction/"
+  - "/earned-income-child-tax-credit-2026/"
 ---
 연말정산을 준비하는 근로자라면 부양가족·월세·연금계좌·의료비부터 확인하는 것이 좋습니다. 요건을 충족한 월세는 연간 공제대상 지출액 1,000만원까지 15% 또는 17%, 연금저축과 퇴직연금계좌는 합산 납입액 900만원까지 12% 또는 15%의 소득세 세액공제가 가능합니다. 신청은 회사의 연말정산 절차에 따라 공제신고서와 증빙을 제출하는 방식이며, 다음 연도 2월분 급여 지급 때 정산하는 것이 원칙입니다.
 

@@ -25,6 +25,10 @@ sources:
 enriched: 2026-11-15
 linked: 2026-11-18
 last_modified_at: 2026-11-15
+related:
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/year-end-tax-deduction-preparation/"
+  - "/youth-monthly-rent-support-eligibility-application/"
 ---
 근로장려금·자녀장려금은 일을 통해 얻은 소득이 있는 가구가 소득·재산 등의 요건을 충족하면 신청할 수 있는 지원금입니다. 근로장려금은 가구별 최대 165만~330만원, 자녀장려금은 자녀당 최대 100만원이며, 정기 신청을 놓쳤다면 **2026년 12월 1일까지 홈택스 등에서 기한 후 신청**이 가능합니다. 아래 기준과 일정은 **2026년 10월 10일 확인 기준**으로, 신청 전 국세청 공식 안내를 다시 확인해야 합니다.
 

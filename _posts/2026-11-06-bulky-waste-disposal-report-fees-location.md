@@ -20,6 +20,10 @@ sources:
     url: "https://www.uljin.go.kr/index.uljin?menuCd=DOM_000000106003001002"
 enriched: 2026-12-06
 last_modified_at: 2026-12-06
+related:
+  - "/free-appliance-pickup-items-reservation/"
+  - "/dementia-center-free-screening-eligibility-reservation-cost/"
+  - "/vehicle-inspection-reservation-change-guide/"
 ---
 대형폐기물 버리는 법은 버릴 물건을 관할 시·군·구에 신고하고, 품목과 크기에 맞는 수수료를 낸 뒤 지정된 날짜와 장소에 내놓는 것입니다. 예를 들어 인천 부평구의 2026년 기준 1인용 침대 매트리스 수수료는 8,000원입니다. 전국 공통 가격은 아니므로 **물건을 배출할 주소지의 지자체 홈페이지에서 금액과 장소를 먼저 확인**해야 합니다. 이사 중이라면 새 주소지가 아닌 실제로 물건을 내놓을 곳을 기준으로 확인합니다.
 

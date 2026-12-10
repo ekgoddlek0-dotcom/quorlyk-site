@@ -20,6 +20,10 @@ sources:
     url: "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?MODE=twoView&SEQ=27&SEQ_HISTORY=595288"
 enriched: 2026-11-25
 last_modified_at: 2026-11-25
+related:
+  - "/national-pension-estimate-retirement-age/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
+  - "/minimum-wage-2027-hourly-monthly-effective-date/"
 ---
 건강보험료 계산 방법을 찾고 있다면, 같은 7.19%를 적용해도 직장가입자는 보수월액보험료를 회사와 나누고 지역가입자는 재산보험료까지 부담한다는 차이부터 확인해야 합니다. 피부양자는 소득·재산·부양요건을 모두 충족해야 하며 인정되면 별도 보험료 부담이 없습니다. 보험료율과 제도는 **2026년 10월 20일 확인 기준**이며 가입 신고는 자격이 바뀌는 시점에 회사 담당자나 국민건강보험공단을 통해 확인해야 합니다.
 

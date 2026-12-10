@@ -22,6 +22,10 @@ sources:
     url: "https://news.seoul.go.kr/traffic/archives/1659?listPage=1"
 enriched: 2026-11-23
 last_modified_at: 2026-11-23
+related:
+  - "/jeju-airport-city-seogwipo-bus-fares/"
+  - "/seoul-climate-card-vs-tmoney/"
+  - "/korail-train-ticket-booking-refund-fees/"
 ---
 인천공항에서 서울 시내로 갈 때 비용을 줄이려면 공항철도 일반열차, 서울역까지 정해진 시간에 이동하려면 직통열차부터 비교하면 됩니다. 서울역까지 일반열차 성인 교통카드 운임은 제1터미널 4,750원·제2터미널 5,350원이며 서울공항리무진은 성인 17,000원입니다. 별도 신청 자격은 없으며 열차는 역 발매기나 공식 예매 서비스, 버스는 운행사 매표 안내, 택시는 공항 지정 승차장을 이용하면 됩니다.
 

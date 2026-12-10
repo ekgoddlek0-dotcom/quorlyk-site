@@ -18,6 +18,10 @@ sources:
     url: "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000285290"
   - name: "고용노동부: 출산전후휴가 급여등 상한액 고시 개정안 행정예고"
     url: "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100031"
+related:
+  - "/parental-leave-benefit-eligibility-amount-application/"
+  - "/unemployment-benefit-eligibility-application-calculation/"
+  - "/parent-child-allowance-first-meeting-voucher-2026/"
 ---
 2026 출산전후휴가 급여는 **30일 기준 최대 220만원**, 배우자 출산휴가 급여는 **20일 기준 최대 168만4,210원**입니다. 두 급여 모두 고용보험 피보험 단위기간 180일 요건이 있으며 배우자 급여는 우선지원대상기업 소속 근로자가 대상입니다. 고용24 또는 관할 고용센터에서 신청하며 원칙적인 신청 마감은 휴가 종료 후 12개월 이내입니다. 다만 정부 급여 상한액과 회사에서 받을 임금은 구분해야 합니다. 금액은 [현행 상한액 고시](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000285290), 자격·기한은 아래 공식 안내에 따른 내용입니다.
 

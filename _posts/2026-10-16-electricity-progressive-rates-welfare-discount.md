@@ -20,6 +20,10 @@ sources:
     url: "https://www.evaluation.go.kr/upload2/atch/eval/20260608092610203.pdf"
 enriched: 2026-11-23
 last_modified_at: 2026-11-23
+related:
+  - "/electricity-bill-lookup-without-customer-number/"
+  - "/taxi-night-surcharge-hours-regional-fares/"
+  - "/move-in-report-fixed-date-online/"
 ---
 전기요금 누진제는 주택용 기준으로 평소 200·400kWh, 여름에는 300·450kWh를 경계로 구간이 나뉩니다. 복지할인은 생계·의료급여 수급자와 중증장애인이 평소 월 최대 1만6천원, 주거·교육급여 수급자는 1만원, 차상위계층은 8천원이며, 대상 자격이 있다면 한전 고객센터 123이나 주민센터에 신청을 문의하면 됩니다.
 

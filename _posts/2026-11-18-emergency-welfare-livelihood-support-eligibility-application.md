@@ -18,6 +18,10 @@ sources:
     url: "https://www.seocho.go.kr/site/seocho/04/10402090601002016101209.jsp"
   - name: "찾기쉬운 생활법령정보: 난방비 등 지원"
     url: "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=3&cciNo=1&cnpClsNo=5&csmSeq=90&popMenu=ov"
+related:
+  - "/national-employment-support-type1-type2-allowance/"
+  - "/youth-monthly-rent-support-eligibility-application/"
+  - "/basic-pension-eligibility-income-threshold-application-2026/"
 ---
 11월 난방비를 내야 하는데 월급이 끊겼다면, 긴급복지 생계지원 상담을 요청할 수 있습니다. 실직·폐업 등 인정되는 위기사유로 생계가 어려워지고 가구 소득·재산 기준을 충족하면, 2026년 기준 1인 가구 월 783,000원, 4인 가구 월 1,994,600원을 지원받을 수 있습니다. 별도 모집 공고를 기다리기보다 거주지 읍·면·동 주민센터나 시·군·구에 지원을 요청하면 됩니다. 전화는 국번 없이 129이며 긴급지원 상담은 24시간 가능합니다. [보건복지부 안내](https://www.mohw.go.kr/menu.es?mid=a10708010100), [생계지원 금액](https://www.easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=3&cciNo=1&cnpClsNo=1&csmSeq=90&popMenu=ov)
 

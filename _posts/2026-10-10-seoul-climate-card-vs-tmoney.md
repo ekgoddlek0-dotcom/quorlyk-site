@@ -28,6 +28,10 @@ sources:
     url: "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140663"
 enriched: 2026-11-20
 last_modified_at: 2026-11-20
+related:
+  - "/incheon-airport-to-seoul-transport/"
+  - "/everland-admission-all-day-pass-price-discount/"
+  - "/korea-travel-course-visitkorea-guide/"
 ---
 서울 여행에서 기후동행카드와 티머니 중 무엇을 살지는 이용 범위와 이동 횟수를 함께 비교해야 합니다. 특히 지금은 기존 기후동행카드 30일권이 종료되어, 예전의 월 정기권 안내를 그대로 적용하면 안 됩니다. 요금·운영 일정·구매 방법은 **2026년 10월 10일 확인 기준**이며, 구매 전 공식 사이트에서 변경 여부를 재확인해야 합니다.
 

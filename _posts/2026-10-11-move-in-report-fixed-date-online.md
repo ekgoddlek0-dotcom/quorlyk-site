@@ -26,6 +26,10 @@ sources:
     url: "https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=5&cciNo=1&cnpClsNo=1&csmSeq=1171&popMenu=ov"
 enriched: 2026-11-21
 last_modified_at: 2026-11-21
+related:
+  - "/driving-license-renewal-online-guide/"
+  - "/passport-reissue-guide/"
+  - "/free-appliance-pickup-items-reservation/"
 ---
 이사했다면 전입신고는 전입한 날부터 14일 이내에 정부24에서 본인이 무료로 신청할 수 있습니다. 주택 전월세 계약의 확정일자는 인터넷등기소에서 건당 500원에 신청하며, 전입신고와 별도로 부여 여부를 확인해야 합니다. 핵심 순서는 계약 후 확정일자 확보, 실제 입주 후 전입신고, 두 절차의 완료 확인입니다.
 

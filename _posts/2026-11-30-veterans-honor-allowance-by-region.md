@@ -18,6 +18,10 @@ sources:
     url: "https://mpva.go.kr/mpva/selectBbsNttView.do?bbsNo=28&key=141&nttNo=269708"
   - name: "복지로: 용인시 보훈대상자 등 지원(보훈명예수당)"
     url: "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001423"
+related:
+  - "/disability-pension-vs-disability-allowance/"
+  - "/culture-nuri-card-eligibility-benefits-where-to-use-2026/"
+  - "/youth-tomorrow-savings-account-eligibility-deposit-deadline/"
 ---
 같은 64세 국가유공자도 시의 지급 요건을 충족하면 보훈명예수당이 수원에서는 월 5만 원, 용인에서는 월 10만 원입니다. 수원은 65세 이상이면 월 10만 원이고 성남은 시가 안내한 국가유공자 대상 지급액이 월 20만 원입니다. 수원·용인은 자격을 갖춘 뒤 수시로 신청할 수 있으며 성남은 신규 대상자에게 주소지 동 행정복지센터 방문 신청을 안내합니다. 내 주소지에서 받을 금액과 첫 지급월은 주민등록상 주소를 관할하는 행정복지센터에 확인하면 됩니다. [수원시 안내](https://ksun.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_dong_geumgok&no=1875) · [용인시 안내](https://www.yongin.go.kr/home/www/www18/www18_01/www18_01_07/www18_01_07_01.jsp) · [성남시 안내](https://snvision.seongnam.go.kr/21074)
 

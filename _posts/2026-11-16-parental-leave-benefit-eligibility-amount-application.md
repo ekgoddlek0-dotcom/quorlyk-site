@@ -18,6 +18,10 @@ sources:
     url: "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031081237"
   - name: "고용복지플러스센터: 센터에서 하는 일·모성보호"
     url: "https://www.workplus.go.kr/intro/centerJob.do"
+related:
+  - "/maternity-spouse-childbirth-leave-benefits/"
+  - "/national-employment-support-type1-type2-allowance/"
+  - "/unemployment-benefit-eligibility-application-calculation/"
 ---
 육아휴직 급여는 일반 기준으로 첫 3개월 월 최대 250만원이지만 7개월째부터는 최대 160만원입니다. 기본 대상은 육아휴직 시작 전 고용보험 피보험단위기간이 180일 이상이고 육아휴직을 30일 이상 사용한 근로자입니다. 휴직 시작 후 1개월이 지난 뒤부터 종료 후 12개월 이내에 고용24 또는 관할 고용센터로 신청합니다. 아래는 **2026년 11월 16일 확인 기준**이며 부모 함께 육아휴직·한부모 특례는 금액이 다릅니다. [고용24 제도 안내](https://www.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000251&systId=SI00000402)
 

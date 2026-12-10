@@ -18,6 +18,10 @@ sources:
     url: "https://bus.jeju.go.kr/mobile/line/detailLine/405418201?alarmStationId=0&mode=normal&type=line"
   - name: "제주관광공사 비짓제주: 제주 버스 이용 안내와 현금 결제 정정"
     url: "https://www.youtube.com/watch?v=bMznuRl3dhU"
+related:
+  - "/incheon-airport-to-seoul-transport/"
+  - "/bukhansan-beginner-hiking-trails/"
+  - "/gyeongnam-winter-coastal-trip-geoje/"
 ---
 제주공항에서 중앙로·제주시청까지 가는 365번의 성인 교통카드 요금은 1,150원입니다. 중문관광단지는 5번 출구 앞에서 600번을 타고 서귀포버스터미널은 800번이나 급행 181·182번을 이용하면 됩니다. 성인 기준 600번은 구간별 1,300~5,500원, 800번은 1,300~5,000원, 급행은 교통카드 2,000~3,000원입니다. 공항에 도착한 뒤 해당 정류장에서 교통카드로 요금을 내고 타면 됩니다. [제주버스 시간표·요금](https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule) · [제주국제공항 승차 안내](https://www.airport.co.kr/jeju/cms/frCon/index.do?CONTENTS_NO=2&MENU_ID=100)
 

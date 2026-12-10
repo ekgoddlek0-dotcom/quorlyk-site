@@ -22,6 +22,10 @@ sources:
     url: "https://www.mt.co.kr/index.php/amp/culture/2026/09/07/2026090713263831565"
 enriched: 2026-11-25
 last_modified_at: 2026-11-25
+related:
+  - "/national-park-trail-reservation-guide/"
+  - "/korail-train-ticket-booking-refund-fees/"
+  - "/korea-festival-schedule-by-region-date/"
 ---
 에버랜드 종일권 대인 정상가는 2026년 11월 65,000원, 12월 55,000원입니다(2026년 11월 1일 공식 이용요금 확인 기준). 10월 방문분에 안내됐던 제휴카드 본인 35,500원은 지난 기간 가격이며, 11월 이후 제휴카드 할인가는 공식 화면에서 확인이 필요합니다. ‘입장권’이라는 이름만으로 입장만 가능한 별도 표라고 판단하면 안 되며 공식 판매 상품의 권종과 이용 범위를 확인해야 합니다. 일반 방문객은 공식 스마트예약에서 방문일과 인원을 선택해 구매할 수 있으며, 제휴카드 할인의 대상과 조건은 결제 전에 상품 화면에서 확인해야 합니다.
 

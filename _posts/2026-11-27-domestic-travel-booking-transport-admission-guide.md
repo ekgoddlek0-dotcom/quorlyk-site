@@ -18,6 +18,10 @@ sources:
     url: "https://korean.visitkorea.or.kr"
   - name: "국가유산청 궁능유적본부: 4대 궁·종묘 관람 안내"
     url: "https://royal.khs.go.kr"
+related:
+  - "/national-park-campsite-reservation-fees/"
+  - "/national-recreation-forest-reservation-guide/"
+  - "/temple-stay-booking-cost-programs/"
 ---
 국내 여행은 **숙박·야영장 예약 → 장거리·시내 교통 예매 → 관광지 입장료 및 휴관일 확인** 순서로 공식 사이트에서 조회해야 일정과 예산을 정확히 맞출 수 있습니다. 민간 예약 플랫폼은 수수료가 붙거나 공공시설 잔여 물량이 실시간으로 반영되지 않는 경우가 많아, 각 기관이 운영하는 공식 누리집에서 개시 일정과 취소 규정을 먼저 확인하는 것이 안전합니다.
 

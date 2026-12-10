@@ -18,6 +18,10 @@ sources:
     url: "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787109&pWise=mSub&pWiseSub=C2"
   - name: "인천광역시: 인천시, 위기가구 먹거리·생필품 지원 ‘먹거리 기본보장(그냥드림)’ 본사업 본격 추진"
     url: "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014700435"
+related:
+  - "/veterans-honor-allowance-by-region/"
+  - "/disability-pension-vs-disability-allowance/"
+  - "/emergency-welfare-livelihood-support-eligibility-application/"
 ---
 오늘 장을 볼 돈이 부족하다면 소득증명서 없이 **그냥드림 코너**에 갈 수 있습니다. 갑작스러운 생계 위기로 어려움을 겪는 사람은 사전 신청 없이 운영시간에 방문해 먹거리와 생필품을 받습니다. 보건복지부 안내 기준은 **1인당 3~5개 품목**이며 인천시는 **가구당 최대 5개 품목·2만 원 상당**으로 안내합니다. 정은경 보건복지부 장관이 11월 26일 서울 동대문구에서 점검한 집배원 배달은 거동이 불편해 코너에 오기 어려운 사람을 위한 시범사업입니다. [보건복지부 사업 안내](https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380274&mid=a10505000000) · [동대문구 현장 점검](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791036) · [인천시 이용 안내](https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014700435)
 

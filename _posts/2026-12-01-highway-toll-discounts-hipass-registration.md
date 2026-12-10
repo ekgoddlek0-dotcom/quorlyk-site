@@ -18,6 +18,10 @@ sources:
     url: "https://www.exservice.co.kr/boad/bd_faq/egolist.php?bd=14&pg=4"
   - name: "한국도로공사서비스: 출·퇴근 통행료 할인 시간과 요금 기준"
     url: "https://www.exservice.co.kr/customer/faq.php?Txt_gubun=&Txt_key=&Txt_word=&id=62&page=5"
+related:
+  - "/korail-naeilro-pass-price-seat-reservation/"
+  - "/jeju-airport-city-seogwipo-bus-fares/"
+  - "/national-recreation-forest-reservation-guide/"
 ---
 12월 고속도로 통행료 1만 원이 7,000원이 되려면 전기·수소차 하이패스 단말기에 할인코드가 들어 있어야 합니다. **2026년 12월 1일 확인 기준** 전기·수소차는 30%, 경차와 요건을 갖춘 등록장애인은 50%, 다자녀 가구는 주말·공휴일에 10~20% 할인됩니다. 평일 출퇴근은 대상 구간에서 20~50%입니다. 전기·수소차는 출발 전 한국도로공사 영업소에서 등록합니다. 외장형 단말기는 고속도로 통행료 홈페이지에서도 등록할 수 있습니다. 다자녀 가구는 같은 홈페이지나 영업소에서, 복지카드 이용자는 홈페이지·행정복지센터 등에서 감면을 신청합니다. [한국도로공사서비스 감면 안내](https://www.exservice.co.kr/boad/bd_faq/egolist.php?bd=14&pg=4)
 

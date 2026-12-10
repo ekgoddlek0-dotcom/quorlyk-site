@@ -18,6 +18,10 @@ sources:
     url: "https://forest.gg.go.kr/forest/10308"
   - name: "경기도산림환경연구소: 물향기수목원 소식"
     url: "https://forest.gg.go.kr/forest/10322"
+related:
+  - "/seoul-public-museums-admission-reservation/"
+  - "/national-park-trail-reservation-guide/"
+  - "/korea-festival-schedule-by-region-date/"
 ---
 11월 경기도 가볼만한 곳을 찾는다면, 입장료보다 먼저 볼 숫자는 **오후 4시**입니다. 오산 물향기수목원과 안산 바다향기수목원은 모두 입장료가 무료지만, 11월에는 오후 4시에 입장이 마감되고 오후 5시에 관람이 끝납니다. 무료 입장에 별도 연령·거주지 조건은 제시되어 있지 않습니다. 숲해설을 원한다면 경기도산림환경연구소의 ‘체험·예약’에서 해당 프로그램을 확인하면 됩니다. 요금·시간은 **2026년 11월 14일 확인 기준**입니다. [물향기 이용안내](https://forest.gg.go.kr/forest/10320), [바다향기 이용안내](https://forest.gg.go.kr/forest/10291)
 

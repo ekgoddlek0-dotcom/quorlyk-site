@@ -12,6 +12,10 @@ sources:
     url: "https://youthculturepass.or.kr"
   - name: "문화체육관광부: 2026년 청년문화예술패스 사업 안내"
     url: "https://www.mcst.go.kr"
+related:
+  - "/culture-nuri-card-eligibility-benefits-where-to-use-2026/"
+  - "/single-parent-child-care-allowance-2026/"
+  - "/national-employment-support-type1-type2-allowance/"
 ---
 2026년 11월 20일 확인 기준, **청년문화예술패스**는 19세~20세 청년(2006년~2007년 출생자)에게 1인당 **연간 15만 원에서 최대 20만 원**의 문화예술 관람비를 지원하는 제도입니다. 소득 수준과 무관하게 대한민국 국적의 해당 연령 청년이라면 신청할 수 있으며, 지급받은 포인트는 발급일로부터 **2026년 12월 31일 관람분**까지 협력 예매처에서 사용할 수 있습니다.
 

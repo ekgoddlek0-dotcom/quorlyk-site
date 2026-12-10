@@ -20,6 +20,10 @@ sources:
     url: "https://labor.moel.go.kr/minwonSysInfo/wagesolway.do"
 enriched: 2026-11-27
 last_modified_at: 2026-11-27
+related:
+  - "/move-in-report-fixed-date-online/"
+  - "/electricity-progressive-rates-welfare-discount/"
+  - "/driving-license-renewal-online-guide/"
 ---
 비정규직으로 1년을 일했는데 퇴직금은 없다는 말을 들었다면, 계약서의 고용형태보다 근속기간과 근로시간부터 확인해야 합니다. 근로자로서 계속근로기간이 1년 이상이고 4주 평균 주 소정근로시간이 15시간 이상이면 지급 대상이며 퇴직금제도에서는 1년당 30일분 이상의 평균임금이 기준입니다. 지급은 원칙적으로 퇴직 후 지급사유 발생일부터 14일 이내이며 회사에 정산을 요청하고 미지급 시 노동포털이나 관할 노동관서에서 진정하는 순서입니다.
 

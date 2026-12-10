@@ -27,6 +27,10 @@ sources:
 enriched: 2026-11-18
 linked: skip
 last_modified_at: 2026-11-18
+related:
+  - "/driving-license-renewal-online-guide/"
+  - "/move-in-report-fixed-date-online/"
+  - "/free-appliance-pickup-items-reservation/"
 ---
 여권 재발급 방법을 찾는다면 먼저 전자여권 발급 이력과 재발급 사유를 확인하면 됩니다. 일반적인 성인 재발급은 정부24 온라인 신청 또는 여권사무 대행기관 방문 신청이 가능하며, 10년 복수여권 비용은 26면 49,000원·58면 52,000원입니다. 아래는 **2026년 10월 10일 확인 기준**이며, 신청 직전에는 공식 사이트에서 수수료와 신청 조건을 다시 확인해야 합니다.
 
