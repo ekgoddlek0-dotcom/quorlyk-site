@@ -35,7 +35,28 @@ layout: default
     </details>
     <div class="post-main">
     {% include adslot.html %}   {% comment %}본문 위 광고 — adsense_slot이 비어 있으면 아무것도 안 나온다{% endcomment %}
+    {% comment %}12-22 애드센스 '가치 낮은 콘텐츠' 반려 → 글마다 핵심 요약·확인 목록·자주 묻는 질문(사이트품질.py upgrade / 사이트글공장이 front matter 로 넣는다){% endcomment %}
+    {% if page.keypoints %}
+    <section class="keybox" aria-label="핵심 요약">
+      <h2><i class="ph ph-lightning"></i>핵심 요약</h2>
+      <ol>{% for k in page.keypoints %}<li>{{ k }}</li>{% endfor %}</ol>
+    </section>
+    {% endif %}
     <div class="prose">{{ content }}</div>
+
+    {% if page.checklist %}
+    <section class="checkbox" aria-label="확인 목록">
+      <h2><i class="ph ph-list-checks"></i>신청 전 확인 목록</h2>
+      <ul>{% for c in page.checklist %}<li><label><input type="checkbox"> <span>{{ c }}</span></label></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
+    {% if page.faq %}{% unless content contains '자주 묻는' %}
+    <section class="faq" id="faq" aria-label="자주 묻는 질문">
+      <h2><i class="ph ph-question"></i>자주 묻는 질문</h2>
+      {% for f in page.faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+    </section>
+    {% endunless %}{% endif %}
 
     {% if page.sources %}
     <section class="sources" id="sources">
