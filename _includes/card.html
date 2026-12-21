@@ -7,6 +7,6 @@
     <span class="chip chip-sm">{{ site.data.cats[p.category].name }}</span>
     <h3>{{ p.title }}</h3>
     {% if include.big %}<p>{{ p.summary }}</p>{% endif %}
-    <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y.%m.%d' }}</time>
+    <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%Y.%m.%d' }}</time>{% assign m = p.content | strip_html | size | divided_by: 550 | plus: 1 %}<span class="card-min"> · {{ m }}분 읽기</span>
   </div>
 </a>
