@@ -24,6 +24,9 @@ related:
   - "/national-tax-refund-check-hometax-application/"
   - "/national-pension-estimate-retirement-age/"
   - "/basic-pension-eligibility-income-threshold-application-2026/"
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음"
 ---
 보조금24를 찾았는데 ‘혜택알리미’가 열려도 잘못 들어간 것이 아닙니다. **2026년 정부 지원금은 정부24 혜택알리미에서 후보를 찾고 → 복지로에서 복지서비스를 확인한 뒤 → 각 사업의 신청처로 접수하는 순서**로 확인하면 됩니다. 받을 수 있는 금액과 신청 기한은 제도마다 다르며 맞춤 조회만으로 수급 대상이나 지급액이 확정되지는 않습니다. 신청 장소도 조회 사이트와 다를 수 있으므로 상세 안내의 접수기관까지 확인해야 합니다.
 

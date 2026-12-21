@@ -22,6 +22,9 @@ related:
   - "/korea-festival-schedule-by-region-date/"
   - "/korea-travel-course-visitkorea-guide/"
   - "/national-park-trail-reservation-guide/"
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음"
 ---
 열린관광지에 도착했는데 가고 싶던 건물 안으로는 휠체어가 들어갈 수 없다면 어떨까요. 휠체어·유아차로 여행할 장소는 한국관광공사의 [열린관광 모두의 여행](https://access.visitkorea.or.kr/)에서 찾아보고, 관광지 상세 화면의 이동 동선과 편의시설을 확인하면 됩니다. 별도의 검색 신청이나 자격은 필요하지 않으며, 입장료와 대여료는 장소마다 달라 해당 시설에 확인해야 합니다. 가을 나들이를 계획할 때도 출발 전 실제로 이용할 구간과 시설을 확인하는 것이 좋습니다.
 

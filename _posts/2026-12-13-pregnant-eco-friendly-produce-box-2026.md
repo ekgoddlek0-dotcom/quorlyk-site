@@ -22,6 +22,9 @@ related:
   - "/first-meeting-voucher-usage-cash-rules/"
   - "/happy-birth-one-stop-benefits/"
   - "/pregnancy-free-folic-acid-iron-public-health-center/"
+noindex: true
+sitemap: false
+quality_hold: "핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 임산부 친환경농산물 꾸러미 **24만 원을 전부 지원받는 것은 아닙니다.** 2026년 에코이몰 안내 기준으로 보조금 19만 2천 원에 본인부담금 4만 8천 원을 더해 구매하는 방식입니다. 신청일에 임신 중이거나 2025년 1월 1일 이후 출산한 산모가 대상이며, 영양플러스 등 중복 제한이 있습니다. 선정자의 온라인몰 주문 기한은 **2026년 12월 15일**입니다. 신규 신청 마감일은 지역별로 따로 확인해야 합니다. 이 글의 일정과 금액은 **2026년 12월 13일 확인 기준**입니다.
 

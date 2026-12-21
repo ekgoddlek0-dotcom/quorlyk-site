@@ -22,6 +22,9 @@ related:
   - "/korea-travel-course-visitkorea-guide/"
   - "/accessible-tourism-wheelchair-stroller-guide/"
   - "/national-park-trail-reservation-guide/"
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 11월 축제를 찾아 주말에 떠날 계획이라면, 전국 축제 일정은 [문화체육관광부 지역축제 목록](https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp)에서 지역과 일정을 살펴보고 행사 상세 안내에서 방문 날짜를 대조하면 됩니다. 목록 조회에는 별도 신청이 필요하지 않지만, 입장료와 체험비, 사전 예약 여부는 행사마다 다릅니다. 비용과 신청처는 가려는 축제의 공식 안내에서 확인해야 합니다.
 

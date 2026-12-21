@@ -20,6 +20,9 @@ related:
   - "/baby-benefit-2026-2027-timeline/"
   - "/pregnancy-medical-voucher-happy-card-application/"
   - "/parent-child-allowance-first-meeting-voucher-2026/"
+noindex: true
+sitemap: false
+quality_hold: "짧음 1712자, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음"
 ---
 산후도우미 지원의 정식 이름은 '산모·신생아 건강관리 지원사업'입니다. 건강관리사가 집에 와서 산모 회복과 신생아 돌봄을 돕고, 정부가 그 비용 일부를 바우처로 냅니다. 기본 대상은 부부 건강보험료 합산액이 기준 중위소득 150% 이하인 출산가정이고, 둘째아 이상·쌍둥이·미숙아 출산 가정 등은 소득을 넘어도 예외로 받을 수 있습니다. 신청은 출산예정일 40일 전부터 출산 후 60일까지이고, 이 기한을 넘기면 받을 수 없습니다.
 

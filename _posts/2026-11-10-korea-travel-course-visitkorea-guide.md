@@ -24,6 +24,9 @@ related:
   - "/national-park-trail-reservation-guide/"
 enriched: 2026-12-11
 last_modified_at: 2026-12-11
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 11월 가을여행, 가고 싶은 장소는 골랐는데 방문 순서가 비어 있다면 대한민국 구석구석의 ‘여행코스’부터 확인하면 됩니다. 한국관광공사가 운영하는 국내 여행 정보 서비스로, 공개된 코스는 별도 여행 신청이나 결제 없이 살펴볼 수 있습니다. 실제 여행비는 교통·숙박·입장료 등에 따라 달라지며 예약이 필요한 시설은 해당 운영처에서 따로 확인합니다. 출발점은 [대한민국 구석구석 공식 홈페이지](https://korean.visitkorea.or.kr/main/main.do)입니다.
 

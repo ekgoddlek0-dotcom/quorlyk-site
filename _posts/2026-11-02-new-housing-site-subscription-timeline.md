@@ -22,6 +22,9 @@ related:
   - "/move-in-report-fixed-date-online/"
   - "/electricity-progressive-rates-welfare-discount/"
   - "/free-appliance-pickup-items-reservation/"
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음"
 ---
 **신규택지는 발표되거나 지구로 지정됐다고 바로 청약할 수 없습니다.** 김포 신규택지에 관심이 있더라도 해당 단지의 입주자모집공고가 나와야 신청 대상과 일정, 공급가격을 확인할 수 있습니다. 지구 지정부터 청약까지 일률적으로 정해진 기간은 없으며, 발표 단계에서는 분양가격과 개인별 신청 자격도 확정해 말하기 어렵습니다. 실제 접수처와 일정은 각 모집공고에서 확인해야 합니다.
 

@@ -24,6 +24,9 @@ related:
   - "/emergency-welfare-livelihood-support-eligibility-application/"
   - "/parental-leave-benefit-eligibility-amount-application/"
   - "/unemployment-benefit-eligibility-application-calculation/"
+noindex: true
+sitemap: false
+quality_hold: "핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 국민취업지원제도 11월 신청을 알아본다면 먼저 **1유형은 월 60만원씩 기본 6개월, 2유형은 취업활동비용 지원**이라는 차이부터 확인하면 됩니다. 일할 능력과 구직 의사가 있는 사람이 대상이며 소득·재산·취업경험 등에 따라 유형이 결정됩니다. 신청은 상시이며 고용24 또는 거주지 관할 고용센터에서 가능합니다. 생활비 지원이 필요한 구직자는 자신의 조건을 대조해 신청하되 청년은 취업경험이 없어도 1유형을 검토할 수 있습니다.
 

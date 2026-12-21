@@ -20,6 +20,24 @@ related:
   - "/korea-festival-schedule-by-region-date/"
   - "/domestic-travel-booking-transport-admission-guide/"
   - "/national-recreation-forest-reservation-guide/"
+keypoints:
+  - "묘적사 휴식형은 성인 1인 1박 8만 원이며 명상과 예불은 자율 참여입니다."
+  - "묘적사 체험형은 1인 1박 9만 원이며 차담과 108배 등을 경험합니다."
+  - "묘적사 휴식형은 시작일 3일 전까지 신청하고 승인 후 3일 안에 입금해야 합니다."
+checklist:
+  - "희망 날짜의 운영 여부와 참가비 확인"
+  - "참가 가능 연령과 미성년자 동반 조건 확인"
+  - "입·퇴실 시각과 식사 시간 확인"
+  - "같은 방 배정 가능 여부와 추가 비용 문의"
+  - "승인 후 입금 기한과 환불 가능 날짜 확인"
+faq:
+  - q: "묘적사 휴식형은 예불에 꼭 참여해야 하나요?"
+    a: "명상과 예불은 자율적으로 참여할 수 있습니다."
+  - q: "묘적사 휴식형은 언제까지 신청하나요?"
+    a: "템플스테이 공식 홈페이지에서 프로그램 시작일 3일 전까지 신청할 수 있습니다."
+  - q: "예약을 취소하면 환불받을 수 있나요?"
+    a: "묘적사 휴식형은 참가 하루 전과 당일 취소 시 환불이나 일정 연기가 불가능합니다. 환불 가능 날짜는 입금 전에 사찰에 확인하세요."
+last_modified_at: 2026-12-22
 ---
 연말 템플스테이, 하룻밤에 8만 원을 내면 새벽 예불도 꼭 해야 할까요? 남양주 묘적사 휴식형은 성인 1인 1박 8만 원이고 명상과 예불은 자율 참여입니다. 경기도가 안내한 같은 사찰의 체험형은 1인 1박 9만 원입니다. 묘적사 휴식형은 템플스테이 공식 홈페이지에서 시작일 3일 전까지 신청할 수 있습니다. 공지된 운영기간은 2026년 12월 31일까지입니다. 미성년자는 혼자 예약할 수 없습니다. 요금과 일정은 **2026년 11월 23일 확인 기준**입니다. [묘적사 휴식형 상세 안내](https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535) · [경기도 프로그램 안내](https://gnews.gg.go.kr/news/news_detail.do?SchMonth=&SchYear=&number=202611040917232941C049&page=1&s_code=C049)
 

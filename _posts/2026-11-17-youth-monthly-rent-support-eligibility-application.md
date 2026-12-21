@@ -20,6 +20,9 @@ related:
   - "/emergency-welfare-livelihood-support-eligibility-application/"
   - "/housing-benefit-eligibility-rental-support-application-2026/"
   - "/earned-income-child-tax-credit-2026/"
+noindex: true
+sitemap: false
+quality_hold: "핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 청년월세 지원은 월 최대 20만원이지만 **2026년 11월 현재 올해 신규 접수는 끝난 상태**입니다. 부모와 따로 사는 19~34세 무주택 청년이 소득·재산 요건을 충족하면 최대 24회 지원받을 수 있습니다. 신청처는 복지로 또는 주소지 행정복지센터이며 올해 접수 마감은 5월 29일 오후 4시였습니다. 아래는 **2026년 11월 17일 확인 기준** 국토교통부 사업 안내입니다. [복지로 신청 공지](https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309500_1141.html)
 

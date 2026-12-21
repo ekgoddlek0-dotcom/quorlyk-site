@@ -22,6 +22,9 @@ related:
   - "/government-benefits-subsidy24-bokjiro-guide-2026/"
 enriched: 2026-12-12
 last_modified_at: 2026-12-12
+noindex: true
+sitemap: false
+quality_hold: "비교표 없음, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 11월 주식 양도소득세 환급은 안내 문자를 받지 못했어도 홈택스에서 확인할 수 있습니다. 국세 환급금 조회는 로그인 후 ‘환급금 상세조회’에서 진행하며, 받을 돈이 남아 있다면 지급신청 안내에 따라 본인 명의 계좌를 입력하면 됩니다. 금액은 개인별 조회 결과로 확인해야 합니다. 이번 직권 환급 대상자는 별도 환급신청 없이 처리되므로, 먼저 이미 입금됐는지 살펴보는 순서입니다. [국세청 환급 안내](https://b.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1355828)
 

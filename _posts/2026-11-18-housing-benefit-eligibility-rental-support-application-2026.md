@@ -24,6 +24,24 @@ related:
   - "/youth-monthly-rent-support-eligibility-application/"
   - "/livelihood-benefit-eligibility-median-income-application-202/"
   - "/basic-pension-eligibility-income-threshold-application-2026/"
+keypoints:
+  - "주거급여 자격은 월급이 아닌 가구의 소득인정액으로 판단합니다."
+  - "임차급여는 지역별 상한과 실제 임차료, 자기부담분에 따라 결정됩니다."
+  - "신청은 연중 가능하며 조사 후 지급 여부가 결정됩니다."
+checklist:
+  - "가구원 수와 소득인정액 기준 확인"
+  - "거주 지역과 가구원 수별 기준임대료 확인"
+  - "임대차계약서의 보증금과 월세 확인"
+  - "신분증, 통장 사본, 임대차계약서 준비"
+  - "신청 전 공식 사이트의 변경 여부 확인"
+faq:
+  - q: "월급만으로 신청 자격을 판단하나요?"
+    a: "월급만으로 자격을 확정할 수 없습니다. 소득평가액과 재산의 소득환산액을 더한 소득인정액을 확인해야 합니다."
+  - q: "전세로 살아도 신청할 수 있나요?"
+    a: "월세가 없는 계약도 보증금을 월 임차료로 환산하므로 월세 납부 여부만으로 지원 대상에서 제외한다고 판단하면 안 됩니다."
+  - q: "주거급여는 어디에서 신청하나요?"
+    a: "주민등록 주소지 읍·면·동 행정복지센터를 방문하거나 복지로에서 온라인으로 신청할 수 있습니다."
+last_modified_at: 2026-12-22
 ---
 주거급여 수급 자격을 갖춘 서울 1인 가구라도 월 36만9,000원이 그대로 입금되는 것은 아닙니다. 2026년 선정 기준은 월 소득인정액 123만834원 이하이며 임차가구 지원액은 지역별 상한·실제 임차료·자기부담분으로 결정됩니다. 신청은 연중 가능하고 주민등록 주소지 행정복지센터나 복지로에서 접수합니다. [복지로 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201)와 [속초시 신청 안내](https://www.sokcho.go.kr/sc/fields/welfare/living/basic)에 따른 내용입니다.
 

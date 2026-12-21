@@ -16,11 +16,29 @@ sources:
     url: "https://www.customs.go.jp/news/news/oshirase/20260528.html"
 linked: skip
 enriched: 2026-12-05
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 related:
   - "/korea-festival-schedule-by-region-date/"
   - "/korea-travel-course-visitkorea-guide/"
   - "/alcohol-on-plane-carry-on-checked-baggage-rules/"
+keypoints:
+  - "계정 생성 후에도 이번 여행 일정과 신고 정보를 등록해야 합니다."
+  - "등록 후에는 해당 여행의 QR코드를 표시할 수 있는지 확인해야 합니다."
+  - "Visit Japan Web은 무료이며 종이 세관신고서도 사용할 수 있습니다."
+checklist:
+  - "여행 중 접근할 수 있는 이메일 확인"
+  - "실제 여권의 영문 이름과 여권번호 대조"
+  - "이번 여행의 날짜와 항공 편명 확인"
+  - "예약한 숙소 지점의 주소와 연락처 확인"
+  - "해당 여행의 신고 절차와 QR코드 표시 확인"
+  - "휴대폰 접속 상태와 충전 수단 확인"
+faq:
+  - q: "예전에 만든 계정이 있으면 다시 등록해야 하나요?"
+    a: "기존 이용자 정보를 활용할 수 있지만, 이번 여행의 날짜와 항공 편명, 숙소 주소를 새로 등록하고 신고 절차를 확인해야 합니다."
+  - q: "Visit Japan Web 등록은 유료인가요?"
+    a: "Visit Japan Web은 무료이며 세관 전자신고 절차 자체를 위해 세관에 수수료를 낼 필요는 없습니다. 반입 물품에는 세금이 부과될 수 있습니다."
+  - q: "전자신고를 못 하면 어떻게 하나요?"
+    a: "기존 종이 세관신고서를 사용할 수 있으며 공식 페이지에 한국어 양식이 있습니다. 현장 직원에게 가능한 절차를 확인하세요."
 ---
 일본 여행을 준비하면서 Visit Japan Web 계정만 만들고 등록을 마쳤다고 생각하기 쉽습니다. 계정 생성, 여권 정보 입력, 이번 여행 등록, 신고 내용 확인은 서로 다른 단계입니다. 출발 전에 이번 일정에 맞는 정보를 넣고 QR코드를 표시할 수 있는지까지 확인해 두면 공항에서 다시 입력하는 일을 줄일 수 있습니다.
 

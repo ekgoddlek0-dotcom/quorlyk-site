@@ -20,6 +20,9 @@ related:
   - "/health-insurance-calculation-employee-regional-dependent/"
   - "/youth-tomorrow-savings-account-eligibility-deposit-deadline/"
   - "/youth-monthly-rent-support-eligibility-application/"
+noindex: true
+sitemap: false
+quality_hold: "핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
 ---
 월평균보수가 260만 원인 직원도 230만 원인 직원과 같은 두루누리 지원금을 받을 수 있습니다. 근로자 10명 미만 사업장에서 일하고 월평균보수가 270만 원 미만인 신규가입자라면 고용보험과 국민연금 본인 부담분을 합쳐 월 최대 **10만 3,960원**을 지원받습니다. 사업주 부담분도 별도로 지원합니다. 11월분을 받으려면 사업주가 11월에 4대사회보험 정보연계센터나 관할 공단 지사에 신청해야 합니다. 해당 월 보험료를 기한 내 완납하면 다음 달 고지서에 지원액이 반영됩니다. [두루누리 지원 기준](https://www.insurancesupport.or.kr/durunuri/intro.php)
 
