@@ -6,14 +6,15 @@ permalink: /hub/
 noindex: true
 sitemap: false
 ---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
 {%- comment -%}
 통합 허브 (2026-12-02) — 인스타·틱톡 프로필 링크로 걸어 두는 한 장.
 · 영상·짧은 글에서 온 사람을 quorlyk.com의 긴 정리(애드센스가 붙는 글)로 넘기는 것이 이 페이지의 일이다.
 · ?c=money / ?c=travel / ?c=life 또는 ?k=키워드로 들어오면 /api/posts.json에서 그 주제 글을 골라 맨 위에 보여 준다.
 · 광고는 넣지 않는다(탐색 목적 화면 — 애드센스 정책).
 {%- endcomment -%}
-{%- assign money = site.posts | where: "category", "money" -%}
-{%- assign travel = site.posts | where: "category", "travel" -%}
+{%- assign money = live_posts | where: "category", "money" -%}
+{%- assign travel = live_posts | where: "category", "travel" -%}
 
 <p class="hub-lede"><b>영상·짧은 글에서 보셨다면, 전체 정리는 여기 있습니다.</b> 금액·기간·신청처를 공공기관 자료로 확인해 글로 정리하고, 글마다 확인 날짜와 출처를 적습니다.</p>
 
@@ -36,7 +37,7 @@ sitemap: false
   <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary | truncate: 70 }}</small></a></li>
   {%- endfor %}
 </ul>
-<p class="hub-more"><a href="{{ '/archive/' | relative_url }}">모든 글 {{ site.posts.size }}편 보기<i class="ph ph-arrow-right"></i></a></p>
+<p class="hub-more"><a href="{{ '/archive/' | relative_url }}">모든 글 {{ live_posts.size }}편 보기<i class="ph ph-arrow-right"></i></a></p>
 
 {% include channels.html source="hub" medium="hub" content="hub" shop=true %}
 

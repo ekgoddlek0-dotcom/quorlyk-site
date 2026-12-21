@@ -4,8 +4,9 @@ cat: life
 title: 생활정보
 description: "여권·운전면허·전입신고·공과금처럼 살면서 한 번은 꼭 찾아보는 절차를 단계별로 정리합니다."
 ---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
 {% assign c = site.data.cats["life"] %}
-{% assign posts = site.posts | where: "category", "life" %}
+{% assign posts = live_posts | where: "category", "life" %}
 <section class="cat-head wrap-wide cat-life">
   <i class="ph {{ c.icon }}"></i>
   <h1>{{ c.name }}</h1>

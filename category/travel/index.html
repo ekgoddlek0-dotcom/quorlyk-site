@@ -4,8 +4,9 @@ cat: travel
 title: 여행
 description: "서울 궁궐부터 지방 소도시까지, 가기 전에 알아야 할 운영 시간과 동선을 공식 자료 기준으로 정리합니다."
 ---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
 {% assign c = site.data.cats["travel"] %}
-{% assign posts = site.posts | where: "category", "travel" %}
+{% assign posts = live_posts | where: "category", "travel" %}
 <section class="cat-head wrap-wide cat-travel">
   <i class="ph {{ c.icon }}"></i>
   <h1>{{ c.name }}</h1>

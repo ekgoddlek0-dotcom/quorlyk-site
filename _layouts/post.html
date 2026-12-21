@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
 {% assign catname = site.data.cats[page.category].name %}
 {% assign mins = content | strip_html | size | divided_by: 550 | plus: 1 %}
 {% comment %}12-04 재심사: 글마다 같은 문구 반복을 줄인다 — 제목 길이로 문구 3가지 중 하나{% endcomment %}{% assign v = page.title | size | modulo: 3 %}
@@ -91,13 +92,13 @@ layout: default
     {% if page.related %}
     <section class="related related-picked" aria-label="이어서 읽을 글">
       <h2>이어서 읽을 글</h2>
-      <div class="grid">{% for u in page.related %}{% assign rp = site.posts | where: "url", u | first %}{% if rp %}{% include card.html post=rp %}{% endif %}{% endfor %}</div>
+      <div class="grid">{% for u in page.related %}{% assign rp = live_posts | where: "url", u | first %}{% if rp %}{% include card.html post=rp %}{% endif %}{% endfor %}</div>
     </section>
     {% endif %}
 
-    {% assign rel = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
+    {% assign rel = live_posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
     {% comment %}빈자리는 돈·지원금 글(광고 단가·체류가 높은 쪽)로 채운다 — 2026-12-02{% endcomment %}
-    {% assign money_fill = site.posts | where: "category", "money" | where_exp: "p", "p.url != page.url" %}
+    {% assign money_fill = live_posts | where: "category", "money" | where_exp: "p", "p.url != page.url" %}
     <section class="related" aria-label="함께 보면 좋은 글">
       <h2>함께 보면 좋은 글</h2>
       <div class="grid">{% for p in rel limit: 4 %}{% include card.html post=p %}{% endfor %}{% assign left = 4 | minus: rel.size %}{% if left > 0 %}{% for p in money_fill limit: left %}{% include card.html post=p %}{% endfor %}{% endif %}</div>

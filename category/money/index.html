@@ -4,8 +4,9 @@ cat: money
 title: 돈·지원금
 description: "정부지원금·세금·연금·보험·신용점수처럼 내 돈과 직결되는 제도를 정부·공공기관 공식 자료로 정리합니다."
 ---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
 {% assign c = site.data.cats["money"] %}
-{% assign posts = site.posts | where: "category", "money" %}
+{% assign posts = live_posts | where: "category", "money" %}
 <section class="cat-head wrap-wide cat-money">
   <i class="ph {{ c.icon }}"></i>
   <h1>{{ c.name }}</h1>
