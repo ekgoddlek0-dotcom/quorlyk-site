@@ -96,6 +96,11 @@ layout: default
     </section>
     {% endif %}
 
+    <section class="related" aria-label="많이 찾는 지원금·급여 글">
+      <h2>많이 찾는 지원금·급여 글</h2>
+      {% include core.html limit=6 %}
+    </section>
+
     {% assign rel = live_posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
     {% comment %}빈자리는 돈·지원금 글(광고 단가·체류가 높은 쪽)로 채운다 — 2026-12-02{% endcomment %}
     {% assign money_fill = live_posts | where: "category", "money" | where_exp: "p", "p.url != page.url" %}
@@ -107,8 +112,8 @@ layout: default
     {% include channels.html %}
 
     <nav class="pager" aria-label="다른 글">
-      {% if page.previous %}<a class="pager-a" href="{{ page.previous.url | relative_url }}"><small>이전 글</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-      {% if page.next %}<a class="pager-a next" href="{{ page.next.url | relative_url }}"><small>다음 글</small>{{ page.next.title }}</a>{% endif %}
+      {% if page.previous and page.previous.quality_hold == nil %}<a class="pager-a" href="{{ page.previous.url | relative_url }}"><small>이전 글</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+      {% if page.next and page.next.quality_hold == nil %}<a class="pager-a next" href="{{ page.next.url | relative_url }}"><small>다음 글</small>{{ page.next.title }}</a>{% endif %}
     </nav>
     </div>
   </div>

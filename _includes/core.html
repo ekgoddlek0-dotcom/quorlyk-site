@@ -1,0 +1,9 @@
+{% comment %}12-23 핵심 20편(_data/core.yml, 지원금·급여·세금 한 묶음) 서로 연결 — include.limit 이 있으면 지금 글 다음 것부터 그만큼 돌아가며 보여 준다{% endcomment %}
+{% assign n = site.data.core.size %}{% assign at = -1 %}
+{% for u in site.data.core %}{% if u == page.url %}{% assign at = forloop.index0 %}{% endif %}{% endfor %}
+{% if at == -1 and page.title %}{% assign at = page.title | size | modulo: n %}{% endif %}
+{% unless include.limit %}{% assign at = -1 %}{% endunless %}
+{% assign want = include.limit | default: n %}{% assign last = want | minus: 1 %}
+<ul class="core-list">
+{% for i in (0..last) %}{% assign k = at | plus: 1 | plus: i | modulo: n %}{% assign u = site.data.core[k] %}{% assign cp = site.posts | where: "url", u | first %}{% if cp and cp.quality_hold == nil and u != page.url %}  <li><a href="{{ u | relative_url }}">{{ cp.title }}</a></li>
+{% endif %}{% endfor %}</ul>
