@@ -1,0 +1,9 @@
+{%- comment -%}새는돈.py 가 _data/goods.yml 에 적은 글만 나온다 — 그 글의 일을 덜 번거롭게 하는 물건 하나(쿠팡 파트너스). 광고 표시를 이름보다 먼저 보인다.{%- endcomment -%}
+{%- assign g = site.data.goods[page.slug] -%}{%- unless g -%}{%- assign gk = page.url | remove: "/" -%}{%- assign g = site.data.goods[gk] -%}{%- endunless -%}
+{%- if g -%}
+<style>.goods{margin:32px 0;padding:18px 20px;border:1px solid var(--line,#e3e5e9);border-radius:12px}.goods .label{margin:0 0 10px;font-size:13px;opacity:.75}.goods a{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit}.goods img{width:72px;height:72px;object-fit:contain;border-radius:8px;background:#fff;flex:none}.goods b{display:block;font-size:17px}.goods small{display:block;margin-top:4px;opacity:.8;font-size:14.5px;line-height:1.5}.goods i{margin-left:auto}</style>
+<aside class="goods" aria-label="같이 쓰면 좋은 물건">
+  <p class="label">광고 · 쿠팡 파트너스 활동으로 수수료를 받을 수 있습니다</p>
+  <a href="{{ g.link }}" rel="sponsored nofollow noopener" target="_blank">{% if g.img and g.img != "" %}<img src="{{ g.img }}" alt="" width="96" height="96" loading="lazy">{% endif %}<span><b>{{ g.name }}</b>{% if g.why != "" %}<small>{{ g.why }}</small>{% endif %}</span><i class="ph ph-arrow-up-right"></i></a>
+</aside>
+{%- endif -%}
