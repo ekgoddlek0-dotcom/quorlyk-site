@@ -1,5 +1,5 @@
 ---
-title: "2027년 최저임금 확인하기: 시급 10,700원·월 환산액과 적용 시기"
+title: "2027년 최저임금 시급 10,700원: 월급 환산액과 적용 시기"
 category: money
 image: /assets/img/minimum-wage-2027-hourly-monthly-effective-date.webp
 image_h: 900
@@ -23,7 +23,7 @@ related:
   - "/parental-leave-benefit-eligibility-amount-application/"
   - "/unemployment-benefit-eligibility-application-calculation/"
 enriched: 2026-12-12
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 keypoints:
   - "2027년 최저임금은 시급 10,700원입니다."
   - "월 2,236,300원은 주 40시간·월 209시간 기준입니다."
@@ -44,7 +44,7 @@ faq:
 ---
 **2027년 최저임금은 시급 10,700원입니다. 월 2,236,300원은 주 40시간·월 209시간 기준으로 환산한 금액입니다.** 적용 기간은 2027년 1월 1일부터 12월 31일까지이며 원칙적으로 근로자를 사용하는 모든 사업장에 적용됩니다. 지원금처럼 따로 신청하는 제도가 아니므로 신청 기간이나 접수처는 없습니다. 아래 내용은 **2026년 11월 12일 확인 기준**입니다. [고용노동부 발표](https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744)와 [최저임금위원회 결정현황](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do)을 근거로 작성했습니다.
 
-이 글은 내년 급여를 확인하려는 근로자가 계약서의 근로시간과 임금 항목을 대조해 자신의 월급에 적용할 최저임금 기준을 찾도록 돕고자 합니다. 월 환산액만 보는 대신 그 금액에 붙은 근로시간 조건까지 함께 확인하는 것이 핵심입니다.
+내 월급이 기준에 맞는지 볼 때는 금액보다 근로시간을 먼저 보세요. 월 2,236,300원은 주 40시간 근무를 기준으로 한 금액이라, 근무시간이 다르면 비교할 금액도 달라집니다.
 
 ## 적용 대상과 새 금액이 시작되는 날
 

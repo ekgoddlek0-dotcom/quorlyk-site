@@ -1,5 +1,5 @@
 ---
-title: "비정규직도 퇴직금을 받을 수 있나요: 지급 조건·계산·신청 방법"
+title: "퇴직금 지급 조건과 계산 방법: 비정규직·계약직도 받을 수 있나요"
 category: life
 image: /assets/img/non-regular-worker-severance-pay-guide.webp
 image_h: 1200
@@ -19,7 +19,7 @@ sources:
   - name: "고용노동부 노동포털: 체불임금 해결 방법"
     url: "https://labor.moel.go.kr/minwonSysInfo/wagesolway.do"
 enriched: 2026-11-27
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 related:
   - "/move-in-report-fixed-date-online/"
   - "/electricity-progressive-rates-welfare-discount/"

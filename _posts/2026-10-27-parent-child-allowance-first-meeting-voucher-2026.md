@@ -23,7 +23,7 @@ sources:
   - name: "한국보건사회연구원: 보건복지포럼 2024년 2월 보건복지 소식 광장"
     url: "https://www.kihasa.re.kr/api/kihasa/file/download?seq=26102"
 enriched: 2026-11-30
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 related:
   - "/parental-leave-benefit-eligibility-amount-application/"
   - "/energy-voucher-eligibility-amount-application-usage/"
@@ -106,6 +106,8 @@ faq:
 부모급여와 아동수당은 출생 후 60일 이내 신청하면 출생월부터 소급 지원됩니다. 이후 신청하면 원칙적으로 신청월부터 지급되므로 출생신고를 마쳤더라도 급여 신청까지 끝났는지 확인해야 합니다. 온라인 아동수당 신청은 보호자가 부모인 경우 가능하며 그 외 보호자는 주민센터 방문이 필요합니다. [정책브리핑 신청 안내](https://www.korea.kr/news/customizedNewsView.do?newsId=148963801)를 참고하면 됩니다.
 
 방문 시에는 신청인 신분증을 준비하고 대리 신청이나 부모·자녀의 주소가 다른 경우에는 추가 서류를 먼저 문의하는 것이 좋습니다. 행복출산에는 출산가구 전기료 경감도 포함되므로 [전기요금 복지할인 신청 방법](/electricity-progressive-rates-welfare-discount/)도 함께 살펴볼 수 있습니다. 통합 신청 대상 서비스는 [2026 희망사다리](https://gonggam.korea.kr/gonggamWeb/publication/pdf/2026_K_ladder_of_hope.pdf)에서 확인할 수 있습니다.
+
+첫만남이용권을 어디에 쓸 수 있는지는 [첫만남이용권 사용처와 현금화 제한](/first-meeting-voucher-usage-cash-rules/)에서, 어린이집 대신 집에서 돌볼 때 드는 비용은 [아이돌봄서비스 본인부담금](/childcare-service-support-types-and-copayment-2026/)에서 이어서 확인할 수 있습니다.
 
 ## 신청 전에 따져 볼 점
 

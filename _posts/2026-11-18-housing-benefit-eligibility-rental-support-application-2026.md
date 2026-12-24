@@ -41,7 +41,7 @@ faq:
     a: "월세가 없는 계약도 보증금을 월 임차료로 환산하므로 월세 납부 여부만으로 지원 대상에서 제외한다고 판단하면 안 됩니다."
   - q: "주거급여는 어디에서 신청하나요?"
     a: "주민등록 주소지 읍·면·동 행정복지센터를 방문하거나 복지로에서 온라인으로 신청할 수 있습니다."
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 주거급여 수급 자격을 갖춘 서울 1인 가구라도 월 36만9,000원이 그대로 입금되는 것은 아닙니다. 2026년 선정 기준은 월 소득인정액 123만834원 이하이며 임차가구 지원액은 지역별 상한·실제 임차료·자기부담분으로 결정됩니다. 신청은 연중 가능하고 주민등록 주소지 행정복지센터나 복지로에서 접수합니다. [복지로 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201)와 [속초시 신청 안내](https://www.sokcho.go.kr/sc/fields/welfare/living/basic)에 따른 내용입니다.
 
@@ -105,6 +105,8 @@ last_modified_at: 2026-12-22
 대리 신청에는 위임장과 수급권자 신분증 사본, 대리인 신분증이 필요합니다. LH는 방문 약속 후 주택조사를 진행하며 조사를 거부하면 급여가 지급되지 않을 수 있다고 안내합니다. 접수 완료를 지급 확정으로 받아들이지 말고 조사 연락에 응해야 합니다. [LH 신청·조사 절차](https://lh.or.kr/menu.es?mid=a10401050100)를 참고하면 됩니다.
 
 다른 급여도 함께 확인하려면 [정부 지원금 조회 방법](/government-benefits-subsidy24-bokjiro-guide-2026/)에서 조회 경로를 살펴볼 수 있습니다. 청년 대상 월세 사업을 찾던 독자라면 [청년월세 지원 신청 자격](/youth-monthly-rent-support-eligibility-application/)도 별도로 확인하되, 두 제도의 신청 자격과 중복 지원 여부를 같다고 가정해서는 안 됩니다.
+
+소득인정액이 더 낮은 가구는 [생계급여 선정 기준](/livelihood-benefit-eligibility-median-income-application-202/)도 함께 보세요. 주거급여 수급자이면서 노인·영유아 등 조건에 해당하는 세대원이 있으면 [에너지바우처](/energy-voucher-eligibility-amount-application-usage/) 대상이 될 수 있습니다.
 
 ## 무상거주는 지급 제한 확인
 
