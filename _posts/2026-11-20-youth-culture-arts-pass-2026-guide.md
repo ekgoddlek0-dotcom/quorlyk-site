@@ -1,10 +1,10 @@
 ---
 title: "청년문화예술패스 사용처와 기한: 19세~20세 최대 20만 원 지원"
 category: money
-image: /assets/img/youth-culture-arts-pass-2026-guide.webp
-image_h: 899
-image_alt: "붉은 좌석이 배치된 공연장 객석과 무대 전경 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image: /assets/img/youth-culture-arts-pass-2026-guide-table.webp
+image_h: 900
+image_alt: "청년문화예술패스 사용처와 기한 비교표: 구분 · 수도권(서울·경기·인천) · 비수도권(그 외 시·도) · 비고"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 청년문화예술패스 지원 대상(2006~2007년생), 지역별 최대 20만 원 지원금, 협력 예매처와 사용 기한(12월 31일)을 공식 기준으로 정리했습니다."
 description: "2026년 청년문화예술패스는 19~20세(2006~2007년생) 청년에게 수도권 15만 원, 비수도권 최대 20만 원의 공연·전시·영화 관람비를 지원합니다. 협력 예매처와 12월 31일 사용 기한, 신청 절차를 정리했습니다."
 sources:

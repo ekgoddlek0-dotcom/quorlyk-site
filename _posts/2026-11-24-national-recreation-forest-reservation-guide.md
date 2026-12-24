@@ -1,10 +1,10 @@
 ---
 title: "국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터"
 category: travel
-image: /assets/img/national-recreation-forest-reservation-guide.webp
+image: /assets/img/national-recreation-forest-reservation-guide-table.webp
 image_h: 900
-image_alt: "겨울 숲속에 자리한 목조 숙소입니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "국립자연휴양림 예약 비교표: 예약 경로 · 언제 열리는지 · 어떤 일정에 맞는지"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "12월 30·31일 국립자연휴양림 잔여 시설은 11월 25일 오전 9시부터 숲나들e에서 선착순으로 예약할 수 있습니다. 비수기 주말 추첨과 주중 선착순의 차이, 당첨 후 결제, 지리산 4인실 요금 차이를 안내합니다."
 description: "숲나들e 회원은 비수기 주중 객실을 6주 전 수요일 오전 9시부터 신청할 수 있습니다. 다음 달 주말 객실은 매월 4~9일 추첨으로 신청할 수 있습니다. 국립지리산자연휴양림 4인실은 사례로 보면 주중 4만 5천 원, 주말 8만 2천 원입니다."
 sources:

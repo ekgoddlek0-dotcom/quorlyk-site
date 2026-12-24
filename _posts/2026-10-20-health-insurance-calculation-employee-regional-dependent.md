@@ -1,10 +1,10 @@
 ---
 title: "건강보험료 계산 방법: 2026년 직장·지역가입자 차이와 피부양자 조건"
 category: money
-image: /assets/img/health-insurance-calculation-employee-regional-dependent.webp
+image: /assets/img/health-insurance-calculation-employee-regional-dependent-table.webp
 image_h: 900
-image_alt: "책상 위에 놓인 계산기의 숫자 버튼 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "건강보험료 계산 방법 비교표: 구분 · 보험료를 계산하는 기준 · 부담 방식 · 먼저 확인할 항목"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 건강보험료율은 7.19%이지만 직장가입자와 지역가입자의 부담액은 다릅니다. 월급에서 내는 보험료 계산식, 지역가입자의 재산 반영 방식, 피부양자의 소득·재산 조건과 확인 순서를 정리했습니다."
 description: "건강보험료는 직장가입자라면 보수월액, 지역가입자라면 소득과 재산을 기준으로 계산합니다. 2026년 보험료율과 장기요양보험료 계산식, 피부양자의 연소득·사업소득·재산 기준, 공단에서 자격과 고지액을 확인하는 방법을 설명합니다."
 sources:

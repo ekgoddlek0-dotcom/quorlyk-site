@@ -1,10 +1,10 @@
 ---
 title: "공공기관 2차 이전 이사비 100만 원: 울산 지원 조건과 신청 일정"
 category: money
-image: /assets/img/public-agency-relocation-moving-support-2026.webp
+image: /assets/img/public-agency-relocation-moving-support-2026-table.webp
 image_h: 900
-image_alt: "이사를 앞둔 집 안에 상자들이 놓여 있는 모습 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "공공기관 2차 이전 이사비 100만 원 비교표: 구분 · 발표된 내용 · 확인이 필요한 사항"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "울산시는 공공기관 2차 이전에 맞춰 가족 동반 이주 임직원에게 이사비와 자녀 장학금을 각각 100만 원씩 지원할 계획이다. 세부 기준과 신청 일정은 확인되지 않았다."
 description: "울산의 가족 동반 이주 지원 계획과 정부 이주·정착지원금의 차이를 짚고, 확정 전 확인할 대상 기관과 신청 공고를 안내합니다."
 sources:

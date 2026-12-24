@@ -1,10 +1,10 @@
 ---
 title: "서민금융진흥원 대출은 누가 받을 수 있나요? 상품별 조건과 신청 방법"
 category: money
-image: /assets/img/kinfa-loan-eligibility-application.webp
+image: /assets/img/kinfa-loan-eligibility-application-table.webp
 image_h: 900
-image_alt: "책상 위 대출 신청 서류와 계산기 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "서민금융진흥원 대출은 누가 받을 수 있나요? 상품별 조건과 신청 방법 비교표: 상품 · 먼저 볼 대상 · 최대 한도"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "서민금융진흥원 대출을 찾는 저소득·저신용자, 청년, 자영업자를 위해 햇살론과 미소금융 등의 자격, 한도, 신청 경로를 정리했습니다."
 description: "연소득 3,500만원 이하라면 햇살론일반, 소득 기준을 충족하는 19~34세 청년이라면 햇살론유스부터 확인하세요. 서민금융진흥원 대출의 상품별 조건과 한도, 미소금융 운영자금, 불법사금융예방대출 신청 방법을 정리했습니다."
 sources:

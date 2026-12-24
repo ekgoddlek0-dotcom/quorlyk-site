@@ -1,10 +1,10 @@
 ---
 title: "아이돌봄서비스 시간당 본인부담금과 지원 유형: 2026년 시간제·영아종일제 기준"
 category: baby
-image: /assets/img/childcare-service-support-types-and-copayment-2026.webp
-image_h: 899
-image_alt: "아이 방에 놓인 나무 블록과 놀이 소품이 정돈된 모습 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image: /assets/img/childcare-service-support-types-and-copayment-2026-table.webp
+image_h: 900
+image_alt: "아이돌봄서비스 시간당 본인부담금과 지원 유형 비교표: 구분 · 시간제 돌봄 · 시간제 종합형 돌봄 · 영아종일제 돌봄"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 12월 6일 확인 기준 아이돌봄서비스 대상, 시간제·영아종일제·종합형 요금과 본인부담금 계산, 신청 절차를 정리합니다."
 description: "2026년 아이돌봄서비스는 기준중위소득 250% 이하 가구가 소득 유형에 따라 시간당 요금의 일부를 지원받습니다. 시간제와 영아종일제의 차이, 본인부담금 계산 예시, 신청 순서와 놓치기 쉬운 주의사항을 확인하세요."
 sources:

@@ -1,10 +1,10 @@
 ---
 title: "생계급여 선정 기준과 신청 방법: 2026년 기준 중위소득 보는 법"
 category: money
-image: /assets/img/livelihood-benefit-eligibility-median-income-application-202.webp
-image_h: 2840
-image_alt: "나무 책상 위에 계산기와 공책, 펜이 나란히 놓여 있는 모습 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image: /assets/img/livelihood-benefit-eligibility-median-income-application-202-table.webp
+image_h: 900
+image_alt: "생계급여 선정 기준과 신청 방법 비교표: 가구원 수 · 2026년 기준 중위소득 · 생계급여 선정기준액(32%) · 비고"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 생계급여는 가구의 소득인정액이 기준 중위소득 32% 이하일 때 지급됩니다. 1인 가구 월 82만 556원, 4인 가구 월 207만 8,316원 기준과 실제 수령액 계산법, 주민센터·복지로 신청 절차를 정리했습니다."
 description: "2026년 생계급여는 소득인정액이 기준 중위소득 32% 이하이고 부양의무자 기준을 충족하면 받을 수 있습니다. 가구원 수별 선정 기준 금액, 소득인정액 계산 방식, 복지로·주민센터 신청 순서를 안내합니다."
 sources:

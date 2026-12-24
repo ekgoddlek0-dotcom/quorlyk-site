@@ -1,10 +1,10 @@
 ---
 title: "북한산 초보 등산 코스: 대서문 왕복 1.6km, 입장료와 구파발역 버스"
 category: travel
-image: /assets/img/bukhansan-beginner-hiking-trails.webp
+image: /assets/img/bukhansan-beginner-hiking-trails-table.webp
 image_h: 900
-image_alt: "북한산 숲을 배경으로 돌로 쌓은 북한산성 대서문이 서 있습니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "북한산 초보 등산 코스 비교표: 선택 · 공식 거리와 시간 · 어떤 첫 방문에 맞나"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "북한산이 처음이라면 구파발역에서 704번 버스로 북한산성입구에 내려 대서문까지 올랐다 돌아오는 왕복 1.6km 코스가 좋습니다. 공원 입장료는 무료이며, 숲길을 더 오래 걷고 싶다면 내시묘역길 3.5km를 고를 수 있습니다."
 description: "구파발역에서 704번 버스를 타고 북한산성입구에 내리면 입장료 없이 대서문 왕복 1.6km나 둘레길 내시묘역길 3.5km를 걸을 수 있으며, 우이령길은 주말과 공휴일에 따로 예약해야 합니다."
 sources:

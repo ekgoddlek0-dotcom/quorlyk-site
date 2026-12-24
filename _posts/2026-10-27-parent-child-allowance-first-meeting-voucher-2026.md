@@ -1,10 +1,10 @@
 ---
 title: "부모급여·아동수당·첫만남이용권 금액과 신청 방법: 2026년 대상·신청 기한"
 category: money
-image: /assets/img/parent-child-allowance-first-meeting-voucher-2026.webp
+image: /assets/img/parent-child-allowance-first-meeting-voucher-2026-table.webp
 image_h: 900
-image_alt: "아기 침대와 침구가 놓인 실내 모습입니다 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "부모급여·아동수당·첫만남이용권 금액과 신청 방법 비교표: 구분 · 주요 대상 · 지원 금액 · 지급 방식·기간"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "부모급여는 0세 월 100만원·1세 월 50만원, 첫만남이용권은 첫째 200만원·둘째 이상 300만원입니다. 2026년 확대된 아동수당 대상과 지역별 지급액, 출생 후 신청 기한과 행복출산 통합 신청 방법을 정리합니다."
 description: "2026년 10월 27일 공식 자료 확인 기준으로 부모급여·아동수당·첫만남이용권의 대상, 금액, 지급 방식을 비교합니다. 출생 후 60일 이내 신청에 따른 소급 지급, 첫만남이용권 사용 기한, 복지로·정부24·주민센터 신청 순서를 확인할 수 있습니다."
 sources:

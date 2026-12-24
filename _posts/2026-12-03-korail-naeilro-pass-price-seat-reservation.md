@@ -1,10 +1,10 @@
 ---
 title: "내일로 패스 7만 원부터: 12월 기차여행 가격과 좌석 지정"
 category: travel
-image: /assets/img/korail-naeilro-pass-price-seat-reservation.webp
+image: /assets/img/korail-naeilro-pass-price-seat-reservation-table.webp
 image_h: 900
-image_alt: "겨울철 국내 철도역의 승강장과 선로가 나란히 이어지는 모습입니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "내일로 패스 7만 원부터 비교표: 권종 · 만 29세 이하 청년권 · 일반권 · 맞는 일정"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "내일로 패스는 만 29세 이하 선택 3일권이 7만 원, 연령 제한 없는 일반 선택 3일권이 10만 원입니다. 이용 시작 7일 전부터 코레일+에서 구매할 수 있으며, 탑승할 열차의 좌석권이나 입석권도 발권해야 합니다."
 description: "만 29세 이하는 내일로 청년권을 7만 원부터, 연령 제한 없는 일반권은 10만 원부터 이용할 수 있으며, 이용 시작 7일 전부터 코레일+에서 패스를 구매하고 탈 열차의 좌석권이나 입석권을 따로 발권해야 합니다."
 sources:

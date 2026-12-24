@@ -1,10 +1,10 @@
 ---
 title: "첫만남이용권 200만·300만 원 사용처: 온라인 결제와 현금화 제한"
 category: baby
-image: /assets/img/first-meeting-voucher-usage-cash-rules.webp
+image: /assets/img/first-meeting-voucher-usage-cash-rules-table.webp
 image_h: 900
-image_alt: "나무 선반 위에 접어 쌓은 천 기저귀입니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "첫만남이용권 200만·300만 원 사용처 비교표: 결제 선택지 · 사용 여부 · 결제 전에 볼 것"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "출생신고를 마친 아동에게 첫째 200만 원, 둘째 이상 300만 원을 국민행복카드로 지원합니다. 출생일부터 2년 안에 대상 매장과 온라인몰에서 쓰며, 현금 인출과 상품권 구매는 불가합니다."
 description: "출생신고 뒤 주민등록번호를 받은 아동은 첫째 200만 원, 둘째 이상 300만 원을 지원받으며, 출생일부터 2년 안에 국민행복카드로 결제할 수 있고 현금 인출이나 상품권 구매는 할 수 없습니다."
 sources:

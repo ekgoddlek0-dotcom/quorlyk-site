@@ -1,10 +1,10 @@
 ---
 title: "그냥드림 첫 방문은 소득 증빙 없이: 정은경 장관이 점검한 배달은 누가 받나"
 category: money
-image: /assets/img/geunyang-dream-food-essentials-support.webp
+image: /assets/img/geunyang-dream-food-essentials-support-table.webp
 image_h: 900
-image_alt: "종이 상자에 통조림과 포장 식료품이 담겨 있습니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "그냥드림 첫 방문은 소득 증빙 없이 비교표: 이용 방식 · 먼저 할 일 · 이 방식이 맞는 경우"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "갑작스러운 생계 위기로 식비가 부족하다면 소득 증빙이나 사전 신청 없이 그냥드림 코너에 가서 먹거리와 생필품을 받을 수 있습니다. 직접 가기 어렵다면 집배원 배달 시범지역과 거주지 접수처를 확인하면 됩니다."
 description: "갑작스러운 생계 위기로 식비가 부족한 사람은 운영시간에 가까운 코너를 찾아 먹거리·생필품 3~5개를 받을 수 있습니다. 거동이 어렵다면 거주지 행정복지센터에 집배원 배달 대상인지 문의할 수 있습니다."
 sources:

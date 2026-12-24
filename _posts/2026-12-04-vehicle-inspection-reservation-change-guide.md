@@ -1,10 +1,10 @@
 ---
 title: "자동차검사 예약, 만료 90일 전부터: 검사 기간 조회와 예약 변경"
 category: life
-image: /assets/img/vehicle-inspection-reservation-change-guide.webp
+image: /assets/img/vehicle-inspection-reservation-change-guide-table.webp
 image_h: 900
-image_alt: "차량 하부를 확인하는 검사 설비가 설치된 자동차 검사장 내부입니다. (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image_alt: "자동차검사 예약, 만료 90일 전부터 비교표: 비교 항목 · 한국교통안전공단 검사소 · 민간지정검사소"
+image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
 summary: "정기·종합검사는 원칙적으로 유효기간 만료 90일 전부터 만료 후 31일까지 받습니다. 자동차등록증이나 사이버검사소에서 내 차의 기간을 확인하고, 공단 검사소 예약과 변경 순서 및 승용차 검사 비용을 확인하세요."
 description: "검사 안내를 받은 차량 소유자가 자동차등록증에서 실제 검사 마감일을 확인하고, 사이버검사소에서 검사소와 시간을 정한 뒤 기존 예약을 바꾸는 순서를 정기·종합검사 수수료와 함께 안내합니다."
 sources:
