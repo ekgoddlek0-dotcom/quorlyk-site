@@ -113,7 +113,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .ranked small { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 
 /* 대표 글 */
-.feature { padding: 48px 0; }
+.feature { padding-top: 48px; padding-bottom: 48px; }
 .feature a { display: grid; gap: 22px; text-decoration: none; }
 .feature figure { margin: 0; overflow: hidden; border-radius: var(--r); background: var(--wash); aspect-ratio: 16/10; }
 .feature img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
@@ -136,7 +136,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .band span { color: var(--inv-muted); font-size: 15px; line-height: 1.65; }
 
 /* 주제별 묶음 */
-.shelf { padding: 52px 0 8px; }
+.shelf { padding-top: 52px; padding-bottom: 8px; }  /* 12-24 padding 을 한꺼번에 적어 .wrap-wide 좌우 여백(20px)이 지워졌고 휴대폰에서 글이 화면 끝에 붙었다 */
 .shelf-h { display: flex; align-items: end; gap: 16px; padding-bottom: 14px; margin-bottom: 22px; border-bottom: 2px solid var(--ink); }
 .shelf-h h2 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -.04em; line-height: 1.2; }
 .shelf-h p { margin: 0; color: var(--muted); font-size: 14px; display: none; }
