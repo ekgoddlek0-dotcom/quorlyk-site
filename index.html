@@ -23,7 +23,7 @@ kind: food
 </ol></div></section>
 
 <section class="sec dark wall" id="work"><div class="w"><div class="wh"><h2>업종마다<br>다르게 만듭니다</h2><p class="ld">모두 눌러서 직접 써 보실 수 있는 견본입니다. 가게 이름과 값은 가상입니다.</p></div>
-<div class="ms">{% assign tiles = "flower:1866,beauty:1699,office:1566,clinic:1889,factory:2047,cafe:1684,fitness:1845,interior:2737,repair:1703,stay:1279,goods:2299,food:2484,study:2501,pet:2259" | split: "," %}{% for x in tiles %}{% assign a = x | split: ":" %}{% assign s = a[0] %}{% assign v = K[s] %}<a class="tl" href="/work/{{ a[0] }}/?utm_source=home" data-ev="work_{{ a[0] }}" style="--h:{{ a[1] }};--c:{{ v.bg }};--f:'{{ v.font }}';--w:{{ v.w }}"><span class="im"><picture><source media="(max-width:760px)" srcset="/assets/w/{{ a[0] }}-m.webp?v={{ site.data.shots.v }}"><img src="/assets/w/{{ a[0] }}-l.webp?v={{ site.data.shots.v }}" width="860" height="2900" alt="{{ v.label }} 견본 홈페이지" loading="lazy" decoding="async"></picture></span><b>{{ v.name }}<em>{{ v.label }}</em></b></a>{% endfor %}</div></div></section>
+{% include wall.html %}</div></section>
 
 <section class="sec soft"><div class="w"><h2>이렇게 적으시면<br>이렇게 나옵니다</h2><div class="tr2" id="tr2"><div class="memo"><p>망원동 숯불구이집이고요 <mark data-p="0" class="on">모둠은 등심 갈빗살 안창살 한판 58000</mark> <mark data-p="1">생갈빗살 180g 34000 이건 주문받고 썰어요</mark> <mark data-p="2">양념돼지갈비 하루 재운거 2인분부터 19000</mark> <mark data-p="3">된장술밥은 차돌 두부 넣고 9000</mark> <mark data-p="4">평일점심 한상이 고기 찌개 솥밥 나가는데 14000</mark></p></div>
 <div class="brd"><h3 class="v"><i>오늘의</i><i>고기</i></h3><ul><li data-p="0" class="on"><b class="v"><i>숯마루</i><i>모둠</i></b><em>58,000원</em></li><li data-p="1"><b class="v"><i>생갈빗살</i></b><em>34,000원</em></li><li data-p="2"><b class="v"><i>양념</i><i>돼지갈비</i></b><em>19,000원</em></li><li data-p="3"><b class="v"><i>된장</i><i>술밥</i></b><em>9,000원</em></li><li data-p="4"><b class="v"><i>평일</i><i>점심</i><i>한상</i></b><em>14,000원</em></li></ul></div></div></div></section>
@@ -46,9 +46,7 @@ kind: food
 <a class="ro" href="#start" data-ev="plan_2"><b>여러 페이지</b><ul><li>소개, 하는 일, 사례, 오시는 길까지 다섯 장</li><li>문의가 메일로 도착하는 접수 칸, 장마다 검색용 제목과 설명</li><li>결제 뒤 수정 5번, 7일</li></ul><strong>790,000<small>원</small></strong></a>
 <a class="ro" href="#start" data-ev="plan_3"><b>접수와 장부까지</b><ul><li>여러 페이지에 든 것 모두</li><li>예약이나 주문이 엑셀 장부로 자동 정리, 새 접수가 오면 바로 알림</li><li>결제 뒤 수정 5번, 14일</li></ul><strong>1,490,000<small>원</small></strong></a></div>
 <div class="pr"><h3>업무 자동화</h3>
-<a class="ro" href="/auto/#start" data-ev="auto_1"><b>엑셀 한 종류</b><ul><li>판매처나 양식 한 가지</li><li>파일을 넣으면 장부로 정리</li><li>안내서, 오류 수정 14일</li></ul><strong>290,000<small>원</small></strong></a>
-<a class="ro" href="/auto/#start" data-ev="auto_2"><b>장부와 마진</b><ul><li>판매처 세 곳까지 합치기, 상품별로 남은 돈 계산</li><li>손 계산과 맞춘 대조표</li><li>오류 수정 30일</li></ul><strong>690,000<small>원</small></strong></a>
-<a class="ro" href="/auto/#start" data-ev="auto_3"><b>보고서까지</b><ul><li>판매처 다섯 곳까지</li><li>주간, 월간 보고서 자동 작성, 부가세 참고표</li><li>오류 수정 60일</li></ul><strong>1,200,000<small>원</small></strong></a></div>
+{% include price-auto.html %}</div>
 <div class="mon"><div><b>월 관리 99,000원</b><p>글과 사진 바꾸기 한 달 네 번, 접수 칸 점검, 양식이 바뀌었을 때 프로그램 고치기. 홈페이지와 자동화 모두 같은 값이고, 언제든 그만두실 수 있습니다.</p></div><a class="b k" href="#start" data-ev="plan_month">시안 먼저 받기</a></div>
 </div></section>
 

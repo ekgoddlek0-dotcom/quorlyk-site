@@ -1,0 +1,12 @@
+---
+layout: sales
+title: "업종별 홈페이지 견본 14개, 직접 눌러 보세요 | 쿼릭"
+description: "음식점, 카페, 펜션, 꽃집, 미용실, 학원, 병원, 운동, 반려동물, 집수리, 세무, 인테리어, 제조, 쇼핑몰까지 업종마다 다르게 만든 홈페이지 견본입니다."
+permalink: /work/
+sitemap: true
+---
+{% assign K = site.data.kinds %}{% capture gl %}{% for k in K %}{{ k[1].name }}{% endfor %}{% endcapture %}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{% for k in K %}{% if k[1].q != "" %}family={{ k[1].q }}&{% endif %}{% endfor %}display=swap&text={{ gl | strip | url_encode }}">
+<section class="sec dark wall" id="work"><div class="w"><div class="wh"><h1>업종마다<br>다르게 만듭니다</h1><p class="ld">모두 눌러서 직접 써 보실 수 있는 견본입니다. 가게 이름과 값은 가상입니다.</p></div>
+{% include wall.html from="work" %}</div></section>
+<section class="sec"><div class="w wn"><h2>우리 가게는<br>어떻게 나올까요?</h2><p class="ld">상호와 하는 일만 적어 주시면 실제로 열리는 시안을 먼저 보내 드립니다. 마음에 드실 때만 결제하세요.</p><a class="b" href="/#start" data-ev="work_cta">무료 시안 받기</a></div></section>

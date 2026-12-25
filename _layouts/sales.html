@@ -24,9 +24,9 @@
 <body class="p-{{ page.biz | default: page.doc | default: page.name | replace: '.html', '' | replace: '.md', '' }}">
 <a class="skip" href="#main">본문으로</a>
 <header class="hd{% if kk or page.stage %} on{% endif %}"><div class="w"><a class="lg" href="/">쿼릭</a>
-<nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="/#price">요금</a><a href="/#faq">질문</a></nav>
+<nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a></nav>
 <a class="b s" href="{{ page.cta | default: '/#start' }}" data-ev="cta_top">{{ page.cta_text | default: '무료 시안 받기' }}</a>
-<details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="/#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
+<details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
 <main id="main">{{ content }}</main>
 <footer class="ft"><div class="w">
 <nav aria-label="만드는 것"><b>만드는 것</b><a href="/#work">견본 홈페이지</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
