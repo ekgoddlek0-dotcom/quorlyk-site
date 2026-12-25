@@ -1,10 +1,10 @@
 ---
 title: "주택청약종합저축 1순위 조건과 소득공제 받는 방법: 연말정산 전 확인할 것"
 category: money
-image: /assets/img/housing-subscription-first-priority-income-deduction-table.webp
+image: /assets/img/housing-subscription-first-priority-income-deduction-cover.webp
 image_h: 900
-image_alt: "주택청약종합저축 1순위 조건과 소득공제 받는 방법 비교표: 지역 구분 · 국민주택 통장 요건 · 민영주택 통장 요건"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "연말정산 전 확인할 것 주택청약종합저축 1순위 조건과 소득공제"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "청약통장에 300만원이 있어도 1순위와 소득공제가 모두 보장되지는 않습니다. 국민·민영주택별 가입기간과 납입 요건, 총급여 7천만원 이하 근로자의 공제 조건, 무주택확인서 제출 방법을 정리합니다."
 description: "주택청약종합저축 1순위는 국민주택의 납입인정회차와 민영주택의 지역·면적별 예치금으로 나누어 확인해야 합니다. 연 300만원 납입액의 40%를 소득공제받는 대상과 신청처, 2026년 납입분 무주택확인서 제출기한을 안내합니다."
 sources:

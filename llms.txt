@@ -1,0 +1,17 @@
+# 쿼릭 (quorlyk.com)
+
+> 한국의 작은 가게와 회사에 홈페이지와 엑셀 업무 자동화를 만들어 주는 1인 사업자입니다. 가게 이름과 하는 일을 적으면 실제로 열리는 시안을 무료로 먼저 보내고, 마음에 들 때만 결제합니다.
+
+## 요금 (원, 2026-12-25 기준)
+- 홈페이지: 한 페이지 390,000 (3일) / 여러 페이지 790,000 (7일) / 접수와 장부까지 1,490,000 (14일)
+- 엑셀 업무 자동화: 엑셀 한 종류 290,000 (7일) / 장부와 마진 690,000 (14일) / 보고서까지 1,200,000 (28일)
+- 월 관리: 99,000 (원할 때만)
+- 하지 않는 일: 카드 결제 연동, 회원 가입과 로그인, 앱, 판매처 대신 로그인, 세금 신고 대행. 간이과세자라 세금계산서를 발행하지 못합니다.
+
+## 화면
+- [홈페이지 제작과 무료 시안 신청](https://quorlyk.com/)
+- [엑셀 업무 자동화, 정산 파일 바로 해 보기](https://quorlyk.com/auto/)
+- [병원 홈페이지](https://quorlyk.com/homepage/hospital/), [기업 홈페이지](https://quorlyk.com/homepage/company/), [펜션 홈페이지](https://quorlyk.com/homepage/pension/), [학원 홈페이지](https://quorlyk.com/homepage/academy/), [인테리어 홈페이지](https://quorlyk.com/homepage/interior/), [법률·세무 홈페이지](https://quorlyk.com/homepage/law/)
+- [랜딩페이지 제작](https://quorlyk.com/landing/), [홈페이지 리뉴얼](https://quorlyk.com/renewal/)
+- 무료 도구(가입 없음): [견적서 양식](https://quorlyk.com/quote/), [거래명세서 양식](https://quorlyk.com/statement/), [발주서 양식](https://quorlyk.com/order/)
+- [소개하고 결제 금액의 10% 받기](https://quorlyk.com/partner/)

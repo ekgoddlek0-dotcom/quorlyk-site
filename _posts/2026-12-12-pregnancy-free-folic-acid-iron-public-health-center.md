@@ -1,10 +1,10 @@
 ---
 title: "임산부 철분제·엽산제 무료 지원: 철분제는 16주부터"
 category: baby
-image: /assets/img/pregnancy-free-folic-acid-iron-public-health-center-table.webp
+image: /assets/img/pregnancy-free-folic-acid-iron-public-health-center-cover.webp
 image_h: 900
-image_alt: "임산부 철분제·엽산제 무료 지원 비교표: 구분 · 기본 지원 시기 · e보건소 안내상 최대량"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "임산부 철분제·엽산제 무료 지원 16주"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "보건소에 등록한 임산부는 엽산제와 철분제를 지원받습니다. 엽산제는 임신 전후 3개월, 철분제는 임신 16주부터가 기본 안내이며, 지역마다 지급량과 수령 조건이 다릅니다."
 description: "엽산제는 임신 전후 3개월, 철분제는 임신 16주부터 지원받는 것이 기본 안내입니다. 주소지 보건소 방문과 온라인 택배의 차이, 준비서류와 지역별 지급량을 확인합니다."
 sources:

@@ -1,10 +1,10 @@
 ---
 title: "복지로 기초연금 배우자 동의: 국민연금공단이 안내한 문자 링크"
 category: money
-image: /assets/img/bokjiro-basic-pension-spouse-mobile-consent-table.webp
+image: /assets/img/bokjiro-basic-pension-spouse-mobile-consent-cover.webp
 image_h: 900
-image_alt: "복지로 기초연금 배우자 동의 비교표: 선택지 · 어디서 진행하는지 · 이런 경우에 맞습니다"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "국민연금공단이 안내한 문자 링크 복지로 기초연금 배우자 동의"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "복지로에서 기초연금을 신청하면 배우자는 자기 휴대폰에 온 안내 문자 속 링크를 열어 금융정보 제공에 동의할 수 있습니다. 신청인과 배우자가 각각 할 일과 문자가 오지 않을 때 이용할 방문 신청 창구를 안내합니다."
 description: "배우자는 자기 휴대폰으로 받은 안내 문자 속 링크를 열어 금융정보 제공에 동의하고, 신청인은 복지로에서 신청서를 제출하며, 문자로 진행하기 어렵다면 행정복지센터나 국민연금공단 지사에서 신청할 수 있습니다."
 sources:

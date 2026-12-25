@@ -1,10 +1,10 @@
 ---
 title: "부모님 집 상속받으면 세금 얼마인가요: 상속세·취득세 차이와 신고 절차"
 category: money
-image: /assets/img/inherited-parent-house-taxes-filing-table.webp
+image: /assets/img/inherited-parent-house-taxes-filing-cover.webp
 image_h: 900
-image_alt: "부모님 집 상속받으면 세금 얼마인가요 비교표: 구분 · 상속세 · 상속 주택 취득세"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "상속세·취득세 차이와 신고 절차 부모님 집 상속받으면 세금 얼마인가요"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "부모님 집을 상속받으면 상속세가 없어도 취득세는 별도로 확인해야 합니다. 상속공제와 주택 취득세율, 사망한 달 말일부터 계산하는 신고 기한, 홈택스와 관할 지방자치단체에서 처리할 일을 정리했습니다."
 description: "부모님 집 상속을 앞둔 자녀를 위한 세금 안내입니다. 전체 상속재산을 기준으로 계산하는 상속세와 주택 취득에 부과되는 취득세의 차이, 일괄공제·배우자공제, 취득세 특례, 신고 서류와 제출처를 공식 자료로 확인했습니다."
 sources:

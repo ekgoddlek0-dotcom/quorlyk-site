@@ -1,10 +1,10 @@
 ---
 title: "신용점수 올리는 방법: NICE·KCB 점수 차이와 오늘 확인할 항목"
 category: money
-image: /assets/img/improve-credit-score-nice-kcb-table.webp
+image: /assets/img/improve-credit-score-nice-kcb-cover.webp
 image_h: 900
-image_alt: "신용점수 올리는 방법 비교표: 평가요소 · NICE · KCB 일반고객"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "NICE·KCB 점수 차이와 오늘 확인할 항목 신용점수 올리는 방법"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "같은 사람인데 NICE와 KCB 점수가 다른 이유는 무엇일까요. 공식 평가 비중을 비교하고 무료 조회부터 연체 확인·비금융정보 제출·오류 정정까지 오늘 시작할 신용관리 순서를 정리했습니다. 정해진 상승 점수나 회복 기간을 약속할 수 없는 이유도 확인합니다."
 description: "신용점수 올리는 방법을 NICE평가정보와 KCB의 공식 공시로 확인합니다. 평가요소별 비중, 무료 신용조회 이용 기간, 성실납부정보 제출 시 확인할 사항, 대출·카드 사용 관리와 잘못된 정보의 정정 절차를 안내합니다. 조회만으로 점수가 떨어지는지와 상승 폭을 보장할 수 있는지도 설명합니다."
 sources:

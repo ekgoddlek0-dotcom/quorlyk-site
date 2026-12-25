@@ -1,10 +1,10 @@
 ---
 title: "국민연금 예상 수령액 조회 방법과 연금 받는 나이: 출생연도별 기준·신청처"
 category: money
-image: /assets/img/national-pension-estimate-retirement-age-table.webp
+image: /assets/img/national-pension-estimate-retirement-age-cover.webp
 image_h: 900
-image_alt: "국민연금 예상 수령액 조회 방법과 연금 받는 나이 비교표: 출생연도 · 일반 노령연금 · 조기노령연금 시작 가능 나이"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "출생연도별 기준·신청처 국민연금 예상 수령액 조회 방법과 연금"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국민연금은 가입기간 10년 이상이면 출생연도별 지급개시연령부터 받을 수 있습니다. 홈페이지와 앱에서 본인 예상 수령액을 확인하는 방법, 조기 수령 조건, 실제 연금 청구 방법과 준비서류를 정리했습니다."
 description: "국민연금 예상 수령액은 공단 홈페이지와 ‘내 곁에 국민연금’ 앱에서 본인 인증 후 조회할 수 있습니다. 출생연도별 연금 받는 나이와 최소 가입기간, 모의계산과 실제 조회의 차이, 조기·연기 수령 시 주의점, 연금 청구 방법을 공식 자료로 확인했습니다."
 sources:

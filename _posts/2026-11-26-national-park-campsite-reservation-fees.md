@@ -1,10 +1,10 @@
 ---
 title: "국립공원 야영장 예약과 요금: 자동차야영장 1박 1만 5천 원부터, 추첨·선착순 일정"
 category: travel
-image: /assets/img/national-park-campsite-reservation-fees-table.webp
+image: /assets/img/national-park-campsite-reservation-fees-cover.webp
 image_h: 900
-image_alt: "국립공원 야영장 예약과 요금 비교표: 야영장 유형 · 비수기 주중 (1박) · 성수기·주말 (1박) · 주요 특징 및 비고"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "국립공원 야영장 예약과 요금 1만 5천 원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국립공원공단 예약시스템을 통한 야영장 예약 방법(추첨제 및 선착순)과 야영지 유형별·시기별 이용 요금, 전기사용료, 감면 대상 및 취소 위약금 규정을 정리했습니다."
 description: "국립공원 야영장은 국립공원공단 예약시스템에서 사전 예약하며, 자동차야영장 기준 비수기 주중 1만 5,000원, 성수기·주말 1만 9,000원입니다."
 sources:

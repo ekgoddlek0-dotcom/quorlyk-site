@@ -6,7 +6,7 @@ var ev=function(n,p){try{gtag("event",n,p||{})}catch(_){}};
 var one=function(v){return String(v||"").replace(/\s+/g," ").trim()};
 function oid(){var d=new Date(),p=function(n){return String(n).padStart(2,"0")};return"Q"+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+p(d.getHours())+p(d.getMinutes())+Math.random().toString(36).slice(2,5).padEnd(3,"0").toUpperCase()}
 var from=[];try{from=JSON.parse(sessionStorage.getItem("from")||"null");if(!from){var u=new URLSearchParams(location.search),r=document.referrer?new URL(document.referrer).hostname:"";
-  from=["utm_source","utm_medium","utm_campaign","utm_content"].map(function(k){return u.get(k)||""}).filter(Boolean);if(r&&r!==location.hostname)from.push(r);from=from.map(function(x){return x.slice(0,60)});sessionStorage.setItem("from",JSON.stringify(from))}}catch(_){from=[]}
+  from=["utm_source","utm_medium","utm_campaign","utm_content"].map(function(k){return u.get(k)||""}).filter(Boolean);if(/^[A-Z0-9]{6,16}$/.test(u.get("r")||""))from.push("소개 "+u.get("r"));if(r&&r!==location.hostname)from.push(r);from=from.map(function(x){return x.slice(0,60)});sessionStorage.setItem("from",JSON.stringify(from))}}catch(_){from=[]}
 document.addEventListener("click",function(e){var a=e.target.closest("[data-ev]");if(a)ev(a.dataset.ev)});
 
 // 첫 화면 미리 보기
@@ -18,6 +18,8 @@ if(nm&&kd){load();addEventListener("resize",fit);kd.addEventListener("change",fu
   nm.addEventListener("input",function(){if(!once++)ev("try_name");views.forEach(function(v){var f=$("iframe",v);if(f&&f.contentWindow)f.contentWindow.postMessage({n:one(nm.value)||kd.selectedOptions[0].dataset.n},location.origin)})});
   $("#take").addEventListener("click",function(e){e.preventDefault();var f=$("#f-lead");f.elements["상호"].value=one(nm.value);f.elements["업종"].value=kd.selectedOptions[0].textContent;$("#start").scrollIntoView();(one(nm.value)?f.elements["고민"]:f.elements["상호"]).focus({preventScroll:true})})}
 
+var sw=$("#stopwall");if(sw)sw.addEventListener("click",function(){var x=$(".wall").classList.toggle("stop");sw.setAttribute("aria-pressed",x);sw.textContent=x?"다시 움직이기":"움직임 멈추기"});
+
 // 휴대폰 아래 단추
 var bar=$(".bar"),hero=$(".hero"),st=$("#start");
 if(bar&&hero&&st){var a=1,b=0,set=function(){bar.classList.toggle("on",!a&&!b)};new IntersectionObserver(function(x){a=x[0].isIntersecting;set()}).observe(hero);new IntersectionObserver(function(x){b=x[0].isIntersecting;set()}).observe(st)}
@@ -27,7 +29,7 @@ window.quorlykSend=function(lines){var d=new URLSearchParams();d.append(FIELD,li
 window.quorlykId=oid;
 $$("form[data-lead]").forEach(function(f){var began=0;f.addEventListener("input",function(){if(!began++)ev("form_start",{form_id:f.id})});
   f.addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(f),id=oid(),btn=$("button",f),txt=btn.textContent,mail=one(fd.get("이메일"));
-    var L=["주문번호: "+id,"상품: 대행","구성: "+f.dataset.lead,"금액: 0","이름: "+(one(fd.get("이름"))||one(fd.get("상호"))||"사장"),"이메일: "+mail];
+    var L=["주문번호: "+id,"상품: "+(f.dataset.item||"대행"),"구성: "+f.dataset.lead,"금액: 0","이름: "+(one(fd.get("이름"))||one(fd.get("상호"))||"사장"),"이메일: "+mail];
     ["연락처","상호","업종","지역","고민","채널","시안","선택","결제방법"].forEach(function(k){var v=one(fd.get(k));if(v)L.push(k+": "+v.slice(0,900))});
     L.push("결제: 무료","유입: "+(from.concat([f.id]).join(" / ")));btn.disabled=true;btn.textContent="보내는 중입니다";
     window.quorlykSend(L).then(function(){ev("generate_lead",{form_id:f.id});var x=document.createElement("div");x.className="done f";x.setAttribute("role","status");

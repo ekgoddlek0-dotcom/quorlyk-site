@@ -1,10 +1,10 @@
 ---
 title: "전기요금 조회, 고객번호 모를 때: 한전 청구서와 아파트 관리비 확인 순서"
 category: life
-image: /assets/img/electricity-bill-lookup-without-customer-number-table.webp
+image: /assets/img/electricity-bill-lookup-without-customer-number-cover.webp
 image_h: 900
-image_alt: "전기요금 조회, 고객번호 모를 때 비교표: 청구 방식 · 처음 볼 곳 · 고지서가 없을 때"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "고객번호 모를 때, 한전 청구서와 아파트 관리비 확인 전기요금 조회"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "겨울철 전기요금이 궁금하면 청구서를 누가 보냈는지부터 확인합니다. 한전에서 직접 청구하면 영수증 우측 상단이나 고객센터 123에서 고객번호를 확인한 뒤 한전ON에서 조회합니다. 관리비에 포함된 전기료는 세대 고지서와 관리사무소에서 확인합니다."
 description: "한전 청구서를 받는 집은 영수증 우측 상단이나 고객센터 123에서 고객번호를 확인해 한전ON에서 청구액과 납부기한을 보고, 전기료가 관리비에 포함된 아파트는 세대 고지서나 관리사무소에서 해당 월 금액을 확인합니다."
 sources:

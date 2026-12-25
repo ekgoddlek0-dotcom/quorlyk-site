@@ -23,7 +23,7 @@ layout: default
   <figure class="post-hero">
     <picture>
       <source media="(max-width: 720px)" srcset="{{ page.image | replace: '.webp', '-sm.webp' | relative_url }}">
-      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}" width="1600" height="{{ page.image_h | default: 900 }}">
+      <img{% if page.image contains "-cover.webp" %} style="aspect-ratio:21/9;object-fit:cover"{% endif %} src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}" width="1600" height="{{ page.image_h | default: 900 }}">
     </picture>
     {% if page.image_credit %}<figcaption>{{ page.image_credit }}</figcaption>{% endif %}
   </figure>

@@ -1,10 +1,10 @@
 ---
 title: "주거급여 수급 자격: 2026년 소득 기준·임차가구 지원액·신청 방법"
 category: money
-image: /assets/img/housing-benefit-eligibility-rental-support-application-2026-table.webp
+image: /assets/img/housing-benefit-eligibility-rental-support-application-2026-cover.webp
 image_h: 900
-image_alt: "주거급여 수급 자격 비교표: 가구원 수 · 2026년 월 소득인정액 기준"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "2026년 소득 기준·임차가구 지원액·신청 방법 주거급여 수급 자격"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 주거급여는 가구 소득인정액이 기준 중위소득 48% 이하이면 대상이 될 수 있습니다. 임차가구의 지역별 지원 상한, 보증금 환산과 자기부담분, 연중 신청 방법을 확인합니다."
 description: "혼자 사는 가구는 월 소득인정액 123만834원 이하가 선정 기준이며 임차급여는 지역별 상한과 실제 임차료에 따라 달라집니다. 가구원 수별 자격부터 보증금 환산, 자기부담분 계산과 주민센터·복지로 신청 순서를 안내합니다."
 sources:

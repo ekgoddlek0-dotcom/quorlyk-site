@@ -1,10 +1,10 @@
 ---
 title: "2027년 최저임금 시급 10,700원: 월급 환산액과 적용 시기"
 category: money
-image: /assets/img/minimum-wage-2027-hourly-monthly-effective-date-table.webp
+image: /assets/img/minimum-wage-2027-hourly-monthly-effective-date-cover.webp
 image_h: 900
-image_alt: "2027년 최저임금 시급 10,700원 비교표: 구분 · 2026년 · 2027년"
-image_credit: "본문 비교표를 옮긴 그림입니다(쿼릭 정리). 근거 자료는 글 끝 출처에 있습니다."
+image_alt: "2027년 최저임금 시급 10,700원 10,700원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2027년 최저임금은 시간급 10,700원, 주 40시간·월 209시간 기준 월 2,236,300원입니다. 적용 기간과 대상, 주휴시간을 포함한 계산법, 급여명세서에서 확인할 항목과 상담처를 안내합니다."
 description: "2027년 최저임금은 1월 1일부터 적용되며 별도 신청은 없습니다. 시급 10,700원과 월 환산액 2,236,300원의 계산 조건, 2026년 금액과의 차이, 수습 감액 예외와 최저임금 미달 시 확인 방법을 공식 자료로 설명합니다."
 sources:
