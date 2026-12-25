@@ -21,7 +21,7 @@ function say(){views.forEach(function(v){var f=$("iframe",v);if(f&&f.contentWind
 var fonts={};function stage(k){var t=KS[k];if(!t)return;var r=document.documentElement.style;[["--tb","bg"],["--ti","ink"],["--ts","sub"],["--tp","pt"],["--to","on"],["--tw","w"]].forEach(function(x){r.setProperty(x[0],t[x[1]])});r.setProperty("--tf",'"'+t.font+'"');var m=$('meta[name="theme-color"]');if(m)m.content=t.bg;
   $$(".kd [data-k]").forEach(function(b){var on=b.dataset.k===k;b.setAttribute("aria-pressed",on);if(on&&innerWidth<761)b.parentNode.scrollTo({left:b.offsetLeft-20,behavior:calm?"auto":"smooth"})})}
 function whole(k){var t=KS[k];if(t&&t.q&&!fonts[k]){fonts[k]=1;document.head.appendChild(Object.assign(document.createElement("link"),{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family="+t.q+"&display=swap"}))}}
-function pics(k){views.forEach(function(v){if(!v.clientWidth)return;var u="/assets/w/"+k+(v.dataset.s||"")+".webp",o=$("img.on",v);if(o&&o.getAttribute("src")===u)return;var n=new Image();n.alt="";n.onload=function(){v.insertBefore(n,$("iframe",v));n.offsetWidth;n.classList.add("on");setTimeout(function(){$$("img",v).forEach(function(x){if(x!==n)x.remove()})},900)};n.src=u})}
+function pics(k){views.forEach(function(v){if(!v.clientWidth)return;var u="/assets/w/"+k+(v.dataset.s||"")+".webp",o=$("img.on",v);if(o&&o.getAttribute("src")===u)return;var n=new Image();n.alt="";n.onload=function(){v.insertBefore(n,$("iframe",v));n.offsetWidth;n.classList.add("on");setTimeout(function(){$$("img",v).forEach(function(x){if(x!==n)x.remove()})},260)};n.src=u})}
 if(nm&&kd){addEventListener("resize",fit);width();
   var spin,step=0,order=$$(".kd [data-k]").map(function(b){return b.dataset.k});
   function halt(){clearTimeout(spin);spin=0;var b=$("#stopkd");if(b)b.remove()}
@@ -49,9 +49,9 @@ var tr=$("#tr2");if(tr){var at=0,tick,n=$$("li[data-p]",tr).length,mark=function
 // 전후 비교 막대
 $$(".cmp input").forEach(function(r){r.addEventListener("input",function(){r.parentNode.style.setProperty("--x",r.value+"%")})});
 
-// 휴대폰: 신청으로 가는 단추가 본문에 보이는 동안 머리의 같은 단추는 숨긴다(한 화면에 단추 하나)
-var top_=$(".hd .b"),near=$$('#take,main a.b[href$="#start"],#start form');
-if(top_&&near.length){var seen=[],eye=new IntersectionObserver(function(x){x.forEach(function(e){var i=seen.indexOf(e.target);if(e.isIntersecting&&i<0)seen.push(e.target);if(!e.isIntersecting&&i>=0)seen.splice(i,1)});top_.classList.toggle("off",seen.length>0)},{rootMargin:"-60px 0px 0px 0px"});near.forEach(function(e){eye.observe(e)})}
+// 한 화면에 같은 단추 하나: 휴대폰은 신청으로 가는 단추가 본문에 보이면, 피씨는 글자까지 같은 단추가 보이면 머리 단추를 쉬게 한다
+var top_=$(".hd .b"),near=$$('#take,main a.b[href$="#start"],#start form button.b');
+if(top_&&near.length){var seen=[],eye=new IntersectionObserver(function(x){x.forEach(function(e){var i=seen.indexOf(e.target);if(e.isIntersecting&&i<0)seen.push(e.target);if(!e.isIntersecting&&i>=0)seen.splice(i,1)});var t=top_.textContent.trim();top_.classList.toggle("off",seen.length>0);top_.classList.toggle("same",seen.some(function(e){return e.textContent.trim()===t}))},{rootMargin:"-60px 0px 0px 0px"});near.forEach(function(e){eye.observe(e)})}
 
 // 신청
 window.quorlykSend=function(lines){var d=new URLSearchParams();d.append(FIELD,lines.join("\n"));return fetch(BOX,{method:"POST",mode:"no-cors",body:d})};
