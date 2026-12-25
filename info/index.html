@@ -1,0 +1,105 @@
+---
+layout: default
+title: 돈·지원금·생활정보 공식 자료 정리
+permalink: /info/
+---
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
+{% assign first = live_posts.first %}
+{% assign nsrc = 0 %}{% for p in live_posts %}{% assign nsrc = nsrc | plus: p.sources.size %}{% endfor %}
+<section class="lead">
+  <div class="wrap-wide lead-grid">
+    <div>
+      <span class="label">돈 · 지원금 · 생활 절차</span>
+      <h1>받을 수 있는 돈,<br><mark>놓치지 않게.</mark></h1>
+      <p class="sub">지원금·세금·연금부터 생활 절차까지, 정부·공공기관 자료로 확인한 내용만 쉽게 정리합니다.</p>
+      <div class="lead-btns">
+        <a class="btn btn-primary" href="{{ '/category/money/' | relative_url }}">돈·지원금 정보 보기<i class="ph ph-arrow-right"></i></a>
+        <a class="btn" href="{{ '/category/life/' | relative_url }}">생활정보</a>
+      </div>
+      <div class="lead-stats" aria-label="사이트 현황">
+        <div><b>{{ live_posts.size }}</b><span>정리한 글</span></div>
+        <div><b>{{ nsrc }}</b><span>확인한 공식 출처</span></div>
+        <div><b>{{ site.time | date: '%m.%d' }}</b><span>마지막 업데이트</span></div>
+      </div>
+    </div>
+    <div>
+      <ol class="ranked" aria-label="새로 올라온 글">
+        <li style="counter-increment:none"><h2 class="label">새로 올라온 글</h2></li>
+        {% for p in live_posts offset:1 limit:5 %}
+        <li><a href="{{ p.url | relative_url }}"><span><strong>{{ p.title }}</strong><small>{{ site.data.cats[p.category].name }} · {{ p.date | date: '%Y.%m.%d' }}</small></span></a></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+
+{% if first %}
+<section class="feature wrap-wide" aria-label="대표 글">
+  <a href="{{ first.url | relative_url }}">
+    <figure>{% if first.image %}<img src="{{ first.image | relative_url }}" alt="{{ first.image_alt }}" width="1600" height="1000" fetchpriority="high">{% endif %}</figure>
+    <div>
+      <span class="chip">{{ site.data.cats[first.category].name }}</span>
+      <h2>{{ first.title }}</h2>
+      <p>{{ first.summary }}</p>
+      <span class="read">끝까지 읽기<i class="ph ph-arrow-right"></i></span>
+    </div>
+  </a>
+</section>
+{% endif %}
+
+<section class="shelf wrap-wide" aria-labelledby="core-h">
+  <div class="shelf-h"><h2 id="core-h">지원금·급여·세금, 많이 찾는 {{ site.data.core.size }}가지</h2></div>
+  {% include core.html %}
+</section>
+
+<section class="band" aria-label="쿼릭이 글을 쓰는 방식">
+  <div class="wrap-wide band-grid">
+    <div>
+      <span class="label">쿼릭이 글을 쓰는 방식</span>
+      <h2>추측 대신 <mark>공식 자료</mark>로, 날짜까지 적어서.</h2>
+    </div>
+    <ol>
+      <li><div><strong>공식 자료만 씁니다</strong><span>국세청·정부24·공단 등 공공기관 자료를 확인하고, 글 끝에 출처를 모두 밝힙니다.</span></div></li>
+      <li><div><strong>확인한 날짜를 적습니다</strong><span>금액과 기준은 해마다 바뀌어서, 언제 기준인지 글마다 표시합니다.</span></div></li>
+      <li><div><strong>틀리면 바로 고칩니다</strong><span>오류를 알려 주시면 확인 후 고치고 수정 날짜를 남깁니다. <a href="{{ '/contact/' | relative_url }}">오류 알리기</a></span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="shelf wrap-wide">
+  <div class="shelf-h"><h2>모든 글</h2><p>최신순</p><a href="{{ '/archive/' | relative_url }}">전체 {{ live_posts.size }}편<i class="ph ph-arrow-right"></i></a></div>
+  <div class="card-grid">{% for p in live_posts limit: 9 %}{% include card.html post=p %}{% endfor %}</div>
+</section>
+
+{% comment %} 주제별 묶음은 글이 3편 이상 모인 주제만 — 1편짜리 칸은 비어 보인다 (10-10) {% endcomment %}
+{% assign keys = "money,life,travel" | split: "," %}
+{% for key in keys %}
+{% assign c = site.data.cats[key] %}
+{% assign ps_all = live_posts | where: "category", key %}
+{% comment %} 10-23: '모든 글' 9편과 겹치는 글은 주제 묶음에서 뺀다(같은 글이 홈에 3번씩 나오던 것) {% endcomment %}
+{% assign cutoff = live_posts[8].date %}
+{% assign ps = ps_all | where_exp: "p", "p.date < cutoff" %}
+{% if ps.size >= 3 %}
+<section class="shelf wrap-wide">
+  <div class="shelf-h">
+    <h2>{{ c.name }}</h2>
+    <p>{{ c.desc | truncate: 48 }}</p>
+    <a href="{{ '/category/' | append: key | append: '/' | relative_url }}">전체 {{ ps_all.size }}편<i class="ph ph-arrow-right"></i></a>
+  </div>
+  <div class="card-grid">{% for p in ps limit: 3 %}{% include card.html post=p %}{% endfor %}</div>
+</section>
+{% endif %}
+{% endfor %}
+
+{% comment %} 무료 뉴스레터 동선 (2026-11-26): 첫 화면에서 바로 구독으로 이어지게. 주소는 _config.yml에서 가져온다. {% endcomment %}
+{% if site.newsletter_url %}
+<section class="sub-band wrap-wide" aria-label="주간 뉴스레터">
+  <div>
+    <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
+    <h2>매주 토요일, 이번 주에 바뀐 돈·생활 정보만.</h2>
+    <p>지원금·세금·대출·생활비에서 그 주에 실제로 달라진 것만 골라 정리해 보냅니다. 지난 호는 <a href="{{ site.newsletter_archive | default: site.newsletter_url }}" rel="noopener">보관함</a>에서 볼 수 있습니다.</p>
+  </div>
+  <a class="btn btn-primary" href="{{ site.newsletter_url }}" rel="noopener">무료로 구독하기<i class="ph ph-arrow-right"></i></a>
+</section>
+{% endif %}
+

@@ -1,0 +1,76 @@
+---
+layout: sales
+title: "엑셀 업무 자동화, 내 파일로 먼저 해 보세요 | 쿼릭"
+description: "스마트스토어, 쿠팡 정산 엑셀을 넣으면 상품별로 남은 돈을 바로 계산합니다. 파일은 컴퓨터 밖으로 나가지 않습니다. 맞춤 프로그램 제작 290,000원부터."
+permalink: /auto/
+cta: "#start"
+cta_text: "되는지 물어보기"
+---
+<style>
+.tool{border:1.5px solid var(--ink);margin-top:44px}.tool .hd2{display:grid;grid-template-columns:1fr auto;gap:14px 24px;align-items:center;padding:24px 28px;border-bottom:1.5px solid var(--ink)}.tool .hd2 p{color:var(--sub)}.tool .hd2 div{display:flex;gap:10px;flex-wrap:wrap}.tool.over{background:#fff3f1}
+#files{padding:0 28px}#files li{padding:13px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:8px 20px}#files span{color:var(--sub)}#files .bad{color:var(--red)}
+#out{padding:8px 28px 28px}#out[hidden]{display:none}#out table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}#out th,#out td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}#out th{color:var(--sub);font-weight:600}#out th:first-child,#out td:first-child{text-align:left;white-space:normal;padding-left:0}#out td:last-child,#out th:last-child{padding-right:0}#out input{width:116px;min-height:42px;padding:6px 10px;text-align:right}#out tfoot td{font-weight:800;font-size:20px;border-bottom:0;padding-top:20px}#out .neg{color:var(--red);font-weight:800}.sc{overflow-x:auto}.say{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:22px;flex-wrap:wrap}.say p{font-size:clamp(19px,1.7vw,24px);font-weight:700;letter-spacing:-.035em;max-width:32em}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,104px)}.can{border-top:3px solid var(--ink)}.can li{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:220px 1fr;gap:20px}.can b{font-size:19px;letter-spacing:-.03em}.can span{color:var(--sub)}
+@media(max-width:980px){.two{grid-template-columns:1fr}}@media(max-width:640px){.tool .hd2{grid-template-columns:1fr;padding:20px 18px}#files,#out{padding-left:18px;padding-right:18px}#files li,.can li{grid-template-columns:1fr;gap:2px}#out th,#out td{padding:11px 7px;font-size:15px}#out input{width:84px}#out th:first-child,#out td:first-child{min-width:84px}#out tr>:nth-child(2),#out tr>:nth-child(3),#out tr>:nth-child(4),#out tr>:nth-child(5){display:none}}
+</style>
+<section class="sec hero" style="padding-bottom:0"><div style="width:min(1280px,100% - 64px);margin:0 auto"><h1 style="font-size:clamp(40px,5.6vw,84px)">정산 파일을 넣으면<br>남은 돈이 나옵니다</h1><p class="ld">스마트스토어든 쿠팡이든 받은 그대로 넣으세요. 칸 이름이 달라도 알아서 맞춥니다. 파일은 이 컴퓨터 밖으로 나가지 않습니다.</p>
+<div class="tool" id="tool"><div class="hd2"><p>엑셀이나 CSV 파일을 여기에 끌어다 놓으세요. 여러 개를 한 번에 넣어도 됩니다.</p><div><button class="b" id="demo" data-ev="auto_demo">예시 파일로 해 보기</button><label class="b o" style="cursor:pointer">내 파일 고르기<input type="file" id="pick" multiple accept=".xlsx,.xls,.csv" style="position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0"></label></div></div>
+<ul id="files" aria-live="polite"></ul>
+<div id="out" hidden><div class="sc"><table><thead><tr><th>상품</th><th>판매</th><th>판매액</th><th>수수료</th><th>정산액</th><th>개당 원가</th><th>남은 돈</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+<div class="say"><p id="say"></p><button class="b k" id="save" data-ev="auto_save">엑셀로 받기</button></div></div></div></div></section>
+
+<section class="sec"><div class="w two"><div><h2>여기서부터는<br>맞춰 만듭니다</h2><p class="ld">위 화면은 누구나 쓰시는 기본판입니다. 사장님 양식과 계산법에 맞춘 프로그램은 따로 만들어 드립니다.</p></div><ul class="can">
+<li><b>내 양식 그대로</b><span>지금 쓰시는 장부 모양을 바꾸지 않고 숫자만 채워 넣습니다</span></li>
+<li><b>폴더에 넣으면 끝</b><span>받은 파일을 폴더에 넣으면 장부와 보고서가 만들어집니다</span></li>
+<li><b>원가와 배송비 기억</b><span>한 번 적은 원가, 묶음 배송, 광고비를 다음 달에도 씁니다</span></li>
+<li><b>대조표</b><span>손으로 계산한 값과 프로그램 값이 맞는지 나란히 보여 드립니다</span></li>
+<li><b>발주서, 견적서, 거래명세서</b><span>같은 내용을 여러 서류에 옮겨 적는 일도 됩니다</span></li>
+</ul></div></section>
+
+<section class="sec soft"><div class="w two"><div><h2>하지 않는 일</h2></div><ul class="can"><li><b>대신 로그인</b><span>비밀번호나 연동 키를 받지 않습니다. 파일은 사장님이 직접 내려받으셔야 합니다</span></li><li><b>막아 둔 수집</b><span>판매처가 금지한 방법으로 자료를 긁어 오지 않습니다</span></li><li><b>세금 신고</b><span>부가세 숫자는 참고용입니다. 신고 전에 세무사 확인을 받으세요</span></li></ul></div></section>
+
+<section class="sec" id="start"><div class="w go"><div><h2>무슨 일을<br>옮겨 적고 계세요?</h2><p class="ld">지금 하시는 순서를 말하듯이 적어 주세요. 되는 것과 안 되는 것, 맞는 요금을 나누어 작업 범위표로 보내 드립니다. 비용은 없습니다.</p><p style="margin-top:26px">맡기실 때는 <a href="https://kmong.com/gig/976440?utm_source=quorlyk" rel="noopener" data-ev="kmong_auto" style="font-weight:700;text-decoration:underline;text-underline-offset:4px">크몽 안전결제</a>도 쓰실 수 있습니다. 작업을 확인하신 뒤에 저희에게 돈이 넘어옵니다.</p></div>
+<form id="f-auto" data-lead="업무 자동화 상담" data-done="잘 받았습니다" data-msg="보통 한 시간 안에 {메일} 로 작업 범위표와 견적서가 도착합니다. 쓰시는 엑셀은 고객 이름과 전화번호를 지우고 그 메일에 답장으로 붙여 주세요.">
+<label class="f">지금 손으로 하는 일<textarea name="고민" maxlength="800" required placeholder="예: 매주 월요일에 스마트스토어와 쿠팡 정산 엑셀을 받아서 상품별로 합치고, 원가를 빼서 마진표를 만듭니다. 두 시간쯤 걸립니다."></textarea></label>
+<label>업종<input name="업종" maxlength="30" required placeholder="예: 온라인 쇼핑몰, 도매, 학원"></label>
+<label>쓰는 프로그램이나 판매처<input name="채널" maxlength="120" placeholder="예: 엑셀, 스마트스토어, 쿠팡"></label>
+<label>받으실 메일<input name="이메일" type="email" required autocomplete="email"></label>
+<label>연락처 (안 적으셔도 됩니다)<input name="연락처" maxlength="20" autocomplete="tel" inputmode="tel"></label>
+<label class="ck f"><input type="checkbox" required><span>범위표를 만들고 보내는 데만 쓰는 것에 동의합니다. 적어 주신 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
+<button class="b f">작업 범위표 받기</button></form></div></section>
+<div class="bar"><a class="b" href="#start" data-ev="cta_bar">되는지 물어보기</a></div>
+
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},won=function(n){return Math.round(n).toLocaleString("ko-KR")+"원"},num=function(v){if(typeof v==="number")return v;var n=parseFloat(String(v==null?"":v).replace(/[^\d.\-]/g,""));return isNaN(n)?0:n};
+var H={상품:/상품\s*명|품목|제품\s*명|옵션\s*명|상품$/,수량:/수량|개수|판매\s*수/,매출:/결제\s*금액|매출\s*금액|판매\s*금액|판매액|상품\s*금액|주문\s*금액|총\s*금액|매출액/,정산:/정산.*금액|정산액|지급액|지급.*금액|입금액/,수수료:/수수료/};
+var DATA=[],COST={},jo=function(w){var c=w.charCodeAt(w.length-1)-44032;return c>=0&&c<11172?(c%28?"은":"는"):"은(는)"};
+var DEMO=[["스마트스토어_정산_11월.xlsx",[["주문번호","상품명","수량","결제금액","네이버페이 수수료","매출연동 수수료","정산예정금액"],["N1101","극세사 담요",2,39800,1445,1194,37161],["N1102","스텐 텀블러",3,44700,1623,1341,41736],["N1103","실리콘 주걱",6,29400,1067,882,27451],["N1104","극세사 담요",1,19900,722,597,18581],["N1105","스텐 텀블러",4,59600,2163,1788,55649],["N1106","극세사 담요",4,79600,2889,2388,74323],["N1107","실리콘 주걱",8,39200,1423,1176,36601]]],
+["쿠팡_매출내역_11월.xlsx",[["11월 판매 내역","","","","",""],["주문일","등록상품명","판매수량","매출금액","판매수수료","지급액"],["2026-11-03","스텐 텀블러",10,149000,17880,131120],["2026-11-05","극세사 담요",6,119400,14328,105072],["2026-11-09","실리콘 주걱",12,58800,7056,51744],["2026-11-14","스텐 텀블러",8,119200,14304,104896],["2026-11-21","극세사 담요",4,79600,9552,70048],["2026-11-27","실리콘 주걱",4,19600,2352,17248]]]];
+var DEMOCOST={"극세사 담요":10000,"스텐 텀블러":9000,"실리콘 주걱":4600};
+function read(name,rows){
+  var best=-1,hi=0;rows.slice(0,20).forEach(function(r,i){var t=(r||[]).map(String),s=Object.keys(H).filter(function(k){return t.some(function(c){return H[k].test(c.trim())})}).length;if(s>best){best=s;hi=i}});
+  var h=(rows[hi]||[]).map(function(c){return String(c==null?"":c).trim()}),at=function(k){return h.findIndex(function(c){return H[k].test(c)&&(k!=="매출"||!H.정산.test(c))&&(k!=="상품"||!/번호|코드|금액|수/.test(c))})},c={상품:at("상품"),수량:at("수량"),매출:at("매출"),정산:at("정산")},fee=h.map(function(x,i){return H.수수료.test(x)&&!/율|%|합계|총/.test(x)?i:-1}).filter(function(i){return i>=0});
+  if(!fee.length)fee=h.map(function(x,i){return H.수수료.test(x)&&!/율|%/.test(x)?i:-1}).filter(function(i){return i>=0}).slice(0,1);
+  if(c.상품<0||(c.매출<0&&c.정산<0))return{name:name,bad:"상품 이름이나 금액 칸을 찾지 못했습니다. 아래에 양식을 적어 주시면 맞춰 드립니다."};
+  var L=[];rows.slice(hi+1).forEach(function(r){var p=String(r[c.상품]==null?"":r[c.상품]).trim();if(!p||/^(합계|총계|소계|계)$/.test(p))return;var m=c.매출>=0?num(r[c.매출]):0,f=fee.reduce(function(a,i){return a+Math.abs(num(r[i]))},0),j=c.정산>=0?num(r[c.정산]):m-f;if(!m&&!j)return;if(c.매출<0)m=j+f;L.push({상품:p,수량:c.수량>=0?num(r[c.수량]):1,매출:m,수수료:c.정산>=0?m-j:f,정산:j,파일:name})});
+  return{name:name,rows:L,how:"상품은 '"+h[c.상품]+"', 수량은 "+(c.수량>=0?"'"+h[c.수량]+"'":"한 줄에 1개")+", 정산은 "+(c.정산>=0?"'"+h[c.정산]+"'":"판매액에서 수수료를 뺀 값")+"으로 읽었습니다. "+L.length+"줄"}}
+function sum(){var g={};DATA.forEach(function(d){(d.rows||[]).forEach(function(r){var x=g[r.상품]=g[r.상품]||{상품:r.상품,수량:0,매출:0,수수료:0,정산:0};x.수량+=r.수량;x.매출+=r.매출;x.수수료+=r.수수료;x.정산+=r.정산})});return Object.keys(g).map(function(k){var x=g[k];x.원가=COST[k]||0;x.남음=x.정산-x.원가*x.수량;return x}).sort(function(a,b){return b.정산-a.정산})}
+function tot(S){return S.reduce(function(t,x){["수량","매출","수수료","정산","남음"].forEach(function(k){t[k]+=x[k]});return t},{수량:0,매출:0,수수료:0,정산:0,남음:0})}
+function foot(){var S=sum(),t=tot(S),f=$("#out tfoot"),neg=S.filter(function(x){return x.원가&&x.남음<0}),none=S.filter(function(x){return!x.원가});
+  f.innerHTML="";var tr=f.insertRow();["합계",t.수량.toLocaleString()+"개",won(t.매출),won(t.수수료),won(t.정산),"",won(t.남음)].forEach(function(v){tr.insertCell().textContent=v});
+  [].forEach.call(document.querySelectorAll("#out tbody tr"),function(r,i){var x=S.find(function(y){return y.상품===r.dataset.p}),c=r.lastChild;c.textContent=x.원가?won(x.남음):"원가를 넣어 주세요";c.className=x.원가&&x.남음<0?"neg":""});
+  $("#say").textContent=neg.length?neg[0].상품+jo(neg[0].상품)+" 팔수록 손해입니다. 이번에 "+won(-neg[0].남음)+" 모자랍니다.":none.length?"원가를 넣으면 상품별로 남은 돈이 나옵니다.":"수수료로 "+won(t.수수료)+"이 나가고 "+won(t.남음)+"이 남았습니다."}
+function draw(){var ul=$("#files");ul.innerHTML="";DATA.forEach(function(d){var li=document.createElement("li"),b=document.createElement("b"),s=document.createElement("span");b.textContent=d.name;s.textContent=d.bad||d.how;if(d.bad)s.className="bad";li.append(b,s);ul.append(li)});
+  var S=sum();$("#out").hidden=!S.length;if(!S.length)return;var tb=$("#out tbody");tb.innerHTML="";S.slice(0,200).forEach(function(x){var tr=tb.insertRow();tr.dataset.p=x.상품;[x.상품,x.수량.toLocaleString()+"개",won(x.매출),won(x.수수료),won(x.정산)].forEach(function(v){tr.insertCell().textContent=v});var i=document.createElement("input");i.inputMode="numeric";i.placeholder="원가";i.setAttribute("aria-label",x.상품+" 개당 원가");i.value=x.원가?x.원가.toLocaleString():"";i.addEventListener("input",function(){COST[x.상품]=num(i.value);foot()});tr.insertCell().append(i);tr.insertCell()});foot()}
+function add(files){[].reduce.call(files,function(p,f){return p.then(function(){return f.arrayBuffer()}).then(function(ab){var wb,t;if(/\.csv$/i.test(f.name)){try{t=new TextDecoder("utf-8",{fatal:true}).decode(ab)}catch(_){t=new TextDecoder("euc-kr").decode(ab)}wb=XLSX.read(t,{type:"string"})}else wb=XLSX.read(ab);
+  DATA.push(read(f.name,XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{header:1,raw:true,defval:""})));try{gtag("event","auto_file",{ok:DATA[DATA.length-1].bad?0:1})}catch(_){}}).catch(function(){DATA.push({name:f.name,bad:"파일을 열지 못했습니다. 비밀번호가 걸려 있으면 풀고 다시 넣어 주세요."})})},Promise.resolve()).then(draw)}
+var isDemo=0;$("#demo").addEventListener("click",function(){DATA=DEMO.map(function(d){return read(d[0],d[1])});COST=Object.assign({},DEMOCOST);isDemo=1;draw()});
+$("#pick").addEventListener("change",function(e){if(isDemo){DATA=[];COST={};isDemo=0}add(e.target.files);e.target.value=""});
+var T=$("#tool");["dragover","dragleave","drop"].forEach(function(n){T.addEventListener(n,function(e){e.preventDefault();T.classList.toggle("over",n==="dragover");if(n==="drop"){if(isDemo){DATA=[];COST={};isDemo=0}add(e.dataTransfer.files)}})});
+$("#save").addEventListener("click",function(){var S=sum(),t=tot(S),a=[["상품","판매 수량","판매액","수수료","정산액","개당 원가","남은 돈"]].concat(S.map(function(x){return[x.상품,x.수량,x.매출,x.수수료,x.정산,x.원가||"",x.원가?x.남음:"원가를 넣어 주세요"]}),[["합계",t.수량,t.매출,t.수수료,t.정산,"",t.남음]]),b=[["파일","상품","수량","판매액","수수료","정산액"]];DATA.forEach(function(d){(d.rows||[]).forEach(function(r){b.push([r.파일,r.상품,r.수량,r.매출,r.수수료,r.정산])})});
+  var wb=XLSX.utils.book_new(),w1=XLSX.utils.aoa_to_sheet(a),w2=XLSX.utils.aoa_to_sheet(b);w1["!cols"]=[{wch:26},{wch:11},{wch:13},{wch:12},{wch:13},{wch:11},{wch:13}];w2["!cols"]=[{wch:28},{wch:26}];XLSX.utils.book_append_sheet(wb,w1,"상품별 남은 돈");XLSX.utils.book_append_sheet(wb,w2,"전체 내역");XLSX.writeFile(wb,"정산_합친_장부.xlsx")});
+window.__auto={read:read,sum:sum,tot:tot};
+})();
+</script>

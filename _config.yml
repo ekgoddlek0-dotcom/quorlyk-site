@@ -10,6 +10,10 @@ plugins:
 defaults:
   - scope: {path: "tools/hook-grader"}
     values: {sitemap: false}
+  - scope: {path: "draft"}
+    values: {sitemap: false}
+  - scope: {path: "work"}
+    values: {sitemap: false}
   - scope: {path: "", type: posts}
     values: {layout: post}
   - scope: {path: ""}

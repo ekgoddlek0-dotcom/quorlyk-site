@@ -1,104 +1,76 @@
 ---
-layout: default
-title: 돈·지원금·생활정보 공식 자료 정리
+layout: sales
+title: "홈페이지 제작, 시안 먼저 보고 결정하세요 | 쿼릭"
+description: "가게 이름과 하는 일만 적으면 실제로 열리는 홈페이지 시안을 먼저 만들어 보내 드립니다. 시안은 무료, 마음에 드실 때만 결제합니다. 한 페이지 390,000원부터."
+permalink: /
 ---
-{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% comment %}12-22 검색 제외 글(사이트품질.py quality_hold)은 목록·추천에서 뺀다{% endcomment %}
-{% assign first = live_posts.first %}
-{% assign nsrc = 0 %}{% for p in live_posts %}{% assign nsrc = nsrc | plus: p.sources.size %}{% endfor %}
-<section class="lead">
-  <div class="wrap-wide lead-grid">
-    <div>
-      <span class="label">돈 · 지원금 · 생활 절차</span>
-      <h1>받을 수 있는 돈,<br><mark>놓치지 않게.</mark></h1>
-      <p class="sub">지원금·세금·연금부터 생활 절차까지, 정부·공공기관 자료로 확인한 내용만 쉽게 정리합니다.</p>
-      <div class="lead-btns">
-        <a class="btn btn-primary" href="{{ '/category/money/' | relative_url }}">돈·지원금 정보 보기<i class="ph ph-arrow-right"></i></a>
-        <a class="btn" href="{{ '/category/life/' | relative_url }}">생활정보</a>
-      </div>
-      <div class="lead-stats" aria-label="사이트 현황">
-        <div><b>{{ live_posts.size }}</b><span>정리한 글</span></div>
-        <div><b>{{ nsrc }}</b><span>확인한 공식 출처</span></div>
-        <div><b>{{ site.time | date: '%m.%d' }}</b><span>마지막 업데이트</span></div>
-      </div>
-    </div>
-    <div>
-      <ol class="ranked" aria-label="새로 올라온 글">
-        <li style="counter-increment:none"><h2 class="label">새로 올라온 글</h2></li>
-        {% for p in live_posts offset:1 limit:5 %}
-        <li><a href="{{ p.url | relative_url }}"><span><strong>{{ p.title }}</strong><small>{{ site.data.cats[p.category].name }} · {{ p.date | date: '%Y.%m.%d' }}</small></span></a></li>
-        {% endfor %}
-      </ol>
-    </div>
-  </div>
-</section>
+<section class="hero"><div class="w">
+<div><h1>홈페이지,<br>먼저 만들어서<br>보여 드립니다</h1>
+<p class="ld">마음에 드실 때만 결제하세요. 가게 이름을 넣으면 지금 바로 보입니다.</p>
+<form class="try" onsubmit="return false"><label>가게 이름<input id="nm" maxlength="16" autocomplete="organization" placeholder="예: 숯마루"></label><label>업종<select id="kd"><option value="food" data-n="숯마루">음식점</option><option value="cafe" data-n="오후두시">카페·베이커리</option><option value="beauty" data-n="살롱 유월">미용실·네일·뷰티</option><option value="clinic" data-n="맑은아침치과">병원·의원·한의원</option><option value="study" data-n="바른수학">학원·교습소</option><option value="fitness" data-n="그라운드 필라테스">운동·필라테스</option><option value="stay" data-n="물가의 집">숙소·펜션</option><option value="flower" data-n="첫눈꽃집">꽃집·공방</option><option value="pet" data-n="털복숭이 미용실">반려동물</option><option value="repair" data-n="정직한 집수리">시공·청소·수리</option><option value="office" data-n="한결 세무회계">세무·법률·상담</option><option value="interior" data-n="결 공간">인테리어·건축</option><option value="factory" data-n="대진정밀">제조·유통</option><option value="goods" data-n="담은">쇼핑몰·브랜드</option></select></label>
+<button class="b" id="take" data-ev="cta_hero">이 이름으로 시안 받기</button></form>
+<small>시안은 무료입니다. 카드 등록도 전화 상담도 없습니다.</small></div>
+<div class="stage" aria-hidden="true"><div class="fr pc"><i>내 가게 홈페이지</i><div class="vw" data-w="1280"></div></div><div class="ph"><div class="vw" data-w="390"></div></div></div>
+</div></section>
 
-{% if first %}
-<section class="feature wrap-wide" aria-label="대표 글">
-  <a href="{{ first.url | relative_url }}">
-    <figure>{% if first.image %}<img src="{{ first.image | relative_url }}" alt="{{ first.image_alt }}" width="1600" height="1000" fetchpriority="high">{% endif %}</figure>
-    <div>
-      <span class="chip">{{ site.data.cats[first.category].name }}</span>
-      <h2>{{ first.title }}</h2>
-      <p>{{ first.summary }}</p>
-      <span class="read">끝까지 읽기<i class="ph ph-arrow-right"></i></span>
-    </div>
-  </a>
-</section>
-{% endif %}
+<section class="sec soft"><div class="w"><h2>돈은 마지막에 냅니다</h2><ol class="stp">
+<li><b>신청</b><p>가게 이름과 하는 일을 적습니다. 1분이면 됩니다.</p></li>
+<li><b>시안</b><p>실제로 열리는 홈페이지 주소를 메일로 보내 드립니다. 보통 한 시간 안, 늦어도 하루 안입니다.</p></li>
+<li><b>고치기</b><p>화면에서 고칠 곳을 적으면 다시 만들어 드립니다. 시안 단계에서 두 번까지 무료입니다.</p></li>
+<li><b>결제</b><p>마음에 드시면 그때 결제하고 완성본을 받습니다. 아니면 아무것도 안 하셔도 됩니다.</p></li>
+</ol></div></section>
 
-<section class="shelf wrap-wide" aria-labelledby="core-h">
-  <div class="shelf-h"><h2 id="core-h">지원금·급여·세금, 많이 찾는 {{ site.data.core.size }}가지</h2></div>
-  {% include core.html %}
-</section>
+<section class="sec" id="work"><div class="w"><h2>업종마다<br>다르게 만듭니다</h2><p class="ld">모두 눌러서 직접 써 보실 수 있는 견본입니다. 가게 이름과 값은 가상입니다.</p>
+<div class="wk"><a href="/work/stay/?utm_source=home" data-ev="work_stay"><span><img src="/assets/w/stay.webp" width="1200" height="900" alt="숙소·펜션 견본 홈페이지 첫 화면" loading="lazy"></span><b>숙소·펜션</b></a><a href="/work/beauty/?utm_source=home" data-ev="work_beauty"><span><img src="/assets/w/beauty.webp" width="1200" height="900" alt="미용실·네일·뷰티 견본 홈페이지 첫 화면" loading="lazy"></span><b>미용실·네일·뷰티</b></a><a href="/work/office/?utm_source=home" data-ev="work_office"><span><img src="/assets/w/office.webp" width="1200" height="900" alt="세무·법률·상담 견본 홈페이지 첫 화면" loading="lazy"></span><b>세무·법률·상담</b></a><a href="/work/food/?utm_source=home" data-ev="work_food"><span><img src="/assets/w/food.webp" width="1200" height="900" alt="음식점 견본 홈페이지 첫 화면" loading="lazy"></span><b>음식점</b></a><a href="/work/study/?utm_source=home" data-ev="work_study"><span><img src="/assets/w/study.webp" width="1200" height="900" alt="학원·교습소 견본 홈페이지 첫 화면" loading="lazy"></span><b>학원·교습소</b></a><a href="/work/goods/?utm_source=home" data-ev="work_goods"><span><img src="/assets/w/goods.webp" width="1200" height="900" alt="쇼핑몰·브랜드 견본 홈페이지 첫 화면" loading="lazy"></span><b>쇼핑몰·브랜드</b></a></div>
+<p class="more"><a href="/work/flower/?utm_source=home">꽃집·공방</a><a href="/work/cafe/?utm_source=home">카페·베이커리</a><a href="/work/clinic/?utm_source=home">병원·의원·한의원</a><a href="/work/fitness/?utm_source=home">운동·필라테스</a><a href="/work/pet/?utm_source=home">반려동물</a><a href="/work/repair/?utm_source=home">시공·청소·수리</a><a href="/work/interior/?utm_source=home">인테리어·건축</a><a href="/work/factory/?utm_source=home">제조·유통</a></p></div></section>
 
-<section class="band" aria-label="쿼릭이 글을 쓰는 방식">
-  <div class="wrap-wide band-grid">
-    <div>
-      <span class="label">쿼릭이 글을 쓰는 방식</span>
-      <h2>추측 대신 <mark>공식 자료</mark>로, 날짜까지 적어서.</h2>
-    </div>
-    <ol>
-      <li><div><strong>공식 자료만 씁니다</strong><span>국세청·정부24·공단 등 공공기관 자료를 확인하고, 글 끝에 출처를 모두 밝힙니다.</span></div></li>
-      <li><div><strong>확인한 날짜를 적습니다</strong><span>금액과 기준은 해마다 바뀌어서, 언제 기준인지 글마다 표시합니다.</span></div></li>
-      <li><div><strong>틀리면 바로 고칩니다</strong><span>오류를 알려 주시면 확인 후 고치고 수정 날짜를 남깁니다. <a href="{{ '/contact/' | relative_url }}">오류 알리기</a></span></div></li>
-    </ol>
-  </div>
-</section>
+<section class="sec soft"><div class="w inc"><div><h2>글도<br>저희가 씁니다</h2><p class="ld">홈페이지가 늦어지는 까닭은 대부분 글과 사진입니다. 하는 일만 알려 주시면 나머지는 저희가 채워서 보여 드립니다.</p></div>
+<div><ul>
+<li><b>글쓰기</b><span>첫 문장부터 질문과 답까지 모두 써 드립니다</span></li>
+<li><b>휴대폰 화면</b><span>PC와 휴대폰에서 각각 맞는 모양으로 보입니다</span></li>
+<li><b>전화와 예약 단추</b><span>전화, 카카오톡, 네이버 예약 주소를 연결합니다</span></li>
+<li><b>사장님 사진</b><span>가지고 계신 사진을 골라 크기와 밝기를 맞춰 넣습니다</span></li>
+<li><b>검색 등록 안내</b><span>네이버와 구글에 등록하는 방법을 그림으로 드립니다</span></li>
+<li><b>파일 전체</b><span>완성본은 모두 사장님 것입니다. 다른 곳으로 옮기셔도 됩니다</span></li>
+</ul><p class="no">들어 있지 않은 것: 웹 주소(도메인) 비용, 사진 촬영, 카드 결제 기능. 필요하시면 시안을 보신 뒤에 따로 말씀드립니다.</p></div></div></section>
 
-<section class="shelf wrap-wide">
-  <div class="shelf-h"><h2>모든 글</h2><p>최신순</p><a href="{{ '/archive/' | relative_url }}">전체 {{ live_posts.size }}편<i class="ph ph-arrow-right"></i></a></div>
-  <div class="card-grid">{% for p in live_posts limit: 9 %}{% include card.html post=p %}{% endfor %}</div>
-</section>
+<section class="sec dark"><div class="w au"><div><h2>손으로 옮기던<br>엑셀도 맡기세요</h2><p class="ld">스마트스토어와 쿠팡에서 받은 정산 파일을 넣으면 상품별로 얼마 남았는지 한 장으로 나옵니다. 지금 화면에서 바로 해 보실 수 있고, 파일은 사장님 컴퓨터 밖으로 나가지 않습니다.</p>
+<p style="margin-top:34px"><a class="b" href="/auto/" data-ev="cta_auto">내 엑셀로 해 보기</a></p></div>
+<div class="sheet"><table><caption>두 판매처를 합친 결과 (예시 자료)</caption><thead><tr><th>상품</th><th>판매</th><th>정산액</th><th>남은 돈</th></tr></thead><tbody>
+<tr><td>스텐 텀블러</td><td>25개</td><td>333,401원</td><td>108,401원</td></tr><tr><td>극세사 담요</td><td>17개</td><td>305,185원</td><td>135,185원</td></tr><tr><td>실리콘 주걱</td><td>30개</td><td>133,044원</td><td class="bad">-4,956원</td></tr></tbody>
+<tfoot><tr><td>합계</td><td>72개</td><td>771,630원</td><td>238,630원</td></tr></tfoot></table></div></div></section>
 
-{% comment %} 주제별 묶음은 글이 3편 이상 모인 주제만 — 1편짜리 칸은 비어 보인다 (10-10) {% endcomment %}
-{% assign keys = "money,life,travel" | split: "," %}
-{% for key in keys %}
-{% assign c = site.data.cats[key] %}
-{% assign ps_all = live_posts | where: "category", key %}
-{% comment %} 10-23: '모든 글' 9편과 겹치는 글은 주제 묶음에서 뺀다(같은 글이 홈에 3번씩 나오던 것) {% endcomment %}
-{% assign cutoff = live_posts[8].date %}
-{% assign ps = ps_all | where_exp: "p", "p.date < cutoff" %}
-{% if ps.size >= 3 %}
-<section class="shelf wrap-wide">
-  <div class="shelf-h">
-    <h2>{{ c.name }}</h2>
-    <p>{{ c.desc | truncate: 48 }}</p>
-    <a href="{{ '/category/' | append: key | append: '/' | relative_url }}">전체 {{ ps_all.size }}편<i class="ph ph-arrow-right"></i></a>
-  </div>
-  <div class="card-grid">{% for p in ps limit: 3 %}{% include card.html post=p %}{% endfor %}</div>
-</section>
-{% endif %}
-{% endfor %}
+<section class="sec" id="price"><div class="w"><h2>요금</h2><p class="ld">시안을 보시기 전에는 어떤 비용도 없습니다.</p>
+<div class="pr"><h3>홈페이지</h3><div class="g">
+<div><b>한 페이지</b><strong>390,000<small>원</small></strong><ul><li>스크롤로 이어지는 한 장</li><li>글쓰기와 사진 넣기</li><li>전화, 카카오톡, 예약 단추</li><li>결제 뒤 수정 3번, 3일</li></ul><a class="b o" href="#start" data-ev="plan_1">시안 먼저 받기</a></div>
+<div><b>여러 페이지</b><strong>790,000<small>원</small></strong><ul><li>소개, 하는 일, 사례, 오시는 길까지 다섯 장</li><li>문의가 메일로 도착하는 접수 칸</li><li>검색에 보이도록 장마다 제목과 설명</li><li>결제 뒤 수정 5번, 7일</li></ul><a class="b" href="#start" data-ev="plan_2">시안 먼저 받기</a></div>
+<div><b>접수와 장부까지</b><strong>1,490,000<small>원</small></strong><ul><li>여러 페이지에 든 것 모두</li><li>예약이나 주문이 엑셀 장부로 자동 정리</li><li>새 접수가 오면 바로 알림</li><li>결제 뒤 수정 5번, 14일</li></ul><a class="b o" href="#start" data-ev="plan_3">시안 먼저 받기</a></div></div></div>
+<div class="pr"><h3>업무 자동화</h3><div class="g">
+<div><b>엑셀 한 종류</b><strong>290,000<small>원</small></strong><ul><li>판매처나 양식 한 가지</li><li>파일을 넣으면 장부로 정리</li><li>안내서, 오류 수정 14일</li></ul><a class="b o" href="/auto/#start" data-ev="auto_1">되는지 물어보기</a></div>
+<div><b>장부와 마진</b><strong>690,000<small>원</small></strong><ul><li>판매처 세 곳까지 합치기</li><li>상품별로 남은 돈 계산</li><li>손 계산과 맞춘 대조표, 오류 수정 30일</li></ul><a class="b" href="/auto/#start" data-ev="auto_2">되는지 물어보기</a></div>
+<div><b>보고서까지</b><strong>1,200,000<small>원</small></strong><ul><li>판매처 다섯 곳까지</li><li>주간, 월간 보고서 자동 작성</li><li>부가세 참고표, 오류 수정 60일</li></ul><a class="b o" href="/auto/#start" data-ev="auto_3">되는지 물어보기</a></div></div></div>
+<div class="mon"><div><b>월 관리 99,000원</b><p>글과 사진 바꾸기 한 달 네 번, 접수 칸 점검, 양식이 바뀌었을 때 프로그램 고치기. 홈페이지와 자동화 모두 같은 값이고, 언제든 그만두실 수 있습니다.</p></div><a class="b k" href="#start" data-ev="plan_month">시안 먼저 받기</a></div>
+</div></section>
 
-{% comment %} 무료 뉴스레터 동선 (2026-11-26): 첫 화면에서 바로 구독으로 이어지게. 주소는 _config.yml에서 가져온다. {% endcomment %}
-{% if site.newsletter_url %}
-<section class="sub-band wrap-wide" aria-label="주간 뉴스레터">
-  <div>
-    <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
-    <h2>매주 토요일, 이번 주에 바뀐 돈·생활 정보만.</h2>
-    <p>지원금·세금·대출·생활비에서 그 주에 실제로 달라진 것만 골라 정리해 보냅니다. 지난 호는 <a href="{{ site.newsletter_archive | default: site.newsletter_url }}" rel="noopener">보관함</a>에서 볼 수 있습니다.</p>
-  </div>
-  <a class="btn btn-primary" href="{{ site.newsletter_url }}" rel="noopener">무료로 구독하기<i class="ph ph-arrow-right"></i></a>
-</section>
-{% endif %}
+<section class="sec soft" id="faq"><div class="w fq"><h2>자주 묻는<br>질문</h2><div>
+<details open><summary>시안을 받고 안 해도 되나요?</summary><p>네. 답장도 안 하셔도 됩니다. 시안 주소는 30일 동안 열려 있다가 닫힙니다. 재촉하는 전화나 메일은 보내지 않습니다.</p></details>
+<details><summary>시안에 있는 사진은 무엇인가요?</summary><p>업종에 맞춰 고른 상업용 무료 사진입니다. 결제하시면 사장님 사진으로 바꿔 드리고, 사진이 없으시면 그대로 쓰셔도 됩니다.</p></details>
+<details><summary>AI로 만드나요?</summary><p>네. 글 초안과 화면 조립에 AI를 씁니다. 그래서 시안을 먼저 드릴 수 있고 값도 낮습니다. 사장님이 적지 않은 숫자나 경력, 후기는 지어내지 않도록 검사한 뒤에 보내 드립니다.</p></details>
+<details><summary>결제는 어떻게 하나요?</summary><p>계좌이체로 하시면 됩니다. 업무 자동화는 크몽 안전결제로도 하실 수 있습니다. 크몽에서는 작업을 확인하신 뒤에 저희에게 돈이 넘어옵니다.</p></details>
+<details><summary>세금계산서가 나오나요?</summary><p>쿼릭은 간이과세자라 세금계산서를 발행하지 못합니다. 꼭 필요하시면 신청하실 때 적어 주세요. 진행하기 전에 먼저 말씀드리겠습니다.</p></details>
+<details><summary>매달 내는 돈이 있나요?</summary><p>월 관리를 신청하지 않으시면 저희에게 내는 돈은 없습니다. 웹 주소 비용은 등록 업체에 사장님 이름으로 직접 내십니다.</p></details>
+<details><summary>손님이 늘어난다고 약속하나요?</summary><p>약속하지 않습니다. 홈페이지는 찾아온 분이 믿고 연락하게 하는 곳이고, 찾아오는 수는 검색과 광고에 달려 있습니다.</p></details>
+</div></div></section>
 
+<section class="sec" id="start"><div class="w go"><div><h2>가게 이름만<br>알려 주세요</h2><p class="ld">적어 주신 만큼 시안이 정확해집니다. 메뉴나 서비스, 값, 자랑하고 싶은 것을 편하게 적어 주세요. 하루 열 곳까지 만듭니다.</p></div>
+<form id="f-lead" data-lead="홈페이지 시안" data-done="신청이 들어왔습니다" data-msg="보통 한 시간 안에 {메일} 로 시안 주소가 도착합니다. 안 보이면 스팸함도 확인해 주세요.">
+<label>가게나 회사 이름<input name="상호" maxlength="30" required autocomplete="organization"></label>
+<label>업종<input name="업종" maxlength="30" required placeholder="예: 고깃집, 네일샵, 영어학원"></label>
+<label class="f">하는 일과 자랑할 점<textarea name="고민" maxlength="800" required placeholder="예: 망원동에서 숯불구이를 합니다. 모둠 58,000원, 점심 한상 14,000원. 주문을 받고 나서 고기를 썹니다. 월요일은 쉽니다."></textarea></label>
+<label>지역<input name="지역" maxlength="30" placeholder="예: 서울 망원동"></label>
+<label>지금 쓰는 주소 <input name="채널" maxlength="200" placeholder="인스타, 플레이스, 스토어"></label>
+<label>시안 받을 메일<input name="이메일" type="email" required autocomplete="email"></label>
+<label>연락처 (안 적으셔도 됩니다)<input name="연락처" maxlength="20" autocomplete="tel" inputmode="tel"></label>
+<label class="ck f"><input type="checkbox" required><span>시안을 만들고 보내는 데만 쓰는 것에 동의합니다. 적어 주신 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
+<button class="b f">무료 시안 받기</button></form></div></section>
+<div class="bar"><a class="b" href="#start" data-ev="cta_bar">무료 시안 받기</a></div>
