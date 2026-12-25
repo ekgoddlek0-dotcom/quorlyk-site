@@ -49,9 +49,9 @@ var tr=$("#tr2");if(tr){var at=0,tick,n=$$("li[data-p]",tr).length,mark=function
 // 전후 비교 막대
 $$(".cmp input").forEach(function(r){r.addEventListener("input",function(){r.parentNode.style.setProperty("--x",r.value+"%")})});
 
-// 휴대폰 아래 단추
-var bar=$(".bar"),hero=$(".hx")||$(".hero"),st=$("#start");
-if(bar&&hero&&st){var a=1,b=0,set=function(){bar.classList.toggle("on",!a&&!b)};new IntersectionObserver(function(x){a=x[0].isIntersecting;set()}).observe(hero);new IntersectionObserver(function(x){b=x[0].isIntersecting;set()}).observe(st)}
+// 휴대폰: 신청으로 가는 단추가 본문에 보이는 동안 머리의 같은 단추는 숨긴다(한 화면에 단추 하나)
+var top_=$(".hd .b"),near=$$('#take,main a.b[href$="#start"],#start form');
+if(top_&&near.length){var seen=[],eye=new IntersectionObserver(function(x){x.forEach(function(e){var i=seen.indexOf(e.target);if(e.isIntersecting&&i<0)seen.push(e.target);if(!e.isIntersecting&&i>=0)seen.splice(i,1)});top_.classList.toggle("off",seen.length>0)},{rootMargin:"-60px 0px 0px 0px"});near.forEach(function(e){eye.observe(e)})}
 
 // 신청
 window.quorlykSend=function(lines){var d=new URLSearchParams();d.append(FIELD,lines.join("\n"));return fetch(BOX,{method:"POST",mode:"no-cors",body:d})};
