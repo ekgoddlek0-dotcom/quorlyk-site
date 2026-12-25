@@ -4,6 +4,7 @@
 · 2026-12-02: GA4 스트림 화면의 '측정 ID'(G-8BTWKLSGW8)가 아니라 스트림 '설치 안내'의 Google 태그 ID(G-K56ZQ1C8KJ)를 쓴다. 측정 ID는 gtag.js에서 404가 났다.
 · google_site_verification에 Search Console 'HTML 태그' 인증 코드(content 값)를 넣으면 meta 태그가 들어갑니다.
 · 값을 넣은 뒤에는 /privacy/ 2항(통계 쿠키)이 함께 바뀌는지 화면에서 확인하세요. 방침도 같은 값으로 조건 처리되어 있습니다.
+· 2026-12-25: 우리 캡처·점검(자동 브라우저, 127.0.0.1)이 방문으로 세어지지 않게 실제 주소 + 사람일 때만 태그를 부른다.
 · Liquid에서 빈 문자열은 '참'이므로 반드시 != ""까지 확인한다.
 {%- endcomment -%}
 {%- assign ga_id = site.google_analytics | default: "" | strip -%}
@@ -12,6 +13,6 @@
 <meta name="google-site-verification" content="{{ gsc_token }}">
 {% endif %}
 {% if ga_id != "" %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ ga_id }}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ ga_id }}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ ga_id }}');
+if(location.hostname==='quorlyk.com'&&!navigator.webdriver){var g_=document.createElement('script');g_.async=1;g_.src='https://www.googletagmanager.com/gtag/js?id={{ ga_id }}';document.head.appendChild(g_)}</script>
 {% endif %}
