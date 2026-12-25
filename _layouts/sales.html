@@ -10,21 +10,29 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="쿼릭">
 <meta property="og:title" content="{{ page.title }}"><meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}"><meta property="og:image" content="{{ site.url }}/assets/w/{% if page.doc %}og-{{ page.doc }}{% else %}og{% endif %}.jpg"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+{% assign kk = page.kind | default: site.data.biz[page.biz].kind %}{% assign T = site.data.kinds[kk] %}<meta name="theme-color" content="{{ T.bg | default: '#ffffff' }}">
 {% include analytics.html %}
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/q.css?v={{ site.time | date: '%s' }}">
+{% if T %}{% if T.q != "" %}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{ T.q }}&display=swap">{% endif %}
+<style>:root{--tb:{{ T.bg }};--ti:{{ T.ink }};--ts:{{ T.sub }};--tp:{{ T.pt }};--to:{{ T.on }};--tf:"{{ T.font }}";--tw:{{ T.w }}}</style>{% endif %}
+{% if page.biz or page.doc %}<link rel="stylesheet" href="/assets/biz.css?v={{ site.time | date: '%s' }}">{% endif %}
 {{ page.head }}
 </head>
-<body>
+<body class="p-{{ page.biz | default: page.doc | default: page.name | replace: '.html', '' | replace: '.md', '' }}">
 <a class="skip" href="#main">본문으로</a>
-<header class="hd"><div class="w"><a class="lg" href="/">쿼릭</a>
+<header class="hd{% if kk or page.stage %} on{% endif %}"><div class="w"><a class="lg" href="/">쿼릭</a>
 <nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="/#price">요금</a><a href="/#faq">질문</a></nav>
-<a class="b s" href="{{ page.cta | default: '/#start' }}" data-ev="cta_top">{{ page.cta_text | default: '무료 시안 받기' }}</a></div></header>
+<a class="b s" href="{{ page.cta | default: '/#start' }}" data-ev="cta_top">{{ page.cta_text | default: '무료 시안 받기' }}</a>
+<details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="/#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
 <main id="main">{{ content }}</main>
-<footer class="ft"><div class="w"><div><b>쿼릭</b><p>홈페이지와 업무 자동화를 만듭니다.</p></div>
-<nav aria-label="바닥 메뉴"><a href="/#work">견본 홈페이지</a><a href="/auto/">업무 자동화</a><a href="/#price">요금</a><a href="/quote/">견적서 양식</a><a href="/statement/">거래명세서 양식</a><a href="/order/">발주서 양식</a><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/partner/">소개하고 10% 받기</a><a href="/info/">생활정보 글</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a></nav>
+<footer class="ft"><div class="w">
+<nav aria-label="만드는 것"><b>만드는 것</b><a href="/#work">견본 홈페이지</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
+<nav aria-label="업종별"><b>업종별</b><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/homepage/pension/">펜션 홈페이지</a><a href="/homepage/academy/">학원 홈페이지</a><a href="/homepage/interior/">인테리어 홈페이지</a><a href="/homepage/law/">법률·세무 홈페이지</a></nav>
+<nav aria-label="무료 양식"><b>무료 양식</b><a href="/quote/">견적서</a><a href="/statement/">거래명세서</a><a href="/order/">발주서</a><a href="/info/">생활정보 글</a></nav>
+<nav aria-label="쿼릭"><b>쿼릭</b><a href="/partner/">소개하고 10% 받기</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a></nav>
+<span class="big" aria-hidden="true">쿼릭</span>
 <p class="biz">쿼릭 · 대표 윤민호 · 사업자등록번호 866-10-03406 · 문의 <!--email_off--><a href="mailto:moveworksai@daum.net">moveworksai@daum.net</a><!--/email_off--></p></div></footer>
 <script src="/assets/q.js?v={{ site.time | date: '%s' }}"></script>
 </body>
