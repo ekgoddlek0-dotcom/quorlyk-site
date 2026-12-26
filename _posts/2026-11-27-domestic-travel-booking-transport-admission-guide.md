@@ -2,7 +2,6 @@
 title: "국내 여행 준비 순서: 숙박 예약·교통·입장료 공식 사이트 확인법"
 category: travel
 image: /assets/img/domestic-travel-booking-transport-admission-guide-cover.webp
-image_h: 900
 image_alt: "숙박 예약·교통·입장료 공식 사이트 확인법 국내 여행 준비 순서"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국내 여행 준비 시 공공 숙박 예약(숲나들e·국립공원), 철도·시내 교통 예매(코레일·기후동행카드), 국가유산·국립수목원 입장료와 휴관일을 공식 사이트에서 순서대로 확인하는 기준을 정리했습니다."

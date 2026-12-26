@@ -1,10 +1,9 @@
 ---
 title: "청년도약계좌 가입 조건·정부기여금·중도해지 불이익: 신규 가입 종료 후 확인할 것"
 category: money
-image: /assets/img/youth-leap-account-eligibility-contribution-early-withdrawal.webp
-image_h: 1200
-image_alt: "책상 위에 놓인 도자기 저금통으로 장기 저축을 표현한 사진입니다."
-image_credit: "Abraham, CC0 (위키미디어 공용)"
+image: /assets/img/youth-leap-account-eligibility-contribution-early-withdrawal-cover.webp
+image_alt: "신규 가입 종료 후 확인할 것 청년도약계좌 가입"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "청년도약계좌 신규 가입은 2025년 말 종료됐습니다. 기존 가입자를 위한 소득별 월 최대 정부기여금과 3년 전후 중도해지 차이, 특별중도해지 요건, 청년미래적금 갈아타기 신청 순서를 정리합니다."
 description: "2026년 10월 14일 공식 자료 확인 기준으로 청년도약계좌 가입 조건과 신규 가입 종료 여부를 설명합니다. 월 최대 3만 3천원 정부기여금의 소득별 차이, 중도해지 시 기여금·비과세·이자 손실, 특별중도해지와 청년미래적금 전환 절차를 확인할 수 있습니다."
 sources:

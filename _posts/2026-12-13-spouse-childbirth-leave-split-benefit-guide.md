@@ -2,7 +2,6 @@
 title: "배우자 출산휴가 20일, 4번으로 나눠 쓰는 방법과 급여 신청"
 category: baby
 image: /assets/img/spouse-childbirth-leave-split-benefit-guide-cover.webp
-image_h: 900
 image_alt: "배우자 출산휴가 20일 20일"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "배우자 출산휴가 20일은 원칙적으로 4구간까지 나눠 쓰며, 출산 다음 날부터 120일 이내에 사용을 마쳐야 합니다. 급여 신청 조건과 서류도 확인합니다."

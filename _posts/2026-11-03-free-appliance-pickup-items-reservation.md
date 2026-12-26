@@ -1,10 +1,9 @@
 ---
 title: "폐가전 무상 방문수거 신청하기: 수거 품목·수량 기준과 예약 방법"
 category: life
-image: /assets/img/free-appliance-pickup-items-reservation.webp
-image_h: 1006
-image_alt: "수거를 앞두고 내용물을 비운 오래된 냉장고의 모습입니다."
-image_credit: "Autor/-in unbekannt, Public domain (위키미디어 공용)"
+image: /assets/img/free-appliance-pickup-items-reservation-cover.webp
+image_alt: "수거 품목·수량 기준과 예약 방법 폐가전 무상 방문수거 신청하기"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "냉장고는 1개부터 무상 방문수거를 신청할 수 있지만 작은 가전은 품목과 크기에 따라 접수 조건이 다릅니다. 공식 사이트의 수거 기준과 온라인 예약 순서, 방문 전에 필요한 철거·배출 준비를 안내합니다."
 description: "폐가전 무상 방문수거 대상과 비용, 인터넷·전화 신청 방법을 확인합니다. 냉장고·세탁기와 소형가전의 수량 기준, 크기·무게에 따른 분류, 계단 이동과 고정 제품 철거 조건, 예약 변경 방법을 2026년 11월 3일 공식 안내 기준으로 설명합니다."
 sources:

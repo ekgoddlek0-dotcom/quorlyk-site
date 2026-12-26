@@ -2,7 +2,6 @@
 title: "경남 가볼만한 곳: 12월 거제 바람의언덕 무료 산책과 케이블카 요금"
 category: travel
 image: /assets/img/gyeongnam-winter-coastal-trip-geoje-cover.webp
-image_h: 900
 image_alt: "12월 거제 바람의언덕 무료 산책과 케이블카 요금 경남 가볼만한 곳"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "12월 거제에서 겨울 바다를 걷고 싶다면 상시 개방하는 바람의언덕이 무료입니다. 노자산 전망을 보고 싶다면 일반 캐빈 성인 2명은 한국관광공사 안내 요금으로 3만 6천 원이며, 출발 전 당일 운행과 매표 마감을 확인해야 합니다."

@@ -2,7 +2,6 @@
 title: "국민취업지원제도 1유형 2유형 차이: 11월 신청 조건과 구직촉진수당"
 category: money
 image: /assets/img/national-employment-support-type1-type2-allowance-cover.webp
-image_h: 900
 image_alt: "11월 신청 조건과 구직촉진수당 국민취업지원제도 1유형 2유형 차이"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국민취업지원제도 1유형은 구직촉진수당 월 60만원을 기본 6개월 지원하고, 2유형은 취업활동비용을 지원합니다. 소득·재산·취업경험 기준, 청년 특례와 실업급여 종료 후 신청 시점, 고용24 신청 순서를 확인합니다."

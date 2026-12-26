@@ -1,10 +1,9 @@
 ---
 title: "국민내일배움카드 기본 300만 원: 고용24 발급부터 11·12월 훈련 찾기까지"
 category: money
-image: /assets/img/national-learning-card-work24-training-guide.webp
-image_h: 1200
-image_alt: "책상 위에 모니터와 키보드가 놓인 빈 컴퓨터 실습실입니다."
-image_credit: "PCHS-NJROTC, CC BY-SA 3.0 (위키미디어 공용)"
+image: /assets/img/national-learning-card-work24-training-guide-cover.webp
+image_alt: "국민내일배움카드 기본 300만 원 300만 원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국민내일배움카드는 발급 제외 조건에 해당하지 않는 구직자와 재직자 등이 고용24나 관할 고용센터에서 상시 신청할 수 있습니다. 기본 훈련비 한도는 5년간 300만 원이며, 수강 전 과정별 본인부담액과 상담 요건을 확인해야 합니다."
 description: "구직자와 재직자는 고용24에서 훈련비 지원을 상시 신청할 수 있습니다. 기본 한도는 5년간 300만 원입니다. 카드 신청부터 개강일 검색, 본인부담금 계산, 140시간 이상 과정의 사전 상담까지 필요한 절차를 안내합니다."
 sources:

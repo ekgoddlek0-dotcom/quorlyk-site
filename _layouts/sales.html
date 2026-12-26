@@ -13,7 +13,10 @@
 <meta property="og:url" content="{{ site.url }}{{ page.url }}"><meta property="og:image" content="{{ site.url }}/assets/w/{% if page.doc %}og-{{ page.doc }}{% else %}og{% endif %}.jpg"><meta name="twitter:card" content="summary_large_image">
 {% assign kk = page.kind | default: site.data.biz[page.biz].kind %}{% assign T = site.data.kinds[kk] %}<meta name="theme-color" content="{{ T.bg | default: '#ffffff' }}">
 {% include analytics.html %}
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta name="google-adsense-account" content="ca-pub-9658276374250425">{% comment %}12-26 사이트 주인 확인용. 판매 화면에는 광고 스크립트를 넣지 않는다{% endcomment %}
+{% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://quorlyk.com/#site","name":"쿼릭","alternateName":"Quorlyk","url":"https://quorlyk.com/","inLanguage":"ko","publisher":{"@id":"https://quorlyk.com/#org"}},{"@type":"Organization","@id":"https://quorlyk.com/#org","name":"쿼릭","url":"https://quorlyk.com/","logo":"https://quorlyk.com/assets/img/logo.png","email":"moveworksai@daum.net","founder":{"@type":"Person","name":"윤민호"},"areaServed":"KR","description":{{ page.description | jsonify }}}]}</script>
+{% elsif page.url == "/auto/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"엑셀 업무 자동화","serviceType":"엑셀 업무 자동화 프로그램 제작","areaServed":"KR","provider":{"@id":"https://quorlyk.com/#org"},"offers":[{"@type":"Offer","name":"엑셀 한 종류","price":290000,"priceCurrency":"KRW"},{"@type":"Offer","name":"장부와 마진","price":690000,"priceCurrency":"KRW"},{"@type":"Offer","name":"보고서까지","price":1200000,"priceCurrency":"KRW"}]}</script>
+{% endif %}<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/q.css?v={{ site.time | date: '%s' }}">
 {% if T %}{% if T.q != "" %}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{ T.q }}&display=swap">{% endif %}
@@ -29,7 +32,7 @@
 <details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
 <main id="main">{{ content }}</main>
 <footer class="ft"><div class="w">
-<nav aria-label="만드는 것"><b>만드는 것</b><a href="/#work">견본 홈페이지</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
+<nav aria-label="만드는 것"><b>만드는 것</b><a href="/work/">견본 홈페이지 14개</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
 <nav aria-label="업종별"><b>업종별</b><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/homepage/pension/">펜션 홈페이지</a><a href="/homepage/academy/">학원 홈페이지</a><a href="/homepage/interior/">인테리어 홈페이지</a><a href="/homepage/law/">법률·세무 홈페이지</a></nav>
 <nav aria-label="무료 양식"><b>무료 양식</b><a href="/quote/">견적서</a><a href="/statement/">거래명세서</a><a href="/order/">발주서</a><a href="/info/">생활정보 글</a></nav>
 <nav aria-label="쿼릭"><b>쿼릭</b><a href="/partner/">소개하고 10% 받기</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a></nav>

@@ -2,7 +2,6 @@
 title: "장애인연금과 장애수당 차이: 월 최대 43만 9,700원과 월 6만 원을 받는 기준"
 category: money
 image: /assets/img/disability-pension-vs-disability-allowance-cover.webp
-image_h: 900
 image_alt: "장애인연금과 장애수당 차이 월 최대 43만 9,700원"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "장애인연금은 법상 중증장애인에게 월 최대 43만 9,700원, 장애수당은 법상 중증에 해당하지 않는 기초생활수급자·차상위계층에 월 6만 원을 지급합니다. 두 급여 모두 연중 주민센터나 복지로에서 신청할 수 있습니다."

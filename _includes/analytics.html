@@ -12,6 +12,7 @@
 {% if gsc_token != "" %}
 <meta name="google-site-verification" content="{{ gsc_token }}">
 {% endif %}
+{% if site.naver_site_verification %}<meta name="naver-site-verification" content="{{ site.naver_site_verification }}">{% endif %}
 {% if ga_id != "" %}
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ ga_id }}');
 if(location.hostname==='quorlyk.com'&&!navigator.webdriver){var g_=document.createElement('script');g_.async=1;g_.src='https://www.googletagmanager.com/gtag/js?id={{ ga_id }}';document.head.appendChild(g_)}</script>

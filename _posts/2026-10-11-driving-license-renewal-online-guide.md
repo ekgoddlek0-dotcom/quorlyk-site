@@ -1,10 +1,9 @@
 ---
 title: "운전면허 갱신·적성검사 기간 확인과 온라인 신청 방법: 2026년 생일 기준·비용 정리"
 category: life
-image: /assets/img/driving-license-renewal-online-guide.webp
-image_h: 1067
-image_alt: "자동차 운전석의 운전대와 계기판을 보여주는 사진입니다."
-image_credit: "Igor Ovsyannykov igorovsyannykov, CC0 (위키미디어 공용)"
+image: /assets/img/driving-license-renewal-online-guide-cover.webp
+image_alt: "2026년 생일 기준·비용 정리 운전면허 갱신·적성검사 기간 확인"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "운전면허 갱신 대상과 적성검사 여부, 2026년부터 바뀐 생일 기준 신청 기간을 정리했습니다. 일반 면허증과 모바일 IC 면허증 수수료, 온라인 신청 조건, 사진 준비와 방문 수령 방법까지 확인할 수 있습니다."
 description: "운전면허 갱신·적성검사는 언제, 어디서 신청할까요? 2026년 생일 전후 6개월 기준과 기존 기간의 경과조치, 면허 종류·연령별 대상, 온라인 신청 절차, 건강검진 활용 조건, 발급 수수료와 기한을 넘겼을 때의 과태료를 공식 안내에 따라 정리했습니다."
 sources:

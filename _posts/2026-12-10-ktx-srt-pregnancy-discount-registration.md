@@ -2,7 +2,6 @@
 title: "KTX·SRT 임산부 할인: 수서 출발도 코레일+에서 일반실 40%"
 category: baby
 image: /assets/img/ktx-srt-pregnancy-discount-registration-cover.webp
-image_h: 900
 image_alt: "KTX·SRT 임산부 할인 40%"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "수서 출발 열차도 코레일+에서 KTX로 예매합니다. 맘편한 코레일에 등록한 임산부와 동행 1명은 출산예정일로부터 1년까지 할인 대상 일반실 운임을 40% 할인받거나, 특실을 일반실 정상운임으로 이용합니다."

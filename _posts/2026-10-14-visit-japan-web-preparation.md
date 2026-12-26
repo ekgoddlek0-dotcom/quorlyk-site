@@ -1,10 +1,9 @@
 ---
 title: "일본 여행 입국 준비: Visit Japan Web 등록과 QR코드 확인 순서"
 category: travel
-image: /assets/img/passport-reissue-guide.webp
-image_h: 860
-image_alt: "해외여행 준비를 위한 공항 출국장 예시 사진. 일본 공항이 아닌 마닐라 공항입니다."
-image_credit: "Manila International Airport Authority, Public domain (위키미디어 공용)"
+image: /assets/img/visit-japan-web-preparation-cover.webp
+image_alt: "Visit Japan Web 등록과 QR코드 확인 순서 일본 여행 입국 준비"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "Visit Japan Web 등록 전에 준비할 자료와 입력 순서, 공항에서 확인할 QR코드, 유료 대행 사이트 주의점을 정리했습니다."
 description: "일본 디지털청과 세관의 공식 안내를 바탕으로 Visit Japan Web 계정·여권·여행 일정 등록 및 전자 세관신고 순서를 확인하세요."
 sources:

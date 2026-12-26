@@ -1,10 +1,9 @@
 ---
 title: "에너지바우처 신청 대상과 지원 금액: 겨울 난방비 사용법·12월 신청 기한"
 category: money
-image: /assets/img/energy-voucher-eligibility-amount-application-usage.webp
-image_h: 1200
-image_alt: "실내 벽에 설치된 가정용 난방 온도조절기입니다."
-image_credit: "Ente75, CC0 (위키미디어 공용)"
+image: /assets/img/energy-voucher-eligibility-amount-application-usage-cover.webp
+image_alt: "겨울 난방비 사용법·12월 신청 기한 에너지바우처 신청 대상과 지원 금액"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "겨울 난방비를 지원하는 2026년 에너지바우처는 기초생활수급 자격과 세대원 조건을 함께 충족해야 합니다. 세대당 총 295,200~701,300원이며 12월 31일까지 행정복지센터나 복지로에서 신청합니다."
 description: "2026년 에너지바우처 신청 대상, 세대원 수별 지원 금액, 신청 서류와 사용 기한을 확인합니다. 겨울 난방비를 요금차감과 국민행복카드 중 어떻게 지원받을지, 이사 후 재신청과 다른 연료비 지원의 중복 제한까지 안내합니다. 2026년 11월 15일 확인 기준입니다."
 sources:

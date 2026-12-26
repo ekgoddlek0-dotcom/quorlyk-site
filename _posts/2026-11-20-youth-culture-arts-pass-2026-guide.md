@@ -2,7 +2,6 @@
 title: "청년문화예술패스 사용처와 기한: 19세~20세 최대 20만 원 지원"
 category: money
 image: /assets/img/youth-culture-arts-pass-2026-guide-cover.webp
-image_h: 900
 image_alt: "청년문화예술패스 사용처와 기한 최대 20만 원"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 청년문화예술패스 지원 대상(2006~2007년생), 지역별 최대 20만 원 지원금, 협력 예매처와 사용 기한(12월 31일)을 공식 기준으로 정리했습니다."

@@ -2,7 +2,6 @@
 title: "신안 비금도 선왕산 트레킹 7.4km: 상암마을 코스와 남강항 배편"
 category: travel
 image: /assets/img/bigeumdo-seonwangsan-trekking-ferry-cover.webp
-image_h: 900
 image_alt: "신안 비금도 선왕산 트레킹 7.4km 7.4km"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "비금도 선왕산 트레킹은 상암마을에서 그림산과 선왕산을 지나 하트전망대까지 이어집니다. 소개 코스는 7.4km, 약 4시간입니다. 암태 남강에서 비금 가산으로 가는 배를 조회하고, 당일치기라면 하산 후 항구로 돌아올 교통까지 먼저 확인합니다."

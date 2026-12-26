@@ -2,7 +2,6 @@
 title: "자동차 보험 갱신 전 할인 특약 정리: 마일리지·블랙박스·자녀 할인 조건과 확인 방법"
 category: life
 image: /assets/img/car-insurance-renewal-discount-riders-mileage-blackbox-child-cover.webp
-image_h: 900
 image_alt: "마일리지·블랙박스·자녀 할인 조건과 확인 방법 자동차 보험 갱신 전 할인 특약 정리"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "자동차 보험을 갱신하기 전에 마일리지·블랙박스·자녀 할인 특약이 무엇인지, 누가 받을 수 있는지, 서류는 어떻게 내는지 손해보험협회 공시 기준으로 정리했습니다."

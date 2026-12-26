@@ -1,10 +1,9 @@
 ---
 title: "해외여행자보험이 필요한 경우와 고르는 기준: 보험료·보장·가입 시점"
 category: travel
-image: /assets/img/overseas-travel-insurance-guide.webp
-image_h: 1200
-image_alt: "공항 터미널 창가에 놓인 여행용 캐리어입니다."
-image_credit: "玄史生, Public domain (위키미디어 공용)"
+image: /assets/img/overseas-travel-insurance-guide-cover.webp
+image_alt: "보험료·보장·가입 시점 해외여행자보험이 필요한 경우"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "해외여행자보험은 현지 치료비와 구조·송환 비용 등에 대비하는 보험입니다. 출국 전 가입할 곳, 개인별 보험료 확인 방법, 의료비·휴대품·항공 지연 특약을 비교하는 기준을 정리했습니다."
 description: "해외여행자보험이 필요한 상황부터 보험료 조회와 가입 시점까지 설명합니다. 해외 의료비와 국내 의료비의 차이, 실손보험 중복 보상, 휴대품 분실 제외, 항공 지연 특약 등 가입 전에 확인할 내용을 공식 자료로 정리했습니다."
 sources:

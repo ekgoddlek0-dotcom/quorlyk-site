@@ -2,7 +2,6 @@
 title: "12월 겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람"
 category: travel
 image: /assets/img/korea-winter-indoor-trips-daejeon-busan-cover.webp
-image_h: 900
 image_alt: "대전 과학관·부산 해양박물관 무료 관람 12월 겨울 실내 여행지 추천"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "12월 겨울 실내 여행지로 대전 국립중앙과학관과 부산 국립해양박물관을 비교합니다. 무료 전시를 볼 때와 체험을 추가할 때의 차이, 부산 어린이박물관 현장 접수, 오후 입장 마감, 4인 영상관 비용을 안내합니다."

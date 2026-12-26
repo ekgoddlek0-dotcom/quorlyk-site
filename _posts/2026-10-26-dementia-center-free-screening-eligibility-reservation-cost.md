@@ -1,10 +1,9 @@
 ---
 title: "치매안심센터 무료 검사 대상은? 예약 방법·검사 절차·비용 정리"
 category: life
-image: /assets/img/dementia-center-free-screening-eligibility-reservation-cost.webp
-image_h: 1200
-image_alt: "상담용 책상과 의자가 놓인 조용한 진료 상담실입니다."
-image_credit: "U.S. Army Corps of Engineers Europe District from Wiesbaden,, Public domain (위키미디어 공용)"
+image: /assets/img/dementia-center-free-screening-eligibility-reservation-cost-cover.webp
+image_alt: "예약 방법·검사 절차·비용 정리 치매안심센터 무료 검사 대상은?"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "치매안심센터 무료 검사는 선별검사부터 시작합니다. 지역별 대상 연령, 신분증 등 준비물, 예약 방법과 진단·감별검사 비용 지원의 차이를 공식 자료로 정리했습니다. 부모님 검사 전 확인할 항목도 안내합니다."
 description: "부모님이 치매안심센터 무료 검사 대상인지 궁금하다면 확인하십시오. 선별·진단·감별검사의 순서와 비용, 지역별 연령·소득 기준 차이, 전화 예약 때 물어볼 내용과 병원 검사 전 지원 신청 절차를 2026년 10월 26일 확인한 공식 자료로 정리했습니다."
 sources:

@@ -1,10 +1,9 @@
 ---
 title: "국세·지방세 납세증명서 발급 방법은? 조세 체납 확인·발급처·수수료·유효기간"
 category: money
-image: /assets/img/national-local-tax-clearance-certificate.webp
-image_h: 1032
-image_alt: "책상 위 서류철에 신청 서류가 정리되어 있는 모습입니다."
-image_credit: "Pete Souza, Public domain (위키미디어 공용)"
+image: /assets/img/national-local-tax-clearance-certificate-cover.webp
+image_alt: "조세 체납 확인·발급처·수수료·유효기간 국세·지방세 납세증명서 발급 방법은?"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국세와 지방세 납세증명서는 별도로 발급하며 수수료는 없습니다. 국세는 홈택스·손택스, 지방세는 정부24에서 신청할 수 있습니다. 온라인 신청 자격과 방문 준비물, 원칙적으로 30일인 유효기간의 예외를 정리했습니다."
 description: "대출·계약 제출용 국세·지방세 납세증명서의 온라인 발급처와 신청 순서, 방문 준비물, 무료 발급 여부를 확인합니다. 두 서류를 구분하는 방법과 30일보다 짧아질 수 있는 유효기간, 납부 후에도 발급되지 않을 때의 확인처까지 공식 자료로 안내합니다."
 sources:

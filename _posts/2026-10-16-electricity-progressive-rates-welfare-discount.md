@@ -1,10 +1,9 @@
 ---
 title: "전기요금 누진제 구간과 복지할인 신청 방법: 대상·할인액·신청처 정리"
 category: life
-image: /assets/img/electricity-progressive-rates-welfare-discount.webp
-image_h: 1349
-image_alt: "주택 외벽에 설치된 전기계량기의 모습입니다."
-image_credit: "U.S. Government Accountability Office from Washington, DC, U, Public domain (위키미디어 공용)"
+image: /assets/img/electricity-progressive-rates-welfare-discount-cover.webp
+image_alt: "대상·할인액·신청처 정리 전기요금 누진제 구간과 복지할인 신청"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "주택용 전기요금은 평소 200·400kWh, 여름에는 300·450kWh를 경계로 누진구간이 달라집니다. 수급자·차상위계층·중증장애인의 복지할인 한도와 신청처, 고지서에서 확인할 사항을 정리했습니다."
 description: "전기요금 누진제의 계절별 구간과 주택용 저압 기본요금·전력량 단가를 확인합니다. 생계·의료급여 및 주거·교육급여 수급자, 차상위계층, 중증장애인의 복지할인 금액과 한전 고객센터·주민센터 신청 방법, 신청 전후 확인할 내용을 안내합니다."
 sources:

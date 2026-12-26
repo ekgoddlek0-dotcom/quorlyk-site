@@ -1,10 +1,9 @@
 ---
 title: "신생아 특례대출 금리 연 1.3~4.5%: 2026년 디딤돌·버팀목 소득·한도"
 category: baby
-image: /assets/img/newborn-special-didimdol-buteommok-loan-2026.webp
-image_h: 1274
-image_alt: "열쇠와 주택 모형이 놓인 책상 위 주거 자금 계획 모습"
-image_credit: "Pedro Ribeiro Simões from Lisboa, Portugal, CC BY 2.0 (위키미디어 공용)"
+image: /assets/img/newborn-special-didimdol-buteommok-loan-2026-cover.webp
+image_alt: "신생아 특례대출 금리 연 1.3~4.5% 1.3~4.5%"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 12월 기준 신생아 특례 디딤돌(구입 최대 4억, 연 1.8~4.5%)과 버팀목(전세 최대 2.4억, 연 1.3~4.3%)의 소득·순자산 기준, 금리 계산, 기금e든든 신청 순서를 정리했습니다."
 description: "신생아 특례대출은 접수일 기준 2년 안에 출산·입양한 무주택 세대주가 대상입니다. 부부합산 연소득 1억 3천만 원(맞벌이 2억 원) 이하이면 디딤돌 최대 4억 원, 버팀목 최대 2.4억 원까지 이용할 수 있습니다. 금리와 신청 순서를 확인하세요."
 sources:

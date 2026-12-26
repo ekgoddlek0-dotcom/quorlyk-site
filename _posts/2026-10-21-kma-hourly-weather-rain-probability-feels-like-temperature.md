@@ -2,7 +2,6 @@
 title: "오늘날씨, 기상청 시간별 날씨 보는 법: 강수확률·강수량·체감온도 뜻"
 category: life
 image: /assets/img/kma-hourly-weather-rain-probability-feels-like-temperature-cover.webp
-image_h: 900
 image_alt: "기상청 시간별 날씨 보는 법, 강수확률·강수량·체감온도 오늘날씨"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "오늘날씨에서 강수확률과 강수량은 서로 다른 정보입니다. 기상청 날씨누리에서 지역과 시간 간격을 선택하는 순서, 강수량의 시간 범위, 체감온도를 함께 확인하는 방법을 정리했습니다."

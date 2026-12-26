@@ -34,12 +34,16 @@ email: "quorlyk@daum.net"
 google_analytics: "G-K56ZQ1C8KJ"
 # Search Console 'HTML 태그' 방식 인증 코드(content="..." 안의 값). 넣으면 <meta>가 들어간다.
 google_site_verification: "lecy4gTFT8jAiQF5vT47pTFt0xzuiSDN1Tu-1-ytrbc"
+# 네이버 서치어드바이저 소유 확인(12-26 등록 — 그 전에는 네이버에 사이트를 알린 적이 없었다)
+naver_site_verification: "1b66799609d625c92930cdb449c8f450fd367a1d"
 # 애드센스 광고 단위 (2026-12-02) — 디스플레이 광고 'quorlyk_display_main'(반응형) 생성, 자동 광고도 사이트 기준에서 켬.
 # 애드센스 > 광고 > 광고 단위별 > 디스플레이 광고에서 다른 단위를 만들면 'data-ad-slot' 숫자만 아래에 넣으면 된다.
 # 모든 글의 본문 위·본문 끝에 자동으로 들어간다(_includes/adslot.html).
 adsense_slot: "6267247529"
 
 # 전환 동선 링크 (2026-11-26 실제 응답 확인한 주소만. 바뀌면 여기만 고치면 글·바닥글·문의에 모두 반영)
+img_v: "1226"   # 정보 글 대표 그림을 다시 만들면 올린다(그림 저장 시간이 4시간)
+newsletter_on: false   # 12-26 주간 뉴스레터는 12-25 사업집중으로 멈췄다. 보내지 않는 것을 "매주 토요일"이라고 약속하지 않는다. 다시 보내면 true
 newsletter_name: "쿼릭 생활정보"
 newsletter_url: "https://quorlyk.substack.com/subscribe"
 newsletter_archive: "https://quorlyk.substack.com/archive"

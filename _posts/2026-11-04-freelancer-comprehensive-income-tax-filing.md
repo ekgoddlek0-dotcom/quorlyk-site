@@ -1,10 +1,9 @@
 ---
 title: "프리랜서 종합소득세 신고 방법: 3.3% 낸 사람의 대상·기간·홈택스 절차"
 category: money
-image: /assets/img/freelancer-comprehensive-income-tax-filing.webp
-image_h: 1200
-image_alt: "책상 위에 놓인 세금 계산용 계산기입니다."
-image_credit: "AnonymousUnknown author, CC0 (위키미디어 공용)"
+image: /assets/img/freelancer-comprehensive-income-tax-filing-cover.webp
+image_alt: "프리랜서 종합소득세 신고 방법 3.3%"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "3.3%를 떼고 받은 프리랜서 보수도 종합소득세 신고 대상에 포함됩니다. 2025년 소득의 정기신고 기한이 지난 현재 확인할 사항부터 홈택스 신고, 환급·추가 납부, 개인지방소득세 처리까지 안내합니다."
 description: "프리랜서 종합소득세는 누구에게 신고 의무가 있고 언제, 어디서 처리하는지 설명합니다. 2026년 11월 4일 확인한 국세청 자료를 바탕으로 소득 귀속연도 구분, 3.3% 원천징수와 환급의 관계, 홈택스 절차와 기한후신고 확인 방법을 정리했습니다."
 sources:

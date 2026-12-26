@@ -1,10 +1,9 @@
 ---
 title: "기초연금 수급 자격과 신청 방법: 2026년 선정기준액·월 지급액 정리"
 category: money
-image: /assets/img/basic-pension-eligibility-income-threshold-application-2026.webp
-image_h: 2400
-image_alt: "가을 공원 산책로 옆에 놓인 빈 벤치입니다."
-image_credit: "Toxer427, CC0 (위키미디어 공용)"
+image: /assets/img/basic-pension-eligibility-income-threshold-application-2026-cover.webp
+image_alt: "2026년 선정기준액·월 지급액 정리 기초연금 수급 자격과 신청 방법"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 기초연금 선정기준액은 월 소득인정액 기준 단독가구 247만 원, 부부가구 395만 2,000원입니다. 만 65세 이상 신청 대상과 최대 지급액, 신청 시기·장소·준비서류를 정리했습니다."
 description: "기초연금을 받을 수 있는지 확인하려면 나이와 가구 유형, 소득인정액을 함께 살펴야 합니다. 2026년 단독·부부가구 선정기준액과 월 최대 지급액, 생일 전 신청 시기, 주민센터·국민연금공단·복지로 신청 방법을 공식 자료로 확인했습니다."
 sources:

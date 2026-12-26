@@ -2,7 +2,6 @@
 title: "육아휴직 급여 신청 조건과 지급액: 2026년 월별 상한·기한·고용24 절차"
 category: money
 image: /assets/img/parental-leave-benefit-eligibility-amount-application-cover.webp
-image_h: 900
 image_alt: "2026년 월별 상한·기한·고용24 절차 육아휴직 급여 신청 조건과 지급액"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "육아휴직 급여는 고용보험 피보험단위기간 180일 이상, 육아휴직 30일 이상 등이 기본 조건입니다. 일반 급여의 월별 상한과 부모 함께 육아휴직 특례, 고용24 신청 서류와 기한을 확인합니다."

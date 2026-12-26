@@ -2,7 +2,6 @@
 title: "대형폐기물 버리는 법: 신고 방법·수수료·배출 장소 확인"
 category: life
 image: /assets/img/bulky-waste-disposal-report-fees-location-cover.webp
-image_h: 900
 image_alt: "신고 방법·수수료·배출 장소 확인 대형폐기물 버리는 법"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "침대와 의자 등 대형폐기물은 관할 지자체에 신고하고 품목별 수수료를 낸 뒤 안내받은 장소에 배출합니다. 신청 순서와 지역별 차이를 확인합니다."

@@ -2,7 +2,6 @@
 title: "실업급여 받는 조건과 신청 방법: 2026년 하루 지급액·기간 계산"
 category: money
 image: /assets/img/unemployment-benefit-eligibility-application-calculation-cover.webp
-image_h: 900
 image_alt: "2026년 하루 지급액·기간 계산 실업급여 받는 조건과 신청 방법"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "실업급여는 퇴사 전 고용보험 가입 이력과 퇴사 사유, 재취업활동 여부로 판단합니다. 2026년 하루 상한액은 68,100원이며 지급일수는 120~270일입니다. 대상 확인부터 지급액 계산, 고용24 준비와 고용센터 방문까지 정리했습니다."

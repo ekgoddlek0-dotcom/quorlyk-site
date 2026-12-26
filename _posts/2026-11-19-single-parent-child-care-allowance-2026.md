@@ -2,7 +2,6 @@
 title: "한부모가족 아동양육비 지원 대상·금액·신청 방법"
 category: money
 image: /assets/img/single-parent-child-care-allowance-2026-cover.webp
-image_h: 900
 image_alt: " 한부모가족 아동양육비 지원"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "2026년 기준 한부모가족 아동양육비 지원 대상(기준 중위소득 63% 이하), 자녀 1인당 월 21만 원·청소년 한부모 월 35만 원 지급액, 복지로 및 행정복지센터 신청 방법을 정리했습니다."

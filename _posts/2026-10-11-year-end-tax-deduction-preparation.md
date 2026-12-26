@@ -2,7 +2,6 @@
 title: "연말정산 미리 준비하기: 놓치기 쉬운 소득공제·세액공제와 제출 서류"
 category: money
 image: /assets/img/year-end-tax-deduction-preparation-cover.webp
-image_h: 900
 image_alt: "놓치기 쉬운 소득공제·세액공제와 제출 서류 연말정산 미리 준비하기"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "연말정산을 준비하는 근로자를 위해 부양가족, 월세, 연금계좌, 의료비와 카드 공제의 요건·한도를 정리했습니다. 공제액과 환급액의 차이, 지금 챙길 증빙과 회사 제출 절차까지 확인할 수 있습니다."

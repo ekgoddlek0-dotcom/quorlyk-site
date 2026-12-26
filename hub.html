@@ -26,7 +26,7 @@ sitemap: false
 <h2>받을 수 있는 돈 — 먼저 볼 정리</h2>
 <ul class="hub-list">
   {%- for p in money limit: 6 %}
-  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary | truncate: 70 }}</small></a></li>
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary }}</small></a></li>
   {%- endfor %}
 </ul>
 <p class="hub-more"><a href="{{ '/category/money/' | relative_url }}">돈·지원금 글 전체 {{ money.size }}편<i class="ph ph-arrow-right"></i></a></p>
@@ -34,14 +34,14 @@ sitemap: false
 <h2>여행·나들이</h2>
 <ul class="hub-list">
   {%- for p in travel limit: 4 %}
-  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary | truncate: 70 }}</small></a></li>
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}<small>{{ p.summary }}</small></a></li>
   {%- endfor %}
 </ul>
 <p class="hub-more"><a href="{{ '/archive/' | relative_url }}">모든 글 {{ live_posts.size }}편 보기<i class="ph ph-arrow-right"></i></a></p>
 
 {% include channels.html source="hub" medium="hub" content="hub" shop=true %}
 
-{% if site.newsletter_url %}
+{% if site.newsletter_on %}
 <div class="hub-sub">
   <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
   <p><b>매주 토요일, 그 주에 바뀐 돈·생활 정보만.</b> 지원금·세금·대출에서 실제로 달라진 것만 골라 보냅니다.</p>

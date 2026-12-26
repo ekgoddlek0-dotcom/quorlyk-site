@@ -1,10 +1,9 @@
 ---
 title: "자동차365 중고차 이력조회 0원: 차주 동의 없이 어디까지 보나"
 category: life
-image: /assets/img/car365-used-car-history-check.webp
-image_h: 1200
-image_alt: "중고차 판매장 야외에 차량들이 나란히 주차돼 있습니다."
-image_credit: "AinarsM, CC BY-SA 3.0 (위키미디어 공용)"
+image: /assets/img/car365-used-car-history-check-cover.webp
+image_alt: "자동차365 중고차 이력조회 0원 0원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "중고차 계약 전 자동차365에서 본인확인을 거치면 차주 동의 없이도 검사 이력과 정비·압류·저당 건수를 무료로 볼 수 있습니다. 개인 매물과 딜러 매물에 맞는 메뉴, 상세 이력이 필요할 때의 확인 순서를 안내합니다."
 description: "차량번호를 받아 자동차365에서 본인확인을 하면 조회 수수료 없이 검사 이력과 정비 횟수, 압류·저당 건수를 확인할 수 있으며, 차주 동의를 받았거나 매매업자 명의로 등록된 차량이라면 해당 조회 메뉴를 이용할 수 있습니다."
 sources:

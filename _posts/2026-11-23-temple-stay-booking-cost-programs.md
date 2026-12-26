@@ -2,7 +2,6 @@
 title: "템플스테이 예약과 비용: 연말 1박 8만 원 사례와 프로그램별 차이"
 category: travel
 image: /assets/img/temple-stay-booking-cost-programs-cover.webp
-image_h: 900
 image_alt: "템플스테이 예약과 비용 8만 원"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "연말 템플스테이는 공식 사이트에서 사찰과 프로그램을 골라 예약합니다. 남양주 묘적사는 휴식형 1박에 성인 8만 원, 체험형은 9만 원입니다. 당일형과 숙박형의 차이부터 신청 마감, 승인 후 입금, 객실 조건까지 짚습니다."

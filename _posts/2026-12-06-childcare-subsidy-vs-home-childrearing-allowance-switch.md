@@ -1,10 +1,9 @@
 ---
 title: "어린이집 보육료와 가정양육수당 차이: 월 10만 원~54만 원 기준과 변경 신청일"
 category: baby
-image: /assets/img/childcare-subsidy-vs-home-childrearing-allowance-switch.webp
-image_h: 899
-image_alt: "나무 원목 블록 장난감이 놓인 영유아 놀이 공간의 모습 (AI로 만든 그림)"
-image_credit: "AI로 만든 그림입니다. 실제 장소나 물건을 찍은 사진이 아닙니다."
+image: /assets/img/childcare-subsidy-vs-home-childrearing-allowance-switch-cover.webp
+image_alt: "어린이집 보육료와 가정양육수당 차이 월 10만 원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "어린이집 보육료와 가정양육수당의 연령별 지원 금액 차이, 0~1세 부모급여 연계 기준, 복지로에서 매월 15일 기준으로 급여를 변경하는 절차를 정리했습니다."
 description: "어린이집 보육료는 기관 바우처로, 가정양육수당은 현금으로 지급되며 24개월 이상부터 월 10만 원이 지원됩니다. 변경 신청일 15일 기준 정산 방식과 복지로 전환 절차를 확인하세요."
 sources:

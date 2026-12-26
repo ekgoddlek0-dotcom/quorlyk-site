@@ -1,10 +1,9 @@
 ---
 title: "자녀에게 증여하면 세금은 얼마? 증여세 공제 한도와 신고 방법"
 category: money
-image: /assets/img/gift-tax-children-deduction-filing.webp
-image_h: 2204
-image_alt: "나무 탁자 위에 집 열쇠가 놓여 있습니다."
-image_credit: "Erica (Thorp) de Berry (1890-1943), Public domain (위키미디어 공용)"
+image: /assets/img/gift-tax-children-deduction-filing-cover.webp
+image_alt: "증여세 공제 한도와 신고 방법 자녀에게 증여하면 세금은 얼마?"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "자녀에게 현금이나 재산을 증여할 때 적용되는 공제 한도와 세율, 증여세 계산 예시, 신고 기한과 홈택스 신고 방법을 정리했습니다."
 description: "성년 자녀는 10년간 직계존속에게 받은 증여에 대해 5천만원, 미성년자는 2천만원까지 공제받을 수 있습니다. 증여세 계산과 신고 절차를 확인합니다."
 sources:

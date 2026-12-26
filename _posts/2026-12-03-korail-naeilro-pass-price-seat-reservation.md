@@ -2,7 +2,6 @@
 title: "내일로 패스 7만 원부터: 12월 기차여행 가격과 좌석 지정"
 category: travel
 image: /assets/img/korail-naeilro-pass-price-seat-reservation-cover.webp
-image_h: 900
 image_alt: "내일로 패스 7만 원부터 7만 원"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "내일로 패스는 만 29세 이하 선택 3일권이 7만 원, 연령 제한 없는 일반 선택 3일권이 10만 원입니다. 이용 시작 7일 전부터 코레일+에서 구매할 수 있으며, 탑승할 열차의 좌석권이나 입석권도 발권해야 합니다."

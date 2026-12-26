@@ -1,10 +1,9 @@
 ---
 title: "퇴직금 지급 조건과 계산 방법: 비정규직·계약직도 받을 수 있나요"
 category: life
-image: /assets/img/non-regular-worker-severance-pay-guide.webp
-image_h: 1200
-image_alt: "퇴직금 계산에 사용할 계산기가 사무용 책상 위에 놓여 있습니다."
-image_credit: "AnonymousUnknown author, CC0 (위키미디어 공용)"
+image: /assets/img/non-regular-worker-severance-pay-guide-cover.webp
+image_alt: "비정규직·계약직도 받을 수 있나요 퇴직금 지급 조건과 계산 방법"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "비정규직도 계속근로기간이 1년 이상이고 근로시간 요건을 충족하면 퇴직금 대상입니다. 계약직·시간제 근로자가 확인할 지급 조건, 평균임금 계산법, 회사에 지급을 요청하는 방법과 미지급 시 노동포털 진정 절차를 정리했습니다."
 description: "계약직·시간제라는 이유만으로 퇴직금에서 제외되지는 않습니다. 계속근로기간 1년과 4주 평균 주 소정근로시간 15시간 기준, 퇴직 전 평균임금을 이용한 계산법, 지급기한과 계좌 준비, 체불 시 온라인 신고 방법을 공식 자료로 확인합니다."
 sources:

@@ -2,7 +2,6 @@
 title: "출산휴가 급여 금액과 신청 방법: 2026년 출산전후휴가·배우자 출산휴가"
 category: money
 image: /assets/img/maternity-spouse-childbirth-leave-benefits-cover.webp
-image_h: 900
 image_alt: "2026년 출산전후휴가·배우자 출산휴가 출산휴가 급여 금액과 신청 방법"
 image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "출산을 앞둔 근로자가 휴가 중 소득을 확인하려면 회사의 지급분과 고용보험 급여를 나눠 봐야 합니다. 출산전후휴가 급여는 30일 기준 최대 220만원, 배우자 출산휴가 급여는 20일 기준 최대 168만4,210원입니다. 대상과 신청 기한을 비교합니다."

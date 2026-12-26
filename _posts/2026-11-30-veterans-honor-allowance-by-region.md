@@ -1,10 +1,9 @@
 ---
 title: "국가유공자 보훈명예수당 월 5만~20만 원: 수원·용인·성남 사례"
 category: money
-image: /assets/img/veterans-honor-allowance-by-region.webp
-image_h: 1200
-image_alt: "광장에 세워진 한국의 석조 보훈 기념탑입니다."
-image_credit: "Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0 (위키미디어 공용)"
+image: /assets/img/veterans-honor-allowance-by-region-cover.webp
+image_alt: "국가유공자 보훈명예수당 월 5만~20만 원 월 5만~20만 원"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "국가유공자 보훈명예수당은 주소지와 대상 유형에 따라 달라집니다. 수원은 나이에 따라 월 5만·10만 원, 용인은 월 10만 원, 성남은 국가유공자 월 20만 원입니다. 주소지 행정복지센터에서 자격과 첫 지급월을 확인할 수 있습니다."
 description: "수원은 65세를 기준으로 지급액이 갈리고 용인과 성남은 연령 제한을 없앴습니다. 주소지 지자체 안내에서 매월 1일 거주 요건과 본인·유족 자격을 확인한 뒤 행정복지센터에 신청하면 첫 지급월과 필요한 서류를 확인할 수 있습니다."
 sources:

@@ -1,10 +1,9 @@
 ---
 title: "여권 재발급 방법: 준비물·수수료·온라인 신청 가능 여부"
 category: life
-image: /assets/img/passport-reissue-guide.webp
-image_h: 860
-image_alt: "해외여행을 앞둔 여행객이 이용하는 공항 출국장 전경입니다."
-image_credit: "Manila International Airport Authority, Public domain (위키미디어 공용)"
+image: /assets/img/passport-reissue-guide-cover.webp
+image_alt: "준비물·수수료·온라인 신청 가능 여부 여권 재발급 방법"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "여권 재발급은 전자여권 발급 이력이 있으면 정부24에서 온라인 신청이 가능하며, 성인 10년 여권은 26면 49,000원·58면 52,000원입니다. 미성년자 온라인 신청과 준비물, 기존 여권 지참 조건까지 정리했습니다."
 description: "여권 재발급 대상과 방문·온라인 신청 방법을 공식 자료로 확인했습니다. 2026년 10월 10일 기준 성인·미성년자 수수료, 신분증과 사진 준비물, 법정대리인 신청, 기존 여권 반납 조건 및 수령 시 주의사항을 안내합니다."
 sources:

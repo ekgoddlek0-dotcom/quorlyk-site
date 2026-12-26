@@ -1,10 +1,9 @@
 ---
 title: "택시 할증은 몇 시부터? 서울·부산 요금과 요일별 할증 추진 내용"
 category: life
-image: /assets/img/taxi-night-surcharge-hours-regional-fares.webp
-image_h: 1047
-image_alt: "밤 도로의 가로등 아래 정차한 서울 택시의 모습입니다."
-image_credit: "Jmh65890, CC0 (위키미디어 공용)"
+image: /assets/img/taxi-night-surcharge-hours-regional-fares-cover.webp
+image_alt: "서울·부산 요금과 요일별 할증 추진 내용 택시 할증은 몇 시부터?"
+image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
 summary: "택시 심야 할증은 서울 중형택시 밤 10시, 부산 중형택시 밤 11시부터입니다. 지역별 기본요금과 시간대별 할증률, 요일별 할인·할증 추진 보도에서 확인된 내용과 아직 확정 요금으로 볼 수 없는 부분을 구분합니다."
 description: "택시 할증 시작 시간과 기본요금을 서울·부산 공식 안내로 비교합니다. 서울 밤 11시 이후 기본요금, 부산 심야 할증 구간, 시계외·차종별 예외를 살펴보고 요일별 할증 추진과 현재 적용 요금의 차이를 설명합니다. 2026년 11월 9일 확인 기준입니다."
 sources:
