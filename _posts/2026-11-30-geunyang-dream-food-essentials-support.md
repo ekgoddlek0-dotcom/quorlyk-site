@@ -1,9 +1,9 @@
 ---
 title: "그냥드림 첫 방문은 소득 증빙 없이: 정은경 장관이 점검한 배달은 누가 받나"
 category: money
-image: /assets/img/geunyang-dream-food-essentials-support-cover.webp
-image_alt: "정은경 장관이 점검한 배달은 누가 받나 그냥드림 첫 방문은 소득 증빙 없이"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/geunyang-dream-food-essentials-support-photo.webp
+image_alt: "쌓아 둔 통조림과 식료품"
+image_credit: "사진: Julia M Cameron (Pexels)"
 summary: "갑작스러운 생계 위기로 식비가 부족하다면 소득 증빙이나 사전 신청 없이 그냥드림 코너에 가서 먹거리와 생필품을 받을 수 있습니다. 직접 가기 어렵다면 집배원 배달 시범지역과 거주지 접수처를 확인하면 됩니다."
 description: "갑작스러운 생계 위기로 식비가 부족한 사람은 운영시간에 가까운 코너를 찾아 먹거리·생필품 3~5개를 받을 수 있습니다. 거동이 어렵다면 거주지 행정복지센터에 집배원 배달 대상인지 문의할 수 있습니다."
 sources:
@@ -39,6 +39,7 @@ faq:
   - q: "집배원 배달은 누가 받을 수 있나요?"
     a: "고령·장애로 거동이 불편하거나 섬·벽지에 살아 코너에 가기 어려운 경우 이용할 수 있습니다. 거주지 행정복지센터에 접수 여부와 대상 조건을 문의하세요."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 오늘 장을 볼 돈이 부족하다면 소득증명서 없이 **그냥드림 코너**에 갈 수 있습니다. 갑작스러운 생계 위기로 어려움을 겪는 사람은 사전 신청 없이 운영시간에 방문해 먹거리와 생필품을 받습니다. 보건복지부 안내 기준은 **1인당 3~5개 품목**이며 인천시는 **가구당 최대 5개 품목·2만 원 상당**으로 안내합니다. 정은경 보건복지부 장관이 11월 26일 서울 동대문구에서 점검한 집배원 배달은 거동이 불편해 코너에 오기 어려운 사람을 위한 시범사업입니다. [보건복지부 사업 안내](https://www.mohw.go.kr/gallery.es?act=view&bid=0003&list_no=380274&mid=a10505000000) · [동대문구 현장 점검](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791036) · [인천시 이용 안내](https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014700435)
 

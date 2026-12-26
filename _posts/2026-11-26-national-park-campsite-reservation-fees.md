@@ -1,9 +1,9 @@
 ---
 title: "국립공원 야영장 예약과 요금: 자동차야영장 1박 1만 5천 원부터, 추첨·선착순 일정"
 category: travel
-image: /assets/img/national-park-campsite-reservation-fees-cover.webp
-image_alt: "국립공원 야영장 예약과 요금 1만 5천 원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/national-park-campsite-reservation-fees-photo.webp
+image_alt: "숲속에 친 텐트들"
+image_credit: "사진: Yusron El Jihan (Pexels)"
 summary: "국립공원공단 예약시스템을 통한 야영장 예약 방법(추첨제 및 선착순)과 야영지 유형별·시기별 이용 요금, 전기사용료, 감면 대상 및 취소 위약금 규정을 정리했습니다."
 description: "국립공원 야영장은 국립공원공단 예약시스템에서 사전 예약하며, 자동차야영장 기준 비수기 주중 1만 5,000원, 성수기·주말 1만 9,000원입니다."
 sources:
@@ -34,6 +34,7 @@ faq:
   - q: "예약을 취소하면 위약금이 있나요?"
     a: "사용 예정일 10일 전까지는 전액 환불되며, 이후에는 취소 시점에 따라 위약금이 공제됩니다. 입실 1일 전과 당일 취소에는 80%~100%가 부과됩니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 국립공원 야영장은 누구나 이용할 수 있으며, 국립공원공단 예약시스템(reservation.knps.or.kr)에서 사전 예약을 거쳐야 입실할 수 있습니다. 이용 요금은 야영지 유형과 시기에 따라 다르며, 가장 수요가 많은 자동차야영장(텐트 사이트) 기준 비수기 주중 1박 1만 5,000원, 성수기·주말 1박 1만 9,000원입니다(2026년 11월 26일 확인 기준, 세부 공원·시설별 요금은 공식 홈페이지 재확인 필요).
 

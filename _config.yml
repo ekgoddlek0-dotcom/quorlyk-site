@@ -42,7 +42,7 @@ naver_site_verification: "1b66799609d625c92930cdb449c8f450fd367a1d"
 adsense_slot: "6267247529"
 
 # 전환 동선 링크 (2026-11-26 실제 응답 확인한 주소만. 바뀌면 여기만 고치면 글·바닥글·문의에 모두 반영)
-img_v: "1226"   # 정보 글 대표 그림을 다시 만들면 올린다(그림 저장 시간이 4시간)
+img_v: "1226b"
 newsletter_on: false   # 12-26 주간 뉴스레터는 12-25 사업집중으로 멈췄다. 보내지 않는 것을 "매주 토요일"이라고 약속하지 않는다. 다시 보내면 true
 newsletter_name: "쿼릭 생활정보"
 newsletter_url: "https://quorlyk.substack.com/subscribe"

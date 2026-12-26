@@ -52,6 +52,18 @@ permalink: /info/
   {% include core.html %}
 </section>
 
+<section class="own" aria-labelledby="own-h"><div class="wrap-wide">
+  <div><h2 id="own-h">가게나 회사를<br>운영하시나요?</h2><p>손으로 옮겨 적던 서류와 직원 급여, 세금 신고에 바로 쓰는 것만 모았습니다. 양식은 가입 없이 무료입니다.</p></div>
+  <ul>
+    <li><a href="/quote/">견적서 양식<span>적으면 부가세와 한글 금액이 채워집니다</span></a></li>
+    <li><a href="/statement/">거래명세서 양식<span>공급가액과 세액을 나누어 계산합니다</span></a></li>
+    <li><a href="/order/">발주서 양식<span>PDF와 엑셀로 바로 받습니다</span></a></li>
+    <li><a href="/minimum-wage-2027-hourly-monthly-effective-date/">2027년 최저임금<span>시급 10,700원, 한 달로 바꾸면</span></a></li>
+    <li><a href="/non-regular-worker-severance-pay-guide/">퇴직금 계산<span>언제부터 얼마를 줘야 하는지</span></a></li>
+    <li><a href="/national-local-tax-clearance-certificate/">납세증명서 발급<span>입찰과 대출 전에 확인할 것</span></a></li>
+    <li><a href="/auto/">엑셀 정산 자동으로 하기<span>파일을 넣으면 남은 돈이 나옵니다</span></a></li>
+  </ul></div></section>
+
 <section class="band" aria-label="쿼릭이 글을 쓰는 방식">
   <div class="wrap-wide band-grid">
     <div>
@@ -90,15 +102,5 @@ permalink: /info/
 {% endif %}
 {% endfor %}
 
-{% comment %} 무료 뉴스레터 동선 (2026-11-26): 첫 화면에서 바로 구독으로 이어지게. 주소는 _config.yml에서 가져온다. {% endcomment %}
-{% if site.newsletter_on %}
-<section class="sub-band wrap-wide" aria-label="주간 뉴스레터">
-  <div>
-    <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
-    <h2>매주 토요일, 이번 주에 바뀐 돈·생활 정보만.</h2>
-    <p>지원금·세금·대출·생활비에서 그 주에 실제로 달라진 것만 골라 정리해 보냅니다. 지난 호는 <a href="{{ site.newsletter_archive | default: site.newsletter_url }}" rel="noopener">보관함</a>에서 볼 수 있습니다.</p>
-  </div>
-  <a class="btn btn-primary" href="{{ site.newsletter_url }}" rel="noopener">무료로 구독하기<i class="ph ph-arrow-right"></i></a>
-</section>
-{% endif %}
+
 

@@ -1,9 +1,9 @@
 ---
 title: "KTX·SRT 임산부 할인: 수서 출발도 코레일+에서 일반실 40%"
 category: baby
-image: /assets/img/ktx-srt-pregnancy-discount-registration-cover.webp
-image_alt: "KTX·SRT 임산부 할인 40%"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/ktx-srt-pregnancy-discount-registration-photo.webp
+image_alt: "서울의 기차역 안"
+image_credit: "사진: Jan Bouken (Pexels)"
 summary: "수서 출발 열차도 코레일+에서 KTX로 예매합니다. 맘편한 코레일에 등록한 임산부와 동행 1명은 출산예정일로부터 1년까지 할인 대상 일반실 운임을 40% 할인받거나, 특실을 일반실 정상운임으로 이용합니다."
 description: "임산부와 함께 타는 보호자 1명은 정부24 또는 역 창구에서 임산부 자격을 등록한 뒤 출산예정일로부터 1년까지 지정 좌석 혜택을 받으며, 기존 SR 인증은 통합회원 전환 때 정보 제공에 동의하면 이관됩니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "빈자리가 있는데 할인 좌석이 없을 수 있나요?"
     a: "일반 예매에 빈자리가 있어도 맘편한 코레일 할인 좌석은 먼저 소진될 수 있습니다. 같은 날 앞뒤 열차를 할인 메뉴에서 조회할 수 있습니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 수서역에서 탈 열차를 찾는데 SRT 대신 KTX가 뜹니다. 2026년 9월 1일 고속철도 통합 이후 수서 출·도착 열차도 코레일+나 코레일 홈페이지에서 KTX로 예매합니다. 임산부 본인과 함께 타는 보호자 1명은 ‘맘편한 코레일’ 등록 후 출산예정일로부터 1년까지 대상 일반실 운임을 40% 할인받거나, KTX 특실·우등실을 일반실 가격으로 이용합니다. 신규 등록은 정부24 ‘맘편한 임신’ 또는 코레일 역 창구에서 합니다. [SR 통합 운영 안내](https://www.srail.or.kr/cms/article/view.do?pageId=TK0502000000&pageIndex=40&postNo=913) · [대전광역시 맘편한KTX 안내](https://daejeon.go.kr/djbaby/contentsHtmlView.do?menuSeq=7381)
 

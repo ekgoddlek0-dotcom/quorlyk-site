@@ -1,9 +1,9 @@
 ---
 title: "국가유공자 보훈명예수당 월 5만~20만 원: 수원·용인·성남 사례"
 category: money
-image: /assets/img/veterans-honor-allowance-by-region-cover.webp
-image_alt: "국가유공자 보훈명예수당 월 5만~20만 원 월 5만~20만 원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/veterans-honor-allowance-by-region-photo.webp
+image_alt: "해 질 무렵의 국립묘지"
+image_credit: "사진: Tom Fisk (Pexels)"
 summary: "국가유공자 보훈명예수당은 주소지와 대상 유형에 따라 달라집니다. 수원은 나이에 따라 월 5만·10만 원, 용인은 월 10만 원, 성남은 국가유공자 월 20만 원입니다. 주소지 행정복지센터에서 자격과 첫 지급월을 확인할 수 있습니다."
 description: "수원은 65세를 기준으로 지급액이 갈리고 용인과 성남은 연령 제한을 없앴습니다. 주소지 지자체 안내에서 매월 1일 거주 요건과 본인·유족 자격을 확인한 뒤 행정복지센터에 신청하면 첫 지급월과 필요한 서류를 확인할 수 있습니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "이사한 달부터 수당을 받을 수 있나요?"
     a: "수원과 성남은 매월 1일 주소를 기준으로 안내합니다. 용인은 신청일 현재와 신청한 달의 1일에 용인에 거주해야 그 달 지급 대상이 됩니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 같은 64세 국가유공자도 시의 지급 요건을 충족하면 보훈명예수당이 수원에서는 월 5만 원, 용인에서는 월 10만 원입니다. 수원은 65세 이상이면 월 10만 원이고 성남은 시가 안내한 국가유공자 대상 지급액이 월 20만 원입니다. 수원·용인은 자격을 갖춘 뒤 수시로 신청할 수 있으며 성남은 신규 대상자에게 주소지 동 행정복지센터 방문 신청을 안내합니다. 내 주소지에서 받을 금액과 첫 지급월은 주민등록상 주소를 관할하는 행정복지센터에 확인하면 됩니다. [수원시 안내](https://ksun.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_dong_geumgok&no=1875) · [용인시 안내](https://www.yongin.go.kr/home/www/www18/www18_01/www18_01_07/www18_01_07_01.jsp) · [성남시 안내](https://snvision.seongnam.go.kr/21074)
 

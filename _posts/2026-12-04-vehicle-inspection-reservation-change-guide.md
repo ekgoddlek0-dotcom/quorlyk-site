@@ -1,9 +1,9 @@
 ---
 title: "자동차검사 예약, 만료 90일 전부터: 검사 기간 조회와 예약 변경"
 category: life
-image: /assets/img/vehicle-inspection-reservation-change-guide-cover.webp
-image_alt: "자동차검사 예약 90일"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/vehicle-inspection-reservation-change-guide-photo.webp
+image_alt: "정비대에 올려진 자동차"
+image_credit: "사진: Artem Podrez (Pexels)"
 summary: "정기·종합검사는 원칙적으로 유효기간 만료 90일 전부터 만료 후 31일까지 받습니다. 자동차등록증이나 사이버검사소에서 내 차의 기간을 확인하고, 공단 검사소 예약과 변경 순서 및 승용차 검사 비용을 확인하세요."
 description: "검사 안내를 받은 차량 소유자가 자동차등록증에서 실제 검사 마감일을 확인하고, 사이버검사소에서 검사소와 시간을 정한 뒤 기존 예약을 바꾸는 순서를 정기·종합검사 수수료와 함께 안내합니다."
 sources:
@@ -37,6 +37,7 @@ faq:
   - q: "검사 기간을 넘기면 어떻게 되나요?"
     a: "검사 기간을 넘기면 과태료가 부과될 수 있습니다. 기간 안에 차를 가져가기 어려운 사정이 있다면 연장·유예 신청 가능 여부를 차량등록 담당 부서에 확인하세요."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 자동차검사 예약은 등록증에 적힌 만료일이 지났어도 할 수 있습니다. 정기·종합검사 대상 차량 소유자는 원칙적으로 **검사 유효기간 만료일 90일 전부터 만료일 후 31일까지** 검사를 받으면 됩니다. 공단 검사소는 한국교통안전공단 사이버검사소에서 예약하며, 승용차 공단 수수료는 정기검사 2만 3,000원, 종합검사 2만~5만 4,000원입니다. 요금은 2026년 12월 4일 확인 기준입니다. [부평구청 자동차검사 안내](https://www.icbp.go.kr/main/civil/car/overhaul.jsp) · [한국교통안전공단 수수료 안내](https://main.kotsa.or.kr/portal/contents.do?menuCode=01010102)
 

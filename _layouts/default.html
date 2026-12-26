@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 {% seo %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {% include analytics.html %}
 {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <meta name="google-adsense-account" content="ca-pub-9658276374250425">
@@ -21,7 +22,7 @@
 <header class="top">
   <div class="top-in">
     <a class="brand" href="{{ '/info/' | relative_url }}" aria-label="쿼릭 생활정보 첫 화면">
-      <span class="brand-t">쿼릭<i>.</i></span><small>Quorlyk</small>
+      <span class="brand-t"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="24" height="24"><path d="M50 20a30 30 0 1 0 0 60h30V50a30 30 0 0 0-30-30Zm0 15a15 15 0 1 1 0 30a15 15 0 0 1 0-30Z" fill="#16181b" fill-rule="evenodd"/><rect x="65" y="65" width="15" height="15" fill="#d9301a"/></svg>쿼릭</span>
     </a>
     <nav class="nav-desk" aria-label="주요 메뉴">
       {% assign here = page.category | default: page.cat %}
@@ -59,7 +60,7 @@
       <a href="{{ site.data.channels.threads.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">스레드</a>
       <a href="{{ site.data.channels.blog.url }}?utm_source=quorlyk&amp;utm_medium=footer&amp;utm_campaign=cross" rel="noopener">네이버 블로그</a>
     </p>
-    <p class="foot-copy"><span>© {{ site.time | date: '%Y' }} 쿼릭</span><span>운영 <a href="{{ '/about/#operator' | relative_url }}">쿼릭 운영자(개인)</a></span><span>문의 <!--email_off--><a href="mailto:{{ site.email }}">{{ site.email }}</a><!--/email_off--></span></p>
+    <p class="foot-copy"><span>© {{ site.time | date: '%Y' }} 쿼릭</span><span>운영 <a href="{{ '/about/#operator' | relative_url }}">쿼릭 (대표 윤민호)</a></span><span>사업자등록번호 866-10-03406</span><span>문의 <!--email_off--><a href="mailto:{{ site.email }}">{{ site.email }}</a><!--/email_off--></span></p>
   </div>
 </footer>
 
@@ -77,7 +78,9 @@
 // 사파리는 word-break:keep-all 에서도 기호 뒤를 끊고 U+2060 을 무시한다(실험으로 확인). 칸보다 긴 낱말만 가운뎃점 뒤에서 나눈다. 검색 로봇이 읽는 원문은 그대로다
 (function () {
   var W = function (t) { return t.length - (t.match(/[\x21-\x7e]/g) || []).length * .4; }, K = /[()\[\]‘’“”@]|[,·~∼:%\/.](?=[^\s])/, w = document.createTreeWalker(document.getElementById('main'), 4), n, L = [];
-  while (n = w.nextNode()) if (K.test(n.data) && !n.parentNode.closest('script,style,textarea,select,svg')) L.push(n);
+  // 꾸미는 말(한·두·네·이·그·더…)과 숫자가 줄 끝에 홀로 남지 않게 뒷말과 묶는다(12-26)
+  var G = /(^|[^가-힣A-Za-z])(한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|이|그|저|더|안|못|첫|새|각|총|약|꼭|[0-9]+) (?=[가-힣])/g;
+  while (n = w.nextNode()) { if (!n.parentNode.closest('script,style,textarea,select,svg')) { var gt = n.data.replace(G, '$1$2\u00a0'); if (gt !== n.data) n.data = gt; } if (K.test(n.data) && !n.parentNode.closest('script,style,textarea,select,svg')) L.push(n); }
   L.forEach(function (n) {
     var b = n.parentNode; while (b && /^inline/.test(getComputedStyle(b).display)) b = b.parentNode;
     var max = b.clientWidth / parseFloat(getComputedStyle(n.parentNode).fontSize) || 18, f = document.createDocumentFragment();

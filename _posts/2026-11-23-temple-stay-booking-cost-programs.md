@@ -1,9 +1,9 @@
 ---
 title: "템플스테이 예약과 비용: 연말 1박 8만 원 사례와 프로그램별 차이"
 category: travel
-image: /assets/img/temple-stay-booking-cost-programs-cover.webp
-image_alt: "템플스테이 예약과 비용 8만 원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/temple-stay-booking-cost-programs-photo.webp
+image_alt: "합천 해인사의 지붕"
+image_credit: "사진: Bernard Gagnon, CC0 (위키미디어 공용), 크기를 맞춰 잘랐습니다"
 summary: "연말 템플스테이는 공식 사이트에서 사찰과 프로그램을 골라 예약합니다. 남양주 묘적사는 휴식형 1박에 성인 8만 원, 체험형은 9만 원입니다. 당일형과 숙박형의 차이부터 신청 마감, 승인 후 입금, 객실 조건까지 짚습니다."
 description: "숙박 없이 사찰 문화를 경험하려면 당일형을, 하룻밤 머물려면 휴식형이나 체험형을 고릅니다. 묘적사 1박 요금과 두 사람의 참가비 차이, 미성년자 조건을 살펴보고 공식 예약 화면에서 날짜와 입금 기한을 확인하는 순서도 알아봅니다."
 sources:
@@ -37,6 +37,7 @@ faq:
   - q: "예약을 취소하면 환불받을 수 있나요?"
     a: "묘적사 휴식형은 참가 하루 전과 당일 취소 시 환불이나 일정 연기가 불가능합니다. 환불 가능 날짜는 입금 전에 사찰에 확인하세요."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 연말 템플스테이, 하룻밤에 8만 원을 내면 새벽 예불도 꼭 해야 할까요? 남양주 묘적사 휴식형은 성인 1인 1박 8만 원이고 명상과 예불은 자율 참여입니다. 경기도가 안내한 같은 사찰의 체험형은 1인 1박 9만 원입니다. 묘적사 휴식형은 템플스테이 공식 홈페이지에서 시작일 3일 전까지 신청할 수 있습니다. 공지된 운영기간은 2026년 12월 31일까지입니다. 미성년자는 혼자 예약할 수 없습니다. 요금과 일정은 **2026년 11월 23일 확인 기준**입니다. [묘적사 휴식형 상세 안내](https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535) · [경기도 프로그램 안내](https://gnews.gg.go.kr/news/news_detail.do?SchMonth=&SchYear=&number=202611040917232941C049&page=1&s_code=C049)
 

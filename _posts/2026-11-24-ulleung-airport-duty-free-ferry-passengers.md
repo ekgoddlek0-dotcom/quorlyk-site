@@ -1,9 +1,9 @@
 ---
 title: "울릉공항 면세점, 배 타고 울릉도에 가도 이용할 수 있나요? 여객선 이용 자격은 미정"
 category: travel
-image: /assets/img/ulleung-airport-duty-free-ferry-passengers-cover.webp
-image_alt: "배 타고 울릉도에 가도 이용할 수 있나요? 울릉공항 면세점"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/ulleung-airport-duty-free-ferry-passengers-photo.webp
+image_alt: "울릉도 항구의 배들"
+image_credit: "사진: https://www.flickr.com/photos/eekim/, CC BY 2.0 (위키미디어 공용), 크기를 맞춰 잘랐습니다"
 summary: "울릉공항 지정면세점은 아직 운영하지 않습니다. 개항 후 여객선 이용객이 살 수 있는지도 미정입니다. 울릉도 여행을 예약할 때는 면세 혜택을 예산에서 빼고 이용 대상과 물품 인도 장소가 나중에 함께 공개되는지 확인해야 합니다."
 description: "지금은 울릉도 여행객이 울릉공항 지정면세점을 이용할 수 없습니다. 개항 뒤 여객선 승선권으로 구매할 수 있는지와 면세 한도·구매 시작일·구매처도 미정입니다. 왕복 배편과 배·비행기를 섞은 일정에 어떤 조건이 적용될지 제주 사례와 비교합니다."
 sources:
@@ -37,6 +37,7 @@ faq:
   - q: "울릉공항 개항일에 면세점도 문을 여나요?"
     a: "면세품 구매 시작일은 공개된 자료에서 확인할 수 없습니다. 개항일과 별도로 운영 공고를 확인해야 합니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 울릉도 왕복 배표를 끊었다면 지금은 울릉공항 지정면세점을 이용할 수 없습니다. **2026년 11월 24일 확인 기준**, 울릉공항은 아직 개항하지 않았고 지정면세점도 운영을 시작하지 않았습니다. 개항 후 여객선 승선권으로 구매할 수 있을지는 미정입니다. 울릉도에 적용할 면세 구매 한도, 구매 시작일, 매장이나 예약 접수처도 공개된 자료에서 확인할 수 없습니다. [경상북도 울릉공항 관련 보도자료](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) · [아주경제의 한국공항공사 취재](https://www.ajunews.com/view/20261122094051322)
 

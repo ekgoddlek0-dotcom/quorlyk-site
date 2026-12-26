@@ -1,9 +1,9 @@
 ---
 title: "주거급여 수급 자격: 2026년 소득 기준·임차가구 지원액·신청 방법"
 category: money
-image: /assets/img/housing-benefit-eligibility-rental-support-application-2026-cover.webp
-image_alt: "2026년 소득 기준·임차가구 지원액·신청 방법 주거급여 수급 자격"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/housing-benefit-eligibility-rental-support-application-2026-photo.webp
+image_alt: "작은 집의 창가와 식탁"
+image_credit: "사진: Mateusz Pielech (Pexels)"
 summary: "2026년 주거급여는 가구 소득인정액이 기준 중위소득 48% 이하이면 대상이 될 수 있습니다. 임차가구의 지역별 지원 상한, 보증금 환산과 자기부담분, 연중 신청 방법을 확인합니다."
 description: "혼자 사는 가구는 월 소득인정액 123만834원 이하가 선정 기준이며 임차급여는 지역별 상한과 실제 임차료에 따라 달라집니다. 가구원 수별 자격부터 보증금 환산, 자기부담분 계산과 주민센터·복지로 신청 순서를 안내합니다."
 sources:
@@ -41,6 +41,7 @@ faq:
   - q: "주거급여는 어디에서 신청하나요?"
     a: "주민등록 주소지 읍·면·동 행정복지센터를 방문하거나 복지로에서 온라인으로 신청할 수 있습니다."
 last_modified_at: 2026-12-24
+image_h: 1067
 ---
 주거급여 수급 자격을 갖춘 서울 1인 가구라도 월 36만9,000원이 그대로 입금되는 것은 아닙니다. 2026년 선정 기준은 월 소득인정액 123만834원 이하이며 임차가구 지원액은 지역별 상한·실제 임차료·자기부담분으로 결정됩니다. 신청은 연중 가능하고 주민등록 주소지 행정복지센터나 복지로에서 접수합니다. [복지로 안내](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201)와 [속초시 신청 안내](https://www.sokcho.go.kr/sc/fields/welfare/living/basic)에 따른 내용입니다.
 

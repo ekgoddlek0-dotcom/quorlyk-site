@@ -415,3 +415,38 @@ ins.adsbygoogle[data-ad-status="unfilled"], .adslot:has(ins[data-ad-status="unfi
 .core-list a:hover { text-decoration: underline; }
 /* 12-26 휴대폰: 표가 옆으로 밀려 마지막 칸이 안 보이던 것 */
 @media (max-width: 640px) { .prose th, .prose td { min-width: 4.8em; padding: 10px 8px 10px 0; font-size: 14px; line-height: 1.55; } .prose td:last-child { min-width: 7.4em; padding-right: 0; } }
+
+/* ── 12-26 새 틀: 판매 화면(q.css)과 한 브랜드. 벽면 바탕, 굵기 700 까지, 작은 머리글·번호·형광 밑줄·네모 점 없음, 사진이 주인공 ── */
+:root { --ink: #16181b; --ink-2: #3b3f45; --muted: #676c73; --line: #dedad2; --line-2: #c9c4b9; --wash: #f5f3ee; --hi: transparent; --hi-ink: #16181b; --inv: #16181b; --inv-line: #33373c; --wall: #ece7df; --paper: #fdfdfb;
+  --sh: 0 1px 2px rgba(44,36,24,.14), 0 14px 26px -10px rgba(44,36,24,.22), 0 46px 70px -30px rgba(44,36,24,.36); }
+.dateline { display: none; }
+.brand-t { font-weight: 800; } .brand-t i { color: var(--ink); } .brand small { display: none; }
+.nav-desk a { font-weight: 500; } .nav-desk a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--ink); }
+.tabbar a[aria-current="page"] .ph { background: none; padding: 0; color: var(--acc); } .tabbar a[aria-current="page"] { color: var(--acc); }
+.lead h1, .feature h2, .band h2, .shelf-h h2, .post-head h1, .lead-stats b, .foot-brand, .page-head h1, .post-body h2, .post-body h3 { font-weight: 700; letter-spacing: .01em; }
+.card-t h3, .ranked strong { font-weight: 600; letter-spacing: .008em; }
+.lead { background: var(--wall) url(/assets/w/wall-sand.webp) 50% 0 / max(1800px, 100%) auto; border: 0; padding: 64px 0 72px; }
+.lead .label, .band .label, .lead h1 mark { all: unset; } .lead > div > div > .label, .band .label { display: none; }
+.lead h1 { margin-top: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1.3; }
+.lead-stats { border-top: 1px solid #cfc9bd; } .lead-stats b { font-size: 24px; }
+.ranked { background: var(--paper); box-shadow: var(--sh); border: 0; padding: 12px 28px 14px; } .ranked li:last-child { border: 0; } .ranked h2.label { display: block; font-size: 17px; font-weight: 700; color: var(--ink); letter-spacing: .01em; text-transform: none; margin: 10px 0 6px; }
+.ranked a { grid-template-columns: 1fr; padding: 15px 0; } .ranked a::before { display: none; } .ranked strong { font-size: 16.5px; }
+.ranked a:hover strong, .card:hover h3, .shelf-h a:hover { text-decoration: underline; text-decoration-color: var(--acc); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.feature { padding-top: 72px; padding-bottom: 40px; } .feature figure, .card-img { box-shadow: 0 1px 2px rgba(44,36,24,.12); }
+.chip { font-weight: 500; color: var(--muted); font-size: 14px; } .chip::before { display: none; }
+.card-t h3 { font-size: 18.5px; line-height: 1.5; margin-top: 5px; }
+.shelf { padding-top: 72px; } .shelf-h h2 { font-size: clamp(23px, 2.3vw, 30px); } .shelf-h a { font-weight: 500; }
+.band { background: #e5e9ec url(/assets/w/wall-mist.webp) 50% 0 / max(1800px, 100%) auto; color: var(--ink); margin-top: 72px; } .band h2 mark { color: inherit; } .band li { border-color: #cbd1d6; grid-template-columns: 1fr; } .band li::before { display: none; } .band span { color: var(--ink-2); } .band strong { font-weight: 600; }
+.verified, .note { border-left: 0; background: var(--wash); padding: 16px 20px; } .verified > .ph { color: var(--ink); }
+.post-hero img { max-height: 560px; }
+.own { background: #e3e8de url(/assets/w/wall-sage.webp) 50% 0 / max(1800px, 100%) auto; margin-top: 72px; padding: 72px 0 80px; }
+.own .wrap-wide { display: grid; gap: 34px; } .own h2 { margin: 0; font-size: clamp(25px, 2.8vw, 38px); line-height: 1.35; font-weight: 700; letter-spacing: .01em; } .own p { margin: 14px 0 0; color: var(--ink-2); max-width: 34em; }
+.own ul { list-style: none; margin: 0; padding: 10px 28px; background: var(--paper); box-shadow: var(--sh); } .own li { border-bottom: 1px solid var(--line); } .own li:last-child { border: 0; } .own li a { display: flex; justify-content: space-between; gap: 18px; align-items: baseline; padding: 16px 0; text-decoration: none; font-weight: 600; } .own li a:hover { color: var(--acc); } .own li span { font-weight: 400; color: var(--muted); font-size: 15px; text-align: right; }
+@media (min-width: 900px) { .own .wrap-wide { grid-template-columns: 5fr 7fr; align-items: center; gap: 70px; } }
+@media (max-width: 720px) { .lead { padding: 36px 0 52px; } .ranked, .own ul { padding-left: 18px; padding-right: 18px; } .own { padding: 52px 0 58px; } .own li a { display: block; } .own li span { display: block; text-align: left; } }
+.keybox { border: 0; background: var(--wash); padding: 24px 28px 16px; } .keybox h2 .ph, .checkbox h2 .ph, .faq h2 .ph, .sources h2 .ph { display: none; } .keybox h2, .checkbox h2, .faq h2 { font-weight: 700; font-size: 19px; } .keybox li { padding: 12px 0; font-weight: 500; } .keybox li::before { display: none; }
+.faq summary::before { display: none; } .faq summary { font-weight: 600; } .faq details p { margin-left: 0; }
+.brand { align-items: center; } .brand-t { display: inline-flex; align-items: center; } .brand-t svg { width: 1.06em; height: 1.06em; margin: 0 .12em 0 -.18em; }
+
+/* 12-26 네 칸 표는 휴대폰에서 오른쪽이 잘린다 → 한 줄을 한 묶음으로 세워 보여 준다 */
+@media(max-width:700px){.prose table.stack,.prose table.stack :is(tbody,tr,td){display:block;width:100%}.prose table.stack thead{display:none}.prose table.stack tr{padding:16px 0;border-bottom:1px solid var(--line)}.prose table.stack td{border:0;padding:2px 0;background:none}.prose table.stack td:first-child{font-weight:700;font-size:16.5px}}

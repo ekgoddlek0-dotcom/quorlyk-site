@@ -1,9 +1,9 @@
 ---
 title: "에너지바우처 신청 대상과 지원 금액: 겨울 난방비 사용법·12월 신청 기한"
 category: money
-image: /assets/img/energy-voucher-eligibility-amount-application-usage-cover.webp
-image_alt: "겨울 난방비 사용법·12월 신청 기한 에너지바우처 신청 대상과 지원 금액"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/energy-voucher-eligibility-amount-application-usage-photo.webp
+image_alt: "벽에 달린 난방기"
+image_credit: "사진: Patrycja Grobelny (Pexels)"
 summary: "겨울 난방비를 지원하는 2026년 에너지바우처는 기초생활수급 자격과 세대원 조건을 함께 충족해야 합니다. 세대당 총 295,200~701,300원이며 12월 31일까지 행정복지센터나 복지로에서 신청합니다."
 description: "2026년 에너지바우처 신청 대상, 세대원 수별 지원 금액, 신청 서류와 사용 기한을 확인합니다. 겨울 난방비를 요금차감과 국민행복카드 중 어떻게 지원받을지, 이사 후 재신청과 다른 연료비 지원의 중복 제한까지 안내합니다. 2026년 11월 15일 확인 기준입니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "신청은 언제까지 어디서 하나요?"
     a: "2026년 12월 31일까지 주민등록상 거주지 행정복지센터 또는 복지로에서 신청할 수 있습니다."
 last_modified_at: 2026-12-24
+image_h: 1067
 ---
 겨울 난방비 에너지바우처, 1인 세대 지원액 295,200원은 매달 받는 돈이 아니라 2026년도 총액입니다. 생계·의료·주거·교육급여 수급자이면서 본인 또는 세대원이 노인·영유아 등 지정 조건에 해당해야 합니다. 지원액은 세대당 총 295,200~701,300원이며 신청은 2026년 12월 31일까지 주민등록상 거주지 행정복지센터 또는 복지로에서 가능합니다. 겨울 사용 기한은 2027년 5월 31일입니다. [정부 신청 안내](https://www.korea.kr/news/policyNewsView.do?newsId=148966678)
 

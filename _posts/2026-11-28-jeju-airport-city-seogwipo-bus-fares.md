@@ -1,9 +1,9 @@
 ---
 title: "제주공항 버스 요금: 제주시내 1,150원, 서귀포행 노선과 승차장"
 category: travel
-image: /assets/img/jeju-airport-city-seogwipo-bus-fares-cover.webp
-image_alt: "제주공항 버스 요금 1,150원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/jeju-airport-city-seogwipo-bus-fares-photo.webp
+image_alt: "제주국제공항 앞 도로"
+image_credit: "사진: 螺钉, CC BY-SA 3.0 (위키미디어 공용), 크기를 맞춰 잘랐습니다"
 summary: "제주공항에서 중앙로·제주시청까지는 365번을 타면 됩니다. 성인 교통카드 요금은 1,150원입니다. 중문관광단지는 5번 출구 앞에서 600번을 타고 서귀포버스터미널은 800번이나 181·182번을 비교해 타면 됩니다. 서귀포행은 하차 정류장에 따라 요금이 달라집니다."
 description: "중앙로·제주시청까지 가는 365번의 성인 교통카드 요금은 1,150원입니다. 중문관광단지는 5번 출구 앞에서 600번을 타고 서귀포버스터미널은 800번과 181·182번의 공항 출발 시각과 구간 요금을 비교해 고르면 됩니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "서귀포버스터미널에는 어떤 버스로 가나요?"
     a: "800번이나 급행 181·182번을 이용할 수 있습니다. 801번은 서귀포환승정류장에 섭니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 제주공항에서 중앙로·제주시청까지 가는 365번의 성인 교통카드 요금은 1,150원입니다. 중문관광단지는 5번 출구 앞에서 600번을 타고 서귀포버스터미널은 800번이나 급행 181·182번을 이용하면 됩니다. 성인 기준 600번은 구간별 1,300~5,500원, 800번은 1,300~5,000원, 급행은 교통카드 2,000~3,000원입니다. 공항에 도착한 뒤 해당 정류장에서 교통카드로 요금을 내고 타면 됩니다. [제주버스 시간표·요금](https://bus.jeju.go.kr/publicTrafficInformation/generalBusSchedule) · [제주국제공항 승차 안내](https://www.airport.co.kr/jeju/cms/frCon/index.do?CONTENTS_NO=2&MENU_ID=100)
 

@@ -1,9 +1,9 @@
 ---
 title: "임신 바우처 100만 원 신청 방법: 임신확인서부터 국민행복카드까지"
 category: baby
-image: /assets/img/pregnancy-medical-voucher-happy-card-application-cover.webp
-image_alt: "임신 바우처 100만 원 신청 방법 100만 원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/pregnancy-medical-voucher-happy-card-application-photo.webp
+image_alt: "초음파 사진과 뜨개 인형"
+image_credit: "사진: Pavel Danilyuk (Pexels)"
 summary: "임신이 확인되면 건강보험에서 진료비 바우처 100만 원(다태아 140만 원)을 국민행복카드로 받습니다. 병원에서 임신 정보를 등록한 뒤 공단·카드사·정부24로 신청하고, 분만예정일(또는 출산일)부터 2년 안에 써야 합니다."
 description: "건강보험 임신·출산 진료비 지원(임신 바우처) 금액, 분만취약지 추가 20만 원, 임신확인서 발급부터 국민행복카드 신청 순서, 쓸 수 있는 곳과 사용 기간을 국민건강보험공단 안내 기준으로 정리했습니다."
 sources:
@@ -22,6 +22,7 @@ related:
 noindex: true
 sitemap: false
 quality_hold: "짧음 1591자, 핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기준일 없음"
+image_h: 1067
 ---
 임신이 확인되면 건강보험에서 임신·출산 진료비를 바우처로 받습니다. 아이 한 명이면 100만 원, 쌍둥이 이상이면 140만 원이고, 신청할 때 분만취약지에 주민등록을 두고 30일 넘게 살고 있으면 20만 원을 더 받습니다. 소득 기준은 없습니다. 건강보험 가입자나 피부양자면 누구나 받을 수 있고, 돈은 국민행복카드에 포인트로 들어옵니다. 순서는 병원에서 임신 확인 → 바우처 신청 → 카드 발급 세 단계입니다.
 

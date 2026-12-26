@@ -1,9 +1,9 @@
 ---
 title: "자동차365 중고차 이력조회 0원: 차주 동의 없이 어디까지 보나"
 category: life
-image: /assets/img/car365-used-car-history-check-cover.webp
-image_alt: "자동차365 중고차 이력조회 0원 0원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/car365-used-car-history-check-photo.webp
+image_alt: "줄지어 세워 둔 자동차"
+image_credit: "사진: Luke Miller (Pexels)"
 summary: "중고차 계약 전 자동차365에서 본인확인을 거치면 차주 동의 없이도 검사 이력과 정비·압류·저당 건수를 무료로 볼 수 있습니다. 개인 매물과 딜러 매물에 맞는 메뉴, 상세 이력이 필요할 때의 확인 순서를 안내합니다."
 description: "차량번호를 받아 자동차365에서 본인확인을 하면 조회 수수료 없이 검사 이력과 정비 횟수, 압류·저당 건수를 확인할 수 있으며, 차주 동의를 받았거나 매매업자 명의로 등록된 차량이라면 해당 조회 메뉴를 이용할 수 있습니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "정비 이력이 비어 있으면 정비하지 않은 건가요?"
     a: "자동차365는 2013년 9월 이후 전송된 통합이력정보를 제공합니다. 그보다 앞선 자료가 비어 있다면 조회 화면만으로 당시 정비 여부를 판단하기 어렵습니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 자동차365 중고차 이력조회에서 차주 동의 없이도 ‘정비 몇 회’는 볼 수 있습니다. 어느 부위를 정비했는지까지 확인하려면 차주가 동의한 조회로 들어가야 합니다. 중고차를 살 사람은 계약금을 보내기 전에 차량번호를 받아 자동차365의 ‘통합이력조회’에서 본인확인을 거쳐 조회할 수 있습니다. **수수료는 0원**이며 비회원도 이용할 수 있습니다. [자동차365 통합이력조회 이용안내](https://www.car365.go.kr/ccpt/schdcar/unityhstry/utztnGuidanceView.do?_menuId=M630202000&moblYn=Y) · [한국교통안전공단 수수료 폐지 안내](https://main.kotsa.or.kr/portal/bbs/report_view.do?bbscSeqn=18610&menuCode=05010200)
 

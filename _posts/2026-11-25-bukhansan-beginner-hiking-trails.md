@@ -1,9 +1,9 @@
 ---
 title: "북한산 초보 등산 코스: 대서문 왕복 1.6km, 입장료와 구파발역 버스"
 category: travel
-image: /assets/img/bukhansan-beginner-hiking-trails-cover.webp
-image_alt: "북한산 초보 등산 코스 1.6km"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/bukhansan-beginner-hiking-trails-photo.webp
+image_alt: "서울 시내 뒤로 보이는 북한산 산줄기"
+image_credit: "사진: MH Jeong (Pexels)"
 summary: "북한산이 처음이라면 구파발역에서 704번 버스로 북한산성입구에 내려 대서문까지 올랐다 돌아오는 왕복 1.6km 코스가 좋습니다. 공원 입장료는 무료이며, 숲길을 더 오래 걷고 싶다면 내시묘역길 3.5km를 고를 수 있습니다."
 description: "구파발역에서 704번 버스를 타고 북한산성입구에 내리면 입장료 없이 대서문 왕복 1.6km나 둘레길 내시묘역길 3.5km를 걸을 수 있으며, 우이령길은 주말과 공휴일에 따로 예약해야 합니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "우이령길은 예약해야 하나요?"
     a: "2026년 4월부터 별도 안내가 있을 때까지 주말과 공휴일에는 예약제로 운영하며, 평일에는 예약 없이 이용할 수 있습니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 11월 북한산 첫 산행은 대서문에서 돌아서면 왕복 1.6km입니다. 북한산국립공원 입장료는 무료이고, 대서문 구간과 둘레길 내시묘역길은 개방 시간에 별도 예약 없이 걸을 수 있습니다. 지하철 3호선 구파발역에서 704번 버스로 갈아타고 북한산성입구에 내리면 두 코스에 접근할 수 있습니다. [서울관광재단 북한산국립공원 안내](https://korean.visitseoul.net/area/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/KOP000369) · [서울시 내시묘역길 교통 안내](https://mediahub.seoul.go.kr/archives/2020039)
 

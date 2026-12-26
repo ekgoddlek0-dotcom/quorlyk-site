@@ -1,9 +1,9 @@
 ---
 title: "내일로 패스 7만 원부터: 12월 기차여행 가격과 좌석 지정"
 category: travel
-image: /assets/img/korail-naeilro-pass-price-seat-reservation-cover.webp
-image_alt: "내일로 패스 7만 원부터 7만 원"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/korail-naeilro-pass-price-seat-reservation-photo.webp
+image_alt: "승강장으로 들어오는 열차와 여행 가방"
+image_credit: "사진: Smiley.toerist, CC BY-SA 4.0 (위키미디어 공용), 크기를 맞춰 잘랐습니다"
 summary: "내일로 패스는 만 29세 이하 선택 3일권이 7만 원, 연령 제한 없는 일반 선택 3일권이 10만 원입니다. 이용 시작 7일 전부터 코레일+에서 구매할 수 있으며, 탑승할 열차의 좌석권이나 입석권도 발권해야 합니다."
 description: "만 29세 이하는 내일로 청년권을 7만 원부터, 연령 제한 없는 일반권은 10만 원부터 이용할 수 있으며, 이용 시작 7일 전부터 코레일+에서 패스를 구매하고 탈 열차의 좌석권이나 입석권을 따로 발권해야 합니다."
 sources:
@@ -38,6 +38,7 @@ faq:
   - q: "지정한 열차를 못 타면 어떻게 하나요?"
     a: "열차 출발 전에 지정권을 반환하면 사용 횟수가 복구됩니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 12월 기차여행에 내일로 패스 7만 원을 결제해도, 탈 열차의 좌석은 아직 정해지지 않습니다. **만 29세 이하 청년권은 선택 3일권 7만 원·연속 7일권 8만 원, 연령 제한 없는 일반권은 각각 10만 원·11만 원**입니다. 이용 시작일 7일 전부터 코레일+에서 구매할 수 있으며, 탑승 전에는 열차별 좌석권이나 입석권을 따로 발권해야 합니다. 2026년 12월 3일 확인 기준입니다. [코레일 요금·예매 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
 

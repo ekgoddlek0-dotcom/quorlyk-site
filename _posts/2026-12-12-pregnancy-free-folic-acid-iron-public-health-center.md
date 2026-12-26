@@ -1,9 +1,9 @@
 ---
 title: "임산부 철분제·엽산제 무료 지원: 철분제는 16주부터"
 category: baby
-image: /assets/img/pregnancy-free-folic-acid-iron-public-health-center-cover.webp
-image_alt: "임산부 철분제·엽산제 무료 지원 16주"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/pregnancy-free-folic-acid-iron-public-health-center-photo.webp
+image_alt: "여러 가지 영양제 알약"
+image_credit: "사진: ready made (Pexels)"
 summary: "보건소에 등록한 임산부는 엽산제와 철분제를 지원받습니다. 엽산제는 임신 전후 3개월, 철분제는 임신 16주부터가 기본 안내이며, 지역마다 지급량과 수령 조건이 다릅니다."
 description: "엽산제는 임신 전후 3개월, 철분제는 임신 16주부터 지원받는 것이 기본 안내입니다. 주소지 보건소 방문과 온라인 택배의 차이, 준비서류와 지역별 지급량을 확인합니다."
 sources:
@@ -40,6 +40,7 @@ faq:
   - q: "늦게 신청해도 지난 기간을 소급해 받나요?"
     a: "횡성군과 광명시 보건소는 지난 기간을 소급해 지원하지 않는다고 안내합니다. 이미 해당 주수가 지났다면 남은 기간에 받을 수 있는 수량을 문의해야 합니다."
 last_modified_at: 2026-12-22
+image_h: 1067
 ---
 임산부 철분제·엽산제는 주소지 보건소에 등록해 무료로 지원받는 현물입니다. 엽산제는 임신 전후 3개월, 철분제는 임신 16주부터가 기본 안내입니다. e보건소가 안내하는 최대 지원량은 각각 3개월분과 5개월분이며, 주소지 보건소 방문 또는 온라인으로 신청합니다. 택배를 선택하면 배송비가 들 수 있고, 지급량과 시기는 지역마다 다릅니다. 아래 내용은 **2026년 12월 12일 확인 기준**입니다. [e보건소 안내](https://www.e-health.go.kr/gh/caSrvcGud/selectParSupGudInfo.do?appFlg=05&menuId=200005)
 

@@ -1,9 +1,9 @@
 ---
 title: "국민취업지원제도 1유형 2유형 차이: 11월 신청 조건과 구직촉진수당"
 category: money
-image: /assets/img/national-employment-support-type1-type2-allowance-cover.webp
-image_alt: "11월 신청 조건과 구직촉진수당 국민취업지원제도 1유형 2유형 차이"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/national-employment-support-type1-type2-allowance-photo.webp
+image_alt: "펼쳐 놓은 수첩과 연필"
+image_credit: "사진: PNW Production (Pexels)"
 summary: "국민취업지원제도 1유형은 구직촉진수당 월 60만원을 기본 6개월 지원하고, 2유형은 취업활동비용을 지원합니다. 소득·재산·취업경험 기준, 청년 특례와 실업급여 종료 후 신청 시점, 고용24 신청 순서를 확인합니다."
 description: "2026년 11월 17일 확인한 국민취업지원제도 1유형·2유형 차이입니다. 구직촉진수당 월 60만원과 부양가족 추가액, 소득·재산·취업경험 요건, 청년 선발형과 졸업예정자 조건, 실업급여 수급자의 제한, 고용24·고용센터 신청 절차를 공식 자료로 안내합니다."
 sources:
@@ -26,6 +26,7 @@ related:
 noindex: true
 sitemap: false
 quality_hold: "핵심 요약 없음, 확인 목록 없음, 자주 묻는 질문 없음, 기한 지남"
+image_h: 1067
 ---
 국민취업지원제도 11월 신청을 알아본다면 먼저 **1유형은 월 60만원씩 기본 6개월, 2유형은 취업활동비용 지원**이라는 차이부터 확인하면 됩니다. 일할 능력과 구직 의사가 있는 사람이 대상이며 소득·재산·취업경험 등에 따라 유형이 결정됩니다. 신청은 상시이며 고용24 또는 거주지 관할 고용센터에서 가능합니다. 생활비 지원이 필요한 구직자는 자신의 조건을 대조해 신청하되 청년은 취업경험이 없어도 1유형을 검토할 수 있습니다.
 

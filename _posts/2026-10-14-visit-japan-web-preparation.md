@@ -1,9 +1,9 @@
 ---
 title: "일본 여행 입국 준비: Visit Japan Web 등록과 QR코드 확인 순서"
 category: travel
-image: /assets/img/visit-japan-web-preparation-cover.webp
-image_alt: "Visit Japan Web 등록과 QR코드 확인 순서 일본 여행 입국 준비"
-image_credit: "제목의 숫자를 옮긴 그림입니다(쿼릭). 근거 자료는 글 끝 출처에 있습니다."
+image: /assets/img/visit-japan-web-preparation-photo.webp
+image_alt: "도쿄 국제공항 건물 앞"
+image_credit: "사진: Jeffry Surianto (Pexels)"
 summary: "Visit Japan Web 등록 전에 준비할 자료와 입력 순서, 공항에서 확인할 QR코드, 유료 대행 사이트 주의점을 정리했습니다."
 description: "일본 디지털청과 세관의 공식 안내를 바탕으로 Visit Japan Web 계정·여권·여행 일정 등록 및 전자 세관신고 순서를 확인하세요."
 sources:
@@ -38,6 +38,7 @@ faq:
     a: "Visit Japan Web은 무료이며 세관 전자신고 절차 자체를 위해 세관에 수수료를 낼 필요는 없습니다. 반입 물품에는 세금이 부과될 수 있습니다."
   - q: "전자신고를 못 하면 어떻게 하나요?"
     a: "기존 종이 세관신고서를 사용할 수 있으며 공식 페이지에 한국어 양식이 있습니다. 현장 직원에게 가능한 절차를 확인하세요."
+image_h: 1067
 ---
 일본 여행을 준비하면서 Visit Japan Web 계정만 만들고 등록을 마쳤다고 생각하기 쉽습니다. 계정 생성, 여권 정보 입력, 이번 여행 등록, 신고 내용 확인은 서로 다른 단계입니다. 출발 전에 이번 일정에 맞는 정보를 넣고 QR코드를 표시할 수 있는지까지 확인해 두면 공항에서 다시 입력하는 일을 줄일 수 있습니다.
 

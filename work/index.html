@@ -5,8 +5,7 @@ description: "음식점, 카페, 펜션, 꽃집, 미용실, 학원, 병원, 운�
 permalink: /work/
 sitemap: true
 ---
-{% assign K = site.data.kinds %}{% capture gl %}{% for k in K %}{{ k[1].name }}{% endfor %}{% endcapture %}
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{% for k in K %}{% if k[1].q != "" %}family={{ k[1].q }}&{% endif %}{% endfor %}display=swap&text={{ gl | strip | url_encode }}">
-<section class="sec dark wall" id="work"><div class="w"><div class="wh"><h1>업종마다<br>다르게 만듭니다</h1><p class="ld">모두 눌러서 직접 써 보실 수 있는 견본입니다. 가게 이름과 값은 가상입니다.</p></div>
+{% assign K = site.data.kinds %}
+<section class="sec wall wl mist" id="work"><div class="w"><div class="wh"><h1>업종마다<br>다르게 만듭니다</h1><p class="ld">모두 눌러서 직접 써 보실 수 있는 견본입니다. 가게 이름과 가격은 가상입니다.</p></div>
 {% include wall.html from="work" %}</div></section>
 <section class="sec"><div class="w wn"><h2>우리 가게는<br>어떻게 나올까요?</h2><p class="ld">상호와 하는 일만 적어 주시면 실제로 열리는 시안을 먼저 보내 드립니다. 마음에 드실 때만 결제하세요.</p><a class="b" href="/#start" data-ev="work_cta">무료 시안 받기</a></div></section>

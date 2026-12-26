@@ -41,14 +41,6 @@ sitemap: false
 
 {% include channels.html source="hub" medium="hub" content="hub" shop=true %}
 
-{% if site.newsletter_on %}
-<div class="hub-sub">
-  <p class="label">무료 뉴스레터 · {{ site.newsletter_name | default: "쿼릭 생활정보" }}</p>
-  <p><b>매주 토요일, 그 주에 바뀐 돈·생활 정보만.</b> 지원금·세금·대출에서 실제로 달라진 것만 골라 보냅니다.</p>
-  <a class="btn btn-primary" href="{{ site.newsletter_url }}?utm_source=hub&amp;utm_medium=hub&amp;utm_campaign=cross" rel="noopener">무료로 구독하기<i class="ph ph-arrow-right"></i></a>
-</div>
-{% endif %}
-
 <p class="hub-fine">쿼릭은 지원금·세금·연금 같은 돈 정보와 생활 절차를 공공기관 자료로 확인해 정리합니다. 이 페이지의 글은 일반 정보이며 개인별 세무·법률 상담이 아닙니다. <a href="{{ '/about/' | relative_url }}">소개</a> · <a href="{{ '/editorial/' | relative_url }}">편집 원칙</a></p>
 
 <script>
