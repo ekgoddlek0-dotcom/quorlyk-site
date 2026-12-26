@@ -34,7 +34,7 @@
   </div>
 </header>
 
-<main id="main"><!--email_off-->{{ content }}<!--/email_off--></main>{% comment %}12-26 클라우드플레어가 메일 주소를 없는 주소(/cdn-cgi/…, 404)로 바꿔치기하던 것을 본문 전체에서 끈다{% endcomment %}
+<main id="main"><!--email_off-->{{ content | remove: '<!--email_off-->' | remove: '<!--/email_off-->' }}<!--/email_off--></main>{% comment %}12-26 클라우드플레어가 메일 주소를 없는 주소(/cdn-cgi/…, 404)로 바꿔치기하던 것을 본문 전체에서 끈다{% endcomment %}
 
 <footer class="foot">
   <div class="foot-in">

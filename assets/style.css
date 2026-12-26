@@ -158,6 +158,7 @@ body { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); }
 .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   font-size: 14px; color: var(--muted); }
 .meta span { display: inline-flex; align-items: center; gap: 6px; }
+.ad-note { margin: 16px 0 0; font-size: 14.5px; color: var(--ink-2); }
 .verified { display: flex; gap: 12px; align-items: flex-start; margin: 22px 0 0; padding: 16px 18px; background: var(--surface);
   border: 1px solid var(--line); border-left: 4px solid var(--hi); border-radius: var(--r-s); color: var(--ink-2); font-size: 14.5px;
   line-height: 1.65; text-decoration: none; }
