@@ -1,0 +1,13 @@
+---
+layout: sales
+biz: all
+title: "홈페이지 제작 안내, 업종별 8가지와 지역별 10곳 | 쿼릭"
+description: "병원, 회사, 펜션처럼 업종마다 꼭 들어가야 하는 내용과, 부산·제주·인천 등 지역마다 손님이 실제로 찾는 말을 정리했습니다."
+permalink: /homepage/
+---
+{% assign B = site.data.biz %}{% assign A = site.data.area %}{% assign V = site.data.areavol %}
+<section class="sec hub"><div class="w"><h1>업종과 지역에 따라<br>넣을 내용이 다릅니다</h1><p class="ld">우리 가게와 가까운 것을 골라 보세요. 들어갈 내용과 견본, 요금을 한 화면에서 보실 수 있습니다.</p>
+<h2>업종으로 찾기</h2><ul class="hb">{% for x in B %}{% assign k = x[0] %}<li><a href="{% if k == 'landing' or k == 'renewal' %}/{{ k }}/{% else %}/homepage/{{ k }}/{% endif %}"><b>{{ x[1].biz }}</b><span>{% for r in x[1].rows %}{{ r[0] }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></a></li>{% endfor %}</ul></div></section>
+<section class="sec soft hub"><div class="w"><h2>지역으로 찾기</h2><p class="ld">네이버에서 사람들이 실제로 찾는 횟수를 재서, 그 지역에서 많이 찾는 업종으로 견본을 만들었습니다.</p>
+<ul class="ar">{% for x in A %}{% assign k = x[0] %}<li><a href="/homepage/{{ k }}/"><span class="im"><img src="/assets/w/{{ k }}.webp?v={{ site.data.shots.v }}" width="1280" height="850" alt="{{ x[1].city }} {{ x[1].biz }} 홈페이지 견본" loading="lazy" decoding="async"></span><b>{{ x[1].city }}</b><span>{{ x[1].biz }} 견본. {% for w in V[k] %}{% if w[3] == 1 %}{{ w[0] }} 한 달 {{ w[1] }}번{% break %}{% endif %}{% endfor %}</span></a></li>{% endfor %}</ul>
+<p class="nt">목록에 없는 지역도 똑같이 만들어 드립니다. 상담과 시안, 고치기를 모두 메일로 하기 때문입니다.</p><a class="b" href="/#start" data-ev="hub_cta">무료 시안 받기</a></div></section>

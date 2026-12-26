@@ -1,0 +1,29 @@
+# 쿼릭 허브에 붙는 도구 명부 — 여기 없는 도구는 /tools/ 아래에 화면을 만들 수 없다(도구/새도구/새도구.py 와 배포관문이 막는다). 설계: AI-BUSINESS-EMPIRE/01-STRATEGY/HUB-ARCHITECTURE.md
+# state: main 지금 파는 두 상품 · free 무료 양식(두 상품으로 이어 주는 길) · old 멈춘 옛 도구(검색 제외) · plan 조사만 함 · live 파는 새 도구
+# 새 도구는 네 칸(pain·cost·preview·inflow)의 숫자가 기준을 넘어야 만들 수 있다. 돈이 드는 것은 대표님이 '승인: 날짜' 를 주신 뒤에만 live.
+home: {name: 홈페이지 제작, path: /, state: main}
+auto: {name: 업무 자동화, path: /auto/, state: main}
+quote: {name: 견적서 양식, path: /quote/, state: free}
+statement: {name: 거래명세서 양식, path: /statement/, state: free}
+order: {name: 발주서 양식, path: /order/, state: free}
+baby-benefit: {name: 아기 지원금 계산, path: /tools/baby-benefit/, state: old}
+seller-cs: {name: 셀러 답변 문구, path: /tools/seller-cs/, state: old}
+hook-grader: {name: 제목 점수, path: /tools/hook-grader/, state: old}
+# 조사한 후보 — 숫자와 출처는 AI-BUSINESS-EMPIRE/02-BUSINESSES/2026-12-26-신사업후보-명화액자-증명사진.md
+pet-art:
+  name: 반려동물·아기 사진 명화 액자
+  path: /tools/pet-art/
+  state: plan
+  pain: {who: 반려동물 보호자와 아기 부모, want: 우리 아이만의 선물과 기념, proof: 강아지초상화, monthly: 120}
+  cost: {price: 39000, unit: 12100}
+  preview: {unit: 90, buy_rate: 0.03}
+  inflow: {way: 네이버 검색, monthly: 240}
+id-photo:
+  name: AI 증명사진
+  path: /tools/id-photo/
+  state: plan
+  pain: {who: 취업 준비생, want: 사진관 비용과 시간 줄이기, proof: AI증명사진, monthly: 2390}
+  cost: {price: 4900, unit: 700}
+  preview: {unit: 90, buy_rate: 0.03}
+  inflow: {way: 네이버 검색, monthly: 2390}
+  stop: 여권과 주민등록증에 쓸 수 없고 제출을 금지하는 채용 공고가 있다

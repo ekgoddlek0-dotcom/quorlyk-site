@@ -1,9 +1,14 @@
 {
  "h": {
   "beauty": 1699,
+  "busan": 1900,
   "cafe": 1684,
+  "changwon": 1900,
+  "cheonan": 1900,
   "clinic": 1889,
   "clinic-mt": 1131,
+  "daegu": 1900,
+  "daegu-m2": 1169,
   "factory": 2047,
   "fitness": 1845,
   "fitness-m2": 1169,
@@ -11,13 +16,21 @@
   "flower": 1866,
   "food": 2484,
   "goods": 2299,
+  "gwangju": 1900,
+  "gwangju-m2": 1169,
+  "gwangju-m3": 1169,
+  "hwaseong": 1900,
+  "incheon": 1900,
   "interior": 2737,
+  "jeju": 1900,
+  "jeonju": 1886,
   "office": 1566,
   "office-m2": 1169,
   "pet": 2258,
   "repair": 1703,
   "stay": 1297,
-  "study": 2500
+  "study": 2500,
+  "wonju": 1900
  },
- "v": "35b514f9"
+ "v": "b4d7ccb0"
 }

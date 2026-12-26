@@ -12,6 +12,7 @@
 - [홈페이지 제작과 무료 시안 신청](https://quorlyk.com/)
 - [엑셀 업무 자동화, 정산 파일 바로 해 보기](https://quorlyk.com/auto/)
 - [병원 홈페이지](https://quorlyk.com/homepage/hospital/), [기업 홈페이지](https://quorlyk.com/homepage/company/), [펜션 홈페이지](https://quorlyk.com/homepage/pension/), [학원 홈페이지](https://quorlyk.com/homepage/academy/), [인테리어 홈페이지](https://quorlyk.com/homepage/interior/), [법률·세무 홈페이지](https://quorlyk.com/homepage/law/)
+- [업종별·지역별 전체](https://quorlyk.com/homepage/): 지역마다 네이버에서 실제로 찾는 횟수와 그 지역 업종으로 만든 견본. [부산](https://quorlyk.com/homepage/busan/), [제주](https://quorlyk.com/homepage/jeju/), [인천](https://quorlyk.com/homepage/incheon/), [전주](https://quorlyk.com/homepage/jeonju/), [대구](https://quorlyk.com/homepage/daegu/), [창원](https://quorlyk.com/homepage/changwon/), [광주](https://quorlyk.com/homepage/gwangju/), [천안](https://quorlyk.com/homepage/cheonan/), [화성](https://quorlyk.com/homepage/hwaseong/), [원주](https://quorlyk.com/homepage/wonju/)
 - [랜딩페이지 제작](https://quorlyk.com/landing/), [홈페이지 리뉴얼](https://quorlyk.com/renewal/)
 - 무료 도구(가입 없음): [견적서 양식](https://quorlyk.com/quote/), [거래명세서 양식](https://quorlyk.com/statement/), [발주서 양식](https://quorlyk.com/order/)
 - [소개하고 결제 금액의 10% 받기](https://quorlyk.com/partner/)

@@ -1,0 +1,9 @@
+---
+layout: sales
+---
+{% comment %}새 도구가 함께 쓰는 틀(2026-12-26 설계). 만지는 칸만 도구마다 다르고 나머지(가격, 고치기, 결정 바, 신청, 질문)는 두 상품과 같은 약속을 쓴다. 만드는 법: 도구/새도구/새도구.py 만들기 이름{% endcomment %}
+{% assign t = site.data.tools[page.tool] %}{% assign won = t.cost.price | append: "" %}{% capture price %}{% if won.size > 6 %}{{ won | slice: 0, 1 }},{{ won | slice: 1, 3 }},{{ won | slice: 4, 3 }}{% elsif won.size > 5 %}{{ won | slice: 0, 3 }},{{ won | slice: 3, 3 }}{% elsif won.size > 4 %}{{ won | slice: 0, 2 }},{{ won | slice: 2, 3 }}{% else %}{{ won | slice: 0, 1 }},{{ won | slice: 1, 3 }}{% endif %}{% endcapture %}
+<section class="sec wl" id="try"><div class="w"><h1 style="font-size:clamp(36px,4.4vw,60px)">{{ page.h1 }}</h1><p class="ld">{{ page.lead }} 가입하지 않아도 되고, {{ page.made }}부터 먼저 보여 드립니다.</p>{{ content }}</div></section>
+<section class="sec must m-tt soft"><div class="w"><h2>결제하시면<br>받으시는 것</h2><ul>{% for x in page.rows %}<li><b>{{ x[0] }}</b><span>{{ x[1] }}</span></li>{% endfor %}<li><b>가격</b><span>{{ price }}원. 보신 뒤에 마음에 드실 때만 결제하세요</span></li></ul></div></section>
+<section class="sec"><div class="w fq"><h2>자주 묻는 <br>질문</h2><div>{% for x in page.faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ x[0] }}</summary><p>{{ x[1] }}</p></details>{% endfor %}</div></div></section>
+{% include decide.html price=price %}

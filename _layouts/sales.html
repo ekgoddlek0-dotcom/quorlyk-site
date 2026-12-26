@@ -20,10 +20,10 @@
 {% endif %}<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/q.css?v={{ site.time | date: '%s' }}">
-{% if page.biz or page.doc %}<link rel="stylesheet" href="/assets/biz.css?v={{ site.time | date: '%s' }}">{% endif %}
+{% if page.biz or page.doc or page.tool %}<link rel="stylesheet" href="/assets/biz.css?v={{ site.time | date: '%s' }}">{% endif %}
 {{ page.head }}
 </head>
-<body class="p-{{ page.biz | default: page.doc | default: page.name | replace: '.html', '' | replace: '.md', '' }}">
+<body class="p-{{ page.biz | default: page.doc | default: page.tool | default: page.name | replace: '.html', '' | replace: '.md', '' }}{% if page.look %} p-{{ page.look }}{% endif %}">
 <a class="skip" href="#main">본문으로</a>
 <header class="hd{% if kk or page.stage %} on{% endif %}"><div class="w"><a class="lg" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="26" height="26"><path d="M50 20a30 30 0 1 0 0 60h30V50a30 30 0 0 0-30-30Zm0 15a15 15 0 1 1 0 30a15 15 0 0 1 0-30Z" fill="#16181b" fill-rule="evenodd"/><rect x="65" y="65" width="15" height="15" fill="#d9301a"/></svg>쿼릭</a>
 <nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a></nav>
@@ -32,7 +32,7 @@
 <main id="main">{{ content }}</main>
 <footer class="ft"><div class="w">
 <nav aria-label="만드는 것"><b>만드는 것</b><a href="/work/">견본 홈페이지 14개</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
-<nav aria-label="업종별"><b>업종별</b><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/homepage/pension/">펜션 홈페이지</a><a href="/homepage/academy/">학원 홈페이지</a><a href="/homepage/interior/">인테리어 홈페이지</a><a href="/homepage/law/">법률·세무 홈페이지</a></nav>
+<nav aria-label="업종별"><b>업종별</b><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/homepage/pension/">펜션 홈페이지</a><a href="/homepage/academy/">학원 홈페이지</a><a href="/homepage/interior/">인테리어 홈페이지</a><a href="/homepage/law/">법률·세무 홈페이지</a><a href="/homepage/">업종별·지역별 전체</a></nav>
 <nav aria-label="무료 양식"><b>무료 양식</b><a href="/quote/">견적서</a><a href="/statement/">거래명세서</a><a href="/order/">발주서</a><a href="/info/">생활정보 글</a></nav>
 <nav aria-label="쿼릭"><b>쿼릭</b><a href="/about/">쿼릭 소개</a><a href="/contact/">문의</a><a href="/partner/">소개하고 10% 받기</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a></nav>
 <span class="big" aria-hidden="true">쿼릭</span>

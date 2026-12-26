@@ -11,20 +11,7 @@ layout: sales
 </div></section>
 <section class="sec must m-{{ b.v }}"><div class="w"><h2>꼭 들어가야<br>하는 내용</h2>{% if b.v == "an" %}<div class="fr" aria-hidden="true"><img src="/assets/w/{{ b.kind }}-m.webp?v={{ site.data.shots.v }}" width="540" height="1169" alt="" loading="lazy"></div>{% elsif b.v == "ph" %}<div class="pt" aria-hidden="true"><img src="/assets/p/{{ b.kind }}-{{ b.pic }}.webp" width="1240" height="1654" alt="" loading="lazy"></div>{% endif %}<ul>{% for x in b.rows %}<li><b>{{ x[0] }}</b><span>{{ x[1] }}</span></li>{% endfor %}</ul></div></section>
 <section class="sec soft"><div class="w"><h2>이렇게 적으시면<br>이렇게 나옵니다</h2><div class="tr2 aft"><div class="memo"><p>{{ b.raw }}</p></div><dl>{% for x in b.after %}<div><dt>{{ x[0] }}</dt><dd>{{ x[1] }}</dd></div>{% endfor %}</dl></div></div></section>
-<section class="sec" id="price"><div class="w"><h2>요금</h2><p class="ld">시안을 보시기 전에는 어떤 비용도 없습니다.</p><div class="pr">
-<a class="ro" href="#start" data-ev="plan_1"><b>한 페이지</b><ul><li>아래로 내려 보는 한 장짜리 홈페이지</li><li>글쓰기와 사진 넣기, 전화·카카오톡·예약 버튼</li><li>결제 뒤 수정 3번, 3일</li></ul><strong>390,000<small>원</small></strong></a>
-<a class="ro" href="#start" data-ev="plan_2"><b>여러 페이지</b><ul><li>소개, 하는 일, 사례, 오시는 길까지 다섯 장</li><li>문의가 오면 메일로 도착, 페이지마다 검색용 제목과 설명</li><li>결제 뒤 수정 5번, 7일</li></ul><strong>790,000<small>원</small></strong></a>
-<a class="ro" href="#start" data-ev="plan_3"><b>접수와 장부까지</b><ul><li>'여러 페이지' 구성을 모두 포함</li><li>예약이나 주문이 엑셀 장부로 자동 정리, 새 접수가 오면 바로 알림</li><li>결제 뒤 수정 5번, 14일</li></ul><strong>1,490,000<small>원</small></strong></a></div></div></section>
+{% include price-home.html %}
 <section class="sec soft"><div class="w fq"><h2>자주 묻는 <br>질문</h2><div>{% for x in b.faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ x[0] }}</summary><p>{{ x[1] }}</p></details>{% endfor %}</div></div></section>
-<section class="sec st" id="start"><div class="w go"><div><h2>이름과 <nobr>하는 일만</nobr><br>알려 주세요</h2><p class="ld">띄어쓰기도 맞춤법도 신경 쓰지 마세요. 자세히 적어 주실수록 시안이 정확해집니다.</p></div>
-<form id="f-lead" data-lead="홈페이지 시안" data-done="신청이 들어왔습니다" data-msg="보통 한 시간 안에 {메일} 로 시안 주소가 도착합니다. 안 보이면 스팸함도 확인해 주세요.">
-<label>가게나 회사 이름<input name="상호" maxlength="30" required autocomplete="organization"></label>
-<label>업종<input name="업종" maxlength="30" required value="{% unless page.biz == 'landing' or page.biz == 'renewal' %}{{ b.biz }}{% endunless %}" placeholder="예: 고깃집, 네일샵, 영어학원"></label>
-<label class="f">하는 일과 자랑할 점<textarea name="고민" maxlength="800" required placeholder="예: {{ b.raw }}"></textarea></label>
-<label>지역<input name="지역" maxlength="30" placeholder="예: 서울 망원동"></label>
-<label>지금 쓰는 주소<input name="채널" maxlength="200" placeholder="홈페이지, 인스타, 플레이스"></label>
-<label>시안 받을 메일<input name="이메일" type="email" required autocomplete="email"></label>
-<label>연락처 (안 적으셔도 됩니다)<input name="연락처" maxlength="20" autocomplete="tel" inputmode="tel"></label>
-<label class="ck f"><input type="checkbox" required><span>시안을 만들고 보내는 데만 쓰는 것에 동의합니다. 적어 주신 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. 시안은 주소를 아는 누구나 볼 수 있으니 공개하기 싫은 내용은 <nobr>빼 주세요</nobr>. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
-<button class="b f">무료 시안 받기</button></form></div></section>
+{% if page.biz == "landing" or page.biz == "renewal" %}{% assign kindname = "" %}{% else %}{% assign kindname = b.biz %}{% endif %}{% include lead-home.html biz=kindname raw=b.raw %}
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":{{ page.title | split: " | " | first | jsonify }},"serviceType":"홈페이지 제작","areaServed":"KR","provider":{"@type":"Organization","name":"쿼릭","url":"https://quorlyk.com"},"offers":[{"@type":"Offer","name":"한 페이지","price":390000,"priceCurrency":"KRW"},{"@type":"Offer","name":"여러 페이지","price":790000,"priceCurrency":"KRW"},{"@type":"Offer","name":"접수와 장부까지","price":1490000,"priceCurrency":"KRW"}]},{"@type":"FAQPage","mainEntity":[{% for x in b.faq %}{"@type":"Question","name":{{ x[0] | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ x[1] | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}]}</script>
