@@ -10,7 +10,7 @@
 {% if page.noindex %}<meta name="robots" content="noindex,nofollow">{% endif %}
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="쿼릭">
 <meta property="og:title" content="{{ page.title }}"><meta property="og:description" content="{{ page.description }}">
-<meta property="og:url" content="{{ site.url }}{{ page.url }}"><meta property="og:image" content="{{ site.url }}/assets/w/{% if page.doc %}og-{{ page.doc }}{% else %}og{% endif %}.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}"><meta property="og:image" content="{{ site.url }}/assets/w/share-{% if page.doc %}{{ page.doc }}{% elsif page.url == "/auto/" %}auto{% else %}home{% endif %}.jpg?v={{ site.data.shots.v }}"><meta name="twitter:card" content="summary_large_image">
 {% assign kk = page.kind | default: site.data.biz[page.biz].kind %}{% assign T = site.data.kinds[kk] %}<meta name="theme-color" content="{% if kk or page.stage %}#ece7df{% else %}#ffffff{% endif %}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {% include analytics.html %}
