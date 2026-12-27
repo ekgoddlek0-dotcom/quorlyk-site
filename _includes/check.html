@@ -1,0 +1,12 @@
+<section class="sec {{ include.bg }}" id="check"><div class="w"><h2>손으로 하는 일에<br>매달 몇 시간을 쓰세요?</h2><p class="ld">세 가지만 고르시면 바로 나옵니다. 30초면 됩니다.</p>
+<div class="cq" id="cq"><div class="qs">
+<fieldset><legend>가장 번거로운 일</legend><div>{% assign v = "정산 엑셀 정리,주문·재고 정리,견적서·명세서 쓰기,예약·문의 답하기" | split: "," %}{% for x in v %}<label><input type="radio" name="cw" value="{{ forloop.index0 }}"><span>{{ x }}</span></label>{% endfor %}</div></fieldset>
+<fieldset><legend>얼마나 자주</legend><div>{% assign v = "매일,일주일에 두세 번,일주일에 한 번,한 달에 한 번" | split: "," %}{% for x in v %}<label><input type="radio" name="cf" value="{{ forloop.index0 }}"><span>{{ x }}</span></label>{% endfor %}</div></fieldset>
+<fieldset><legend>한 번에 걸리는 시간</legend><div>{% assign v = "10분,30분,1시간,2시간" | split: "," %}{% for x in v %}<label><input type="radio" name="cm" value="{{ forloop.index0 }}"><span>{{ x }}</span></label>{% endfor %}</div></fieldset></div>
+<div class="qr" id="cr"><div class="mo" aria-hidden="true">{% for i in (1..20) %}<i></i>{% endfor %}</div><p class="mt" aria-hidden="true">한 달 근무일 20일</p>
+<div aria-live="polite"><p class="big" id="cb">세 가지를 고르시면 여기에 시간이 나옵니다</p><p id="cs"></p></div>
+<p class="go2"><a class="b" id="cg" href="{% if page.url == '/' %}#start{% else %}/#start{% endif %}" data-ev="check_home" hidden>무료 시안 받기</a><a class="tx" id="ct" href="/quote/" data-ev="check_free" hidden></a></p>
+<form id="f-check" data-lead="업무 자동화 상담" data-done="잘 받았습니다" data-msg="보통 한 시간 안에 {메일} 로 작업 범위표와 견적서가 도착합니다. 쓰시는 엑셀은 고객 이름과 전화번호를 지우고 그 메일에 답장으로 붙여 주세요." hidden><input type="hidden" name="고민">
+<label>작업 범위표를 받으실 메일<input name="이메일" type="email" required autocomplete="email"></label>
+<label class="ck"><input type="checkbox" required><span>범위표를 만들고 보내는 데만 쓰는 것에 동의합니다. 적어 주신 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
+<button class="b">무료 범위표 받기</button></form></div></div></div></section>

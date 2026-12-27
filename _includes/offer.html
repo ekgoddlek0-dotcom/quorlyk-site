@@ -1,0 +1,6 @@
+{% assign o = site.data.offer %}{% if o.left > 0 %}<section class="sec" id="first3"><div class="w of"><div><h2>첫 세 곳은<br>{{ o.price }}원에<br>만들어 드립니다</h2><p class="ld">아직 보여 드릴 실제 사례가 없습니다. 그래서 첫 세 곳은 한 페이지 홈페이지를 절반 가격에 만듭니다. 시안을 먼저 보시고, 마음에 드실 때만 결제하세요.</p><p class="oa"><a class="b" href="#start" data-ev="offer">무료 시안 먼저 보기</a></p></div>
+<dl class="pa"><div class="n"><dt>남은 자리</dt><dd><b>{{ o.left }}곳</b><p>입금이 확인된 순서대로 받습니다</p></dd></div>
+<div><dt>드리는 것</dt><dd>한 페이지 홈페이지. 들어가는 내용과 수정 횟수는 정가와 똑같습니다.</dd></div>
+<div><dt>부탁드리는 것</dt><dd>완성된 홈페이지를 제작 사례로 소개하게 해 주세요. 써 보신 이야기도 솔직하게 적어 주세요.</dd></div>
+<div><dt>후기 표시</dt><dd>할인받고 쓴 후기라고 함께 적습니다. 아쉬운 점도 그대로 싣습니다.</dd></div>
+<div><dt>네 번째 손님부터</dt><dd>{{ o.full }}원입니다.</dd></div></dl></div></section>{% endif %}
