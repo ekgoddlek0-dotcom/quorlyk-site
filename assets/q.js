@@ -60,7 +60,7 @@ $$("form[data-lead]").forEach(function(f){var began=0;f.addEventListener("input"
   f.addEventListener("submit",function(e){e.preventDefault();var fd=new FormData(f),id=oid(),btn=$("button",f),txt=btn.textContent,mail=one(fd.get("이메일"));
     var L=["주문번호: "+id,"상품: "+(f.dataset.item||"대행"),"구성: "+f.dataset.lead,"금액: 0","이름: "+(one(fd.get("이름"))||one(fd.get("상호"))||"사장"),"이메일: "+mail];
     ["연락처","상호","업종","지역","고민","채널","시안","선택","결제방법"].forEach(function(k){var v=one(fd.get(k));if(v)L.push(k+": "+v.slice(0,900))});
-    L.push("결제: 무료","유입: "+(from.concat([f.id]).join(" / ")));btn.disabled=true;btn.textContent="보내는 중입니다";
+    L.push("결제: 무료","유입: "+(from.concat([location.pathname,f.id]).join(" / ")));btn.disabled=true;btn.textContent="보내는 중입니다";
     window.quorlykSend(L).then(function(){ev("generate_lead",{form_id:f.id});var x=document.createElement("div");x.className="done f";x.setAttribute("role","status");
       x.innerHTML='<b></b><p class="m"></p><p class="n"></p>';$("b",x).textContent=f.dataset.done||"신청이 들어왔습니다";$(".m",x).textContent=(f.dataset.msg||"").replace("{메일}",mail);$(".n",x).textContent="신청번호 "+id;
       if(f.dataset.after){var t=document.getElementById(f.dataset.after);if(t){var c=t.content.cloneNode(true);$$("[data-v]",c).forEach(function(n){var k=n.dataset.v;n.textContent=k==="번호"?id:one(fd.get(k))});x.appendChild(c)}}

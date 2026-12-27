@@ -1,4 +1,4 @@
-// 견적서·거래명세서·발주서 만들기 — 화면 안에서만 계산한다(보내는 곳 없음)
+// 견적서·거래명세서·발주서 만들기 — 화면 안에서만 계산한다(보내는 곳 없음). 서류를 받으면 다음 할 일을 보여 주고, 적어 둔 상호만 시안 신청 칸에 옮긴다(보내기는 손님이 누를 때만)
 (function(){
 var R=document.querySelector(".dt"),T=R.dataset.doc,$=function(s){return document.querySelector(s)},won=function(n){return Math.round(n).toLocaleString("ko-KR")},num=function(v){return parseFloat(String(v).replace(/[^\d.\-]/g,""))||0};
 var D={quote:["견적서","아래와 같이 견적합니다","공급자","견적 금액"],statement:["거래명세서","아래와 같이 거래하였음을 확인합니다","공급자","합계 금액"],order:["발주서","아래와 같이 발주합니다","발주자","발주 금액"]}[T];
@@ -22,11 +22,14 @@ document.querySelectorAll(".dt [data-k]").forEach(function(e){if(e.dataset.s!=nu
 var n=new Date();$('[data-k="date"]').value=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");
 $("#mk").addEventListener("change",draw);
 $("#add").addEventListener("click",function(){var r=["",1,0];r.touched=1;I.push(r);items();draw();var L=document.querySelectorAll("#items div");L[L.length-1].firstChild.focus()});
-$("#pdf").addEventListener("click",function(){var t=document.title;document.title=D[0]+(val("to")?"_"+val("to"):"")+"_"+val("date");print();document.title=t});
+$("#pdf").addEventListener("click",function(){var t=document.title;document.title=D[0]+(val("to")?"_"+val("to"):"")+"_"+val("date");print();document.title=t;next()});
 $("#xls").addEventListener("click",function(){var c=calc(),a=[[D[0]],[],["날짜",val("date"),"",D[2],val("me")],[T==="order"?"받는 곳":"받는 분",val("to"),"","등록번호",val("biz")],["","","","대표",val("ceo")],["","","","전화",val("tel")],["","","","주소",val("addr")],[],["품목","수량","단가","공급가액","세액"]],n0=a.length+1;
   c.rows.forEach(function(x){a.push([x.이름,x.수량,x.단가,x.공급가,x.세액])});var n1=a.length;a.push(["합계","","",c.공급,c.세],[D[3],"","","",c.합],["비고",val("memo")]);if($("#mk").checked)a.push([],[MK]);var w=XLSX.utils.aoa_to_sheet(a),v=val("vat");
   for(var i=n0;i<=n1;i++){var A="B"+i+"*C"+i;w["D"+i].f=v==="inc"?"ROUND("+A+"/1.1,0)":A;w["E"+i].f=v==="sep"?"ROUND(D"+i+"*0.1,0)":v==="inc"?A+"-D"+i:"0"}
   w["D"+(n1+1)].f="SUM(D"+n0+":D"+n1+")";w["E"+(n1+1)].f="SUM(E"+n0+":E"+n1+")";w["E"+(n1+2)].f="D"+(n1+1)+"+E"+(n1+1);["C","D","E"].forEach(function(k){for(var i=n0;i<=n1+2;i++)if(w[k+i])w[k+i].z="#,##0"});
-  w["!cols"]=[{wch:28},{wch:14},{wch:13},{wch:15},{wch:18}];w["!merges"]=[{s:{r:0,c:0},e:{r:0,c:4}}];var b=XLSX.utils.book_new();XLSX.utils.book_append_sheet(b,w,D[0]);XLSX.writeFile(b,D[0]+(val("to")?"_"+val("to"):"")+".xlsx")});
+  w["!cols"]=[{wch:28},{wch:14},{wch:13},{wch:15},{wch:18}];w["!merges"]=[{s:{r:0,c:0},e:{r:0,c:4}}];var b=XLSX.utils.book_new();XLSX.utils.book_append_sheet(b,w,D[0]);XLSX.writeFile(b,D[0]+(val("to")?"_"+val("to"):"")+".xlsx");next()});
+function fill(){var f=$("#f-lead");if(f&&!f.elements["상호"].value)f.elements["상호"].value=val("me").slice(0,30)}
+function next(){fill();$("#nx").hidden=false}
+document.querySelectorAll('a[href="#start"]').forEach(function(a){a.addEventListener("click",fill)});
 items();draw();
 })();
