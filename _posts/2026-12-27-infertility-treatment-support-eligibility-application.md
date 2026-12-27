@@ -34,7 +34,7 @@ faq:
   - q: "시술을 시작한 뒤에도 신청할 수 있나요?"
     a: "지원결정통지서 발급 전 시작한 시술은 소급 지원이 제한됩니다. 시술 전에 주소지 보건소나 온라인으로 신청해야 합니다."
 related:
-  - "/pregnant-eco-friendly-produce-box-2026/"
+  - "/pregnancy-free-folic-acid-iron-public-health-center/"
   - "/spouse-childbirth-leave-split-benefit-guide/"
   - "/infant-health-dental-checkup-schedule-booking/"
 ---
@@ -89,7 +89,7 @@ related:
 - [기장군보건소: 난임부부 지원사업 바로가기 →](https://www.gijang.go.kr/health/index.gijang?menuCd=DOM_000000402001002001)
 
 같이 보면 좋은 글:
-- [임산부 친환경농산물 꾸러미 24만 원: 12월 15일까지 주문하는 법](/pregnant-eco-friendly-produce-box-2026/)
+- [임산부 철분제·엽산제 무료 지원: 철분제는 16주부터](/pregnancy-free-folic-acid-iron-public-health-center/)
 - [배우자 출산휴가 20일, 4번으로 나눠 쓰는 방법과 급여 신청](/spouse-childbirth-leave-split-benefit-guide/)
 - [영유아 건강검진 시기표: 생후 14일부터 구강검진 예약까지](/infant-health-dental-checkup-schedule-booking/)
 
