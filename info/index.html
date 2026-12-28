@@ -17,9 +17,9 @@ permalink: /info/
         <a class="btn" href="{{ '/category/life/' | relative_url }}">생활정보</a>
       </div>
       <div class="lead-stats" aria-label="사이트 현황">
-        <div><b>{{ live_posts.size }}</b><span>정리한 글</span></div>
-        <div><b>{{ nsrc }}</b><span>확인한 공식 출처</span></div>
-        {% assign lm = live_posts | map: "last_modified_at" | compact | sort | last %}<div><b>{{ lm | date: '%m.%d' }}</b><span>마지막으로 고친 날</span></div>
+        <div><span>정리한 글</span><b>{{ live_posts.size }}편</b></div>
+        <div><span>확인한 공식 출처</span><b>{{ nsrc }}건</b></div>
+        {% assign lm = live_posts | map: "last_modified_at" | compact | sort | last %}<div><span>마지막으로 고친 날</span><b>{{ lm | date: '%m.%d' }}</b></div>
       </div>
     </div>
     <div>

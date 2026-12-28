@@ -79,10 +79,6 @@ image_h: 1067
 
 [정부24 행복출산 통합신청 공식 안내](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000001)
 
-> **함께 보면 좋은 자료** — 고객 문의 30건을 유형별로 나눠 답변 초안과 FAQ 3개로 정리해 드립니다.  
-> [고객 문의 답변 초안 서비스 보기](https://quorlyk.com/store/?utm_source=quorlyk&utm_medium=site&utm_campaign=product_845178&utm_content=first-meeting-voucher-usage-cash-rules#service-845178)  
-> <small>이 글은 쿼릭(무브웍스AI)이 판매하는 유료 서비스를 소개합니다.</small>
-
 ## 바로가기
 
 - [서초구청: 첫만남이용권 지원 바로가기 →](https://www.seocho.go.kr/site/seocho/04/10402010101002015062601.jsp)

@@ -47,7 +47,6 @@ newsletter_on: false   # 12-26 주간 뉴스레터는 12-25 사업집중으로 �
 newsletter_name: "쿼릭 생활정보"
 newsletter_url: "https://quorlyk.substack.com/subscribe"
 newsletter_archive: "https://quorlyk.substack.com/archive"
-kmong_url: "https://kmong.com/gig/845178"
 
 # 2026-12-10 사이트 폴더 안 작업 파일은 공개하지 않는다
 exclude: [dns대기.log, dns대기.py, README.md, Gemfile, Gemfile.lock, node_modules, vendor]

@@ -7,7 +7,6 @@ quote: {name: 견적서 양식, path: /quote/, state: free}
 statement: {name: 거래명세서 양식, path: /statement/, state: free}
 order: {name: 발주서 양식, path: /order/, state: free}
 baby-benefit: {name: 아기 지원금 계산, path: /tools/baby-benefit/, state: old}
-seller-cs: {name: 셀러 답변 문구, path: /tools/seller-cs/, state: old}
 hook-grader: {name: 제목 점수, path: /tools/hook-grader/, state: old}
 # 조사한 후보 — 숫자와 출처는 AI-BUSINESS-EMPIRE/02-BUSINESSES/2026-12-26-신사업후보-명화액자-증명사진.md
 pet-art:
