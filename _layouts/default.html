@@ -80,10 +80,11 @@
   var W = function (t) { return t.length - (t.match(/[\x21-\x7e]/g) || []).length * .4; }, K = /[()\[\]‘’“”@]|[,·~∼:%\/.](?=[^\s])/, w = document.createTreeWalker(document.getElementById('main'), 4), n, L = [];
   // 꾸미는 말(한·두·네·이·그·더…)과 숫자가 줄 끝에 홀로 남지 않게 뒷말과 묶는다(12-26)
   var G = /(^|[^가-힣A-Za-z])(한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|이|그|저|더|안|못|첫|새|각|총|약|꼭|[0-9]+) (?=[가-힣])/g;
-  while (n = w.nextNode()) { if (!n.parentNode.closest('script,style,textarea,select,svg')) { var gt = n.data.replace(G, '$1$2\u00a0'); if (gt !== n.data) n.data = gt; } if (K.test(n.data) && !n.parentNode.closest('script,style,textarea,select,svg')) L.push(n); }
+  while (n = w.nextNode()) { if (!n.parentNode.closest('script,style,textarea,select,svg')) { var gt = n.data.replace(G, '$1$2\u00a0').replace(/([0-9][만억천]+) (?=원)/g, '$1\u00a0'); if (gt !== n.data) n.data = gt; } if (K.test(n.data) && !n.parentNode.closest('script,style,textarea,select,svg')) L.push(n); }
   L.forEach(function (n) {
     var b = n.parentNode; while (b && /^inline/.test(getComputedStyle(b).display)) b = b.parentNode;
     var max = b.clientWidth / parseFloat(getComputedStyle(n.parentNode).fontSize) || 18, f = document.createDocumentFragment();
+    if (b.closest('td,th')) max = Math.max(max, 9);   // 12-29 좁은 표 칸에서 '204,|640원' 처럼 금액이 갈라지던 것(표는 옆으로 밀린다)
     n.data.split(/(\s+)/).forEach(function (x) {
       if (!K.test(x)) { f.appendChild(document.createTextNode(x)); return; }
       (W(x) <= max ? [x] : x.match(/\(?[^·\/(]+[·\/]?/g) || [x]).forEach(function (y) { var s = document.createElement('q-w'); if (W(y) <= max) s.className = 'nb'; s.textContent = y; f.appendChild(s); });

@@ -20,7 +20,7 @@ sources:
     url: "https://www.guro.go.kr/health/contents.do?key=1357"
 related:
   - "/pregnancy-free-folic-acid-iron-public-health-center/"
-  - "/pregnant-eco-friendly-produce-box-2026/"
+  - "/baby-benefit-2026-2027-timeline/"
   - "/spouse-childbirth-leave-split-benefit-guide/"
 keypoints:
   - "일반검진은 생후 14일부터 71개월까지 8회입니다."
@@ -107,7 +107,7 @@ last_modified_at: 2026-12-22
 
 같이 보면 좋은 글:
 - [임산부 철분제·엽산제 무료 지원: 철분제는 16주부터](/pregnancy-free-folic-acid-iron-public-health-center/)
-- [임산부 친환경농산물 꾸러미 24만 원: 12월 15일까지 주문하는 법](/pregnant-eco-friendly-produce-box-2026/)
+- [2026·2027 출산 지원금 정리: 아이맞이지원금부터 신청 순서까지](/baby-benefit-2026-2027-timeline/)
 - [배우자 출산휴가 20일, 4번으로 나눠 쓰는 방법과 급여 신청](/spouse-childbirth-leave-split-benefit-guide/)
 
 > **임신·출산·육아 지원금 계산기:** 출생 시기·순위·지역·육아휴직을 고르면 받을 수 있는 금액과 신청 순서를 한 번에 보여 줍니다. [내 조건으로 계산하기 →](/tools/baby-benefit/)

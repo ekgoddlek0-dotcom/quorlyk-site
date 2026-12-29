@@ -18,7 +18,7 @@ sources:
 related:
   - "/korail-train-ticket-booking-refund-fees/"
   - "/bigeumdo-seonwangsan-trekking-ferry/"
-  - "/korea-accommodation-cancellation-200-percent-compensation/"
+  - "/domestic-travel-booking-transport-admission-guide/"
 keypoints:
   - "만 29세 이하 청년권은 7만 원부터, 일반권은 10만 원부터입니다."
   - "선택 3일권은 시작일부터 7일 안에 열차를 타는 날이 3일 이내인 일정에 맞습니다."

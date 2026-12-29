@@ -17,8 +17,7 @@ linked: skip
 enriched: 2026-12-05
 last_modified_at: 2026-12-22
 related:
-  - "/korea-festival-schedule-by-region-date/"
-  - "/korea-travel-course-visitkorea-guide/"
+  - "/domestic-travel-booking-transport-admission-guide/"
   - "/alcohol-on-plane-carry-on-checked-baggage-rules/"
 keypoints:
   - "계정 생성 후에도 이번 여행 일정과 신고 정보를 등록해야 합니다."

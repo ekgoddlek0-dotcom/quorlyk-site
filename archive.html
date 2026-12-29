@@ -4,10 +4,10 @@ description: "쿼릭에 올라온 글 전체 목록입니다. 돈·지원금, �
 title: 모든 글
 permalink: /archive/
 ---
-지금까지 올린 글 <strong>{{ site.posts.size }}편</strong>입니다. 최신 글부터 날짜순으로 정리했고, 주제별로 보고 싶다면 <a href="/category/money/">돈·지원금</a>, <a href="/category/life/">생활정보</a>, <a href="/category/travel/">여행</a>에서 모아 볼 수 있습니다. 글마다 확인한 날짜와 공식 출처를 적어 두었으니, 금액과 기간은 읽는 시점에 원문에서 다시 확인하세요.
+지금까지 올린 글 <strong>{{ site.posts | where_exp: "p", "p.quality_hold == nil" | size }}편</strong>입니다. 최신 글부터 날짜순으로 정리했고, 주제별로 보고 싶다면 <a href="/category/money/">돈·지원금</a>, <a href="/category/life/">생활정보</a>, <a href="/category/travel/">여행</a>에서 모아 볼 수 있습니다. 글마다 확인한 날짜와 공식 출처를 적어 두었으니, 금액과 기간은 읽는 시점에 원문에서 다시 확인하세요.
 
 {% assign current_year = "" %}
-{% for p in site.posts %}
+{% assign live_posts = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% for p in live_posts %}
 {% assign y = p.date | date: '%Y' %}
 {% if y != current_year %}
 {% unless forloop.first %}</ul>{% endunless %}

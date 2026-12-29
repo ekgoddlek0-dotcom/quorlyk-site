@@ -1,0 +1,36 @@
+# 분류 화면의 상황별 묶음(12-29). 글마다 '핵심 요약' 첫 줄을 함께 보여 준다. 여기 없는 글은 화면 맨 아래 '그 밖의 글'에 저절로 들어간다. 검색에서 뺀 글은 저절로 빠진다
+money:
+  h: "돈·지원금, 내 상황에서 찾기"
+  intro: "같은 지원금이라도 소득 기준이 중위소득인지 보수인지, 신청 기한이 달마다 있는지 한 해에 한 번인지에 따라 받을 수 있는 사람이 달라집니다. 지금 겪고 있는 상황을 먼저 고르면 볼 글이 두세 편으로 줄어듭니다."
+  groups:
+    - {name: "일을 쉬거나 구하는 중일 때", note: "퇴사 사유와 고용보험 가입 기간부터 확인합니다. 실업급여 대상이 아니면 국민취업지원제도로 넘어갑니다.", posts: [unemployment-benefit-eligibility-application-calculation, national-employment-support-type1-type2-allowance, national-learning-card-work24-training-guide, youth-tomorrow-savings-account-eligibility-deposit-deadline, youth-leap-account-eligibility-contribution-early-withdrawal]}
+    - {name: "생활비가 모자랄 때", note: "갑자기 어려워졌으면 긴급복지가 먼저이고, 오래 이어지는 어려움은 생계급여와 주거급여로 봅니다.", posts: [emergency-welfare-livelihood-support-eligibility-application, livelihood-benefit-eligibility-median-income-application-202, housing-benefit-eligibility-rental-support-application-2026, youth-monthly-rent-support-eligibility-application, energy-voucher-eligibility-amount-application-usage, geunyang-dream-food-essentials-support, government-benefits-subsidy24-bokjiro-guide-2026]}
+    - {name: "월급과 보험료를 확인할 때", note: "월급에서 빠지는 돈과 회사가 챙겨야 하는 돈을 나눠 보면 어디에 물어볼지가 정해집니다.", posts: [minimum-wage-2027-hourly-monthly-effective-date, health-insurance-calculation-employee-regional-dependent, durunuri-social-insurance-subsidy, parental-leave-benefit-eligibility-amount-application, maternity-spouse-childbirth-leave-benefits]}
+    - {name: "세금을 내거나 돌려받을 때", note: "1월에는 연말정산, 5월에는 종합소득세와 장려금 정기 신청이 있습니다.", posts: [year-end-tax-deduction-preparation, freelancer-comprehensive-income-tax-filing, earned-income-child-tax-credit-2026, national-tax-refund-check-hometax-application, inherited-parent-house-taxes-filing, gift-tax-children-deduction-filing, national-local-tax-clearance-certificate]}
+    - {name: "대출 이자와 신용을 관리할 때", note: "새로 빌리기 전에 지금 대출의 금리를 낮출 수 있는지부터 봅니다.", posts: [loan-preferential-interest-rate-reduction-request, kinfa-loan-eligibility-application, improve-credit-score-nice-kcb, housing-subscription-first-priority-income-deduction]}
+    - {name: "부모님과 가족의 연금·수당", note: "기초연금은 부부의 소득과 재산을 함께 봅니다. 장애와 보훈 수당은 사는 지역에 따라 금액이 다릅니다.", posts: [basic-pension-eligibility-income-threshold-application-2026, bokjiro-basic-pension-spouse-mobile-consent, national-pension-estimate-retirement-age, disability-pension-vs-disability-allowance, veterans-honor-allowance-by-region, single-parent-child-care-allowance-2026]}
+    - {name: "문화비와 이사비", posts: [culture-nuri-card-eligibility-benefits-where-to-use-2026, youth-culture-arts-pass-2026-guide, public-agency-relocation-moving-support-2026]}
+life:
+  h: "생활 절차, 할 일에서 찾기"
+  intro: "생활 절차는 온라인으로 끝나는 것과 꼭 방문해야 하는 것이 섞여 있습니다. 글마다 온라인으로 되는 범위와 수수료, 놓치면 과태료가 붙는 기한을 앞쪽에 적었습니다."
+  groups:
+    - {name: "이사하고 집을 정리할 때", note: "전입신고와 확정일자가 먼저입니다. 버릴 가전은 무상 수거가 되는지 보고 나서 대형폐기물로 신고합니다.", posts: [move-in-report-fixed-date-online, free-appliance-pickup-items-reservation, bulky-waste-disposal-report-fees-location, electricity-bill-lookup-without-customer-number, electricity-progressive-rates-welfare-discount]}
+    - {name: "차를 사고 관리할 때", note: "중고차는 이력부터, 타던 차는 검사 만료일부터 확인합니다.", posts: [car365-used-car-history-check, vehicle-inspection-reservation-change-guide, car-insurance-renewal-discount-riders-mileage-blackbox-child, driving-license-renewal-online-guide]}
+    - {name: "신분증·퇴직금·건강검사", posts: [passport-reissue-guide, non-regular-worker-severance-pay-guide, dementia-center-free-screening-eligibility-reservation-cost]}
+    - {name: "외출 전에 볼 것", posts: [kma-hourly-weather-rain-probability-feels-like-temperature, taxi-night-surcharge-hours-regional-fares]}
+travel:
+  h: "여행 준비, 순서대로 찾기"
+  intro: "여행에서 돈이 새는 곳은 취소 수수료와 헛걸음입니다. 예약이 열리는 날, 쉬는 날, 취소할 때 떼는 돈을 운영 기관의 안내에서 확인해 적었습니다."
+  groups:
+    - {name: "교통편을 정할 때", note: "열차는 출발이 가까울수록 취소 수수료가 커집니다. 할인은 예매 전에 등록해야 하는 것이 많습니다.", posts: [korail-train-ticket-booking-refund-fees, korail-naeilro-pass-price-seat-reservation, highway-toll-discounts-hipass-registration, seoul-climate-card-vs-tmoney, incheon-airport-to-seoul-transport, jeju-airport-city-seogwipo-bus-fares]}
+    - {name: "숙소와 자연을 예약할 때", note: "휴양림과 야영장은 추첨과 선착순 날짜가 따로 있습니다.", posts: [domestic-travel-booking-transport-admission-guide, national-recreation-forest-reservation-guide, national-park-campsite-reservation-fees, national-park-trail-reservation-guide, temple-stay-booking-cost-programs]}
+    - {name: "어디로 갈지 고를 때", posts: [seoul-palaces-fee-closing-days, everland-admission-all-day-pass-price-discount, korea-winter-indoor-trips-daejeon-busan, accessible-tourism-wheelchair-stroller-guide, bukhansan-beginner-hiking-trails, bigeumdo-seonwangsan-trekking-ferry]}
+    - {name: "해외로 나갈 때", posts: [visit-japan-web-preparation, overseas-travel-insurance-guide, alcohol-on-plane-carry-on-checked-baggage-rules, ulleung-airport-duty-free-ferry-passengers]}
+baby:
+  h: "임신부터 두 돌까지, 시기별로 찾기"
+  intro: "출산 지원은 신청이 늦으면 지난달 몫을 못 받는 것이 있습니다. 임신, 출산 직후, 집에서 돌볼 때, 다시 일할 때로 나눠 그때 신청할 것만 모았습니다."
+  groups:
+    - {name: "임신을 확인했을 때", note: "임신확인서를 받으면 바우처와 할인 등록을 한꺼번에 할 수 있습니다.", posts: [pregnancy-medical-voucher-happy-card-application, pregnancy-free-folic-acid-iron-public-health-center, ktx-srt-pregnancy-discount-registration, infertility-treatment-support-eligibility-application]}
+    - {name: "아이가 태어난 직후", note: "출생신고와 함께 신청하면 여러 번 가지 않아도 됩니다. 태어난 날부터 60일이 기준인 지원이 있습니다.", posts: [happy-birth-one-stop-benefits, first-meeting-voucher-usage-cash-rules, postpartum-helper-support-eligibility-application, postpartum-helper-provider-selection-change, baby-benefit-2026-2027-timeline]}
+    - {name: "집에서 돌보거나 맡길 때", posts: [childcare-subsidy-vs-home-childrearing-allowance-switch, childcare-service-support-types-and-copayment-2026, infant-health-dental-checkup-schedule-booking, parent-child-allowance-first-meeting-voucher-2026]}
+    - {name: "휴가와 집 문제", posts: [spouse-childbirth-leave-split-benefit-guide, maternity-spouse-childbirth-leave-benefits, parental-leave-benefit-eligibility-amount-application, newborn-special-didimdol-buteommok-loan-2026]}

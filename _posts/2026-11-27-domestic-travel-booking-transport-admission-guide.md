@@ -80,11 +80,11 @@ image_h: 1067
 
 실내 전시나 근교 나들이를 계획할 때는 지자체 및 문화체육관광부 소속 기관의 공식 누리집에서 무료 관람 대상과 사전 예약 여부를 먼저 조회해야 헛걸음을 피할 수 있습니다. 각 시설별 조건은 아래 안내에서 다룹니다.
 
-* **서울 국공립 전시관:** [11월 서울 가볼만한 곳: 공공 박물관·미술관 관람료와 예약 안내](/seoul-public-museums-admission-reservation/)
-* **경기도 수목원 비교:** [11월 경기도 가볼만한 곳: 공립 수목원 입장료·휴원일 비교](/gyeonggi-public-arboretums-admission-closing-days/)
+* **서울 국공립 전시관:** 11월 서울 가볼만한 곳: 공공 박물관·미술관 관람료와 예약 안내
+* **경기도 수목원 비교:** 11월 경기도 가볼만한 곳: 공립 수목원 입장료·휴원일 비교
 * **근교 등산 코스:** [북한산 초보 등산 코스: 대서문 왕복 1.6km, 입장료와 구파발역 버스](/bukhansan-beginner-hiking-trails/)
 * **민간 테마파크 요금:** [에버랜드 입장권과 종일권 차이는? 11·12월 요금·할인·예약 방법](/everland-admission-all-day-pass-price-discount/)
-* **동행자 편의·코스 탐색:** 유아차나 휠체어 동반 시 [휠체어·유아차로 가기 좋은 열린관광지 찾는 법: 이동 동선과 편의시설 확인](/accessible-tourism-wheelchair-stroller-guide/), 지역별 일정은 [전국 축제 일정 찾는 법: 11월 지역·날짜별 행사와 방문 전 확인사항](/korea-festival-schedule-by-region-date/)과 [국내 여행지 추천 사이트 활용법: 11월 가을여행 코스, 대한민국 구석구석에서 찾기](/korea-travel-course-visitkorea-guide/)를 활용합니다.
+* **동행자 편의·코스 탐색:** 유아차나 휠체어 동반 시 [휠체어·유아차로 가기 좋은 열린관광지 찾는 법: 이동 동선과 편의시설 확인](/accessible-tourism-wheelchair-stroller-guide/), 지역별 일정은 전국 축제 일정 찾는 법: 11월 지역·날짜별 행사와 방문 전 확인사항과 국내 여행지 추천 사이트 활용법: 11월 가을여행 코스, 대한민국 구석구석에서 찾기를 활용합니다.
 
 도서 지역이나 해외 연계 일정이 포함된 경우에는 교통수단별 면세점 이용 자격이나 기내 반입 규정도 별도로 확인해야 합니다. 울릉도 여객선 이용객의 면세점 적용 여부는 [울릉공항 면세점, 배 타고 울릉도에 가도 이용할 수 있나요? 여객선 이용 자격은 미정](/ulleung-airport-duty-free-ferry-passengers/)에서, 항공편 주류 반입 기준은 [비행기에 술 가져가도 되나요? 기내·위탁 반입 기준과 음주 규정](/alcohol-on-plane-carry-on-checked-baggage-rules/)에서 확인할 수 있으며, 해외 일정을 함께 준비한다면 [일본 여행 입국 준비: Visit Japan Web 등록과 QR코드 확인 순서](/visit-japan-web-preparation/)와 [해외여행자보험이 필요한 경우와 고르는 기준: 보험료·보장·가입 시점](/overseas-travel-insurance-guide/)을 참고하시기 바랍니다.
 

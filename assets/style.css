@@ -450,3 +450,17 @@ ins.adsbygoogle[data-ad-status="unfilled"], .adslot:has(ins[data-ad-status="unfi
 
 /* 12-26 네 칸 표는 휴대폰에서 오른쪽이 잘린다 → 한 줄을 한 묶음으로 세워 보여 준다 */
 @media(max-width:700px){.prose table.stack,.prose table.stack :is(tbody,tr,td){display:block;width:100%}.prose table.stack thead{display:none}.prose table.stack tr{padding:16px 0;border-bottom:1px solid var(--line)}.prose table.stack td{border:0;padding:2px 0;background:none}.prose table.stack td:first-child{font-weight:700;font-size:16.5px}}
+/* 12-29 분류 화면: 상황별 묶음 */
+.hub-jump { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; }
+.hub-jump a { font-size: 15.5px; font-weight: 600; padding: 6px 0; text-underline-offset: 5px; }
+.hub-g { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 20px 56px; padding-top: 44px; scroll-margin-top: 90px; }
+.hub-g h2 { margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.35; }
+.hub-g div p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink-2); }
+.hub-g ul { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.hub-g li { border-bottom: 1px solid var(--line); }
+.hub-g li a { display: block; padding: 18px 0; text-decoration: none; }
+.hub-g li strong { display: block; font-size: 18px; font-weight: 700; line-height: 1.5; letter-spacing: .03em; }
+.hub-g li span { display: block; margin-top: 6px; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+.hub-g li a:hover strong { text-decoration: underline; text-decoration-color: var(--acc); text-underline-offset: 5px; }
+.hub-end { padding-top: 40px; padding-bottom: 40px; font-size: 16px; }
+@media (max-width: 760px) { .hub-g { grid-template-columns: minmax(0, 1fr); gap: 16px; } .hub-g h2 { font-size: 22px; } }

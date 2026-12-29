@@ -49,7 +49,7 @@ image_h: 1067
 
 ## 2026년 여행 예산에는 면세 제외
 
-경상북도는 여객선 수요 전망에 관한 보도자료에서 울릉공항 개항 시점으로 **2028년**을 제시했습니다. 공항 사업의 계획 시점과 올해 여행을 연도만 놓고 비교하면 `2028년 − 2026년 = 2년`으로 두 해 차이입니다. 면세점에서 물건을 살 수 있는 날짜는 별도 운영 공고에서 확인해야 합니다. **2026년 울릉도 여행 예산은 면세 절감액을 빼기 전 지출로 잡는 편이 낫다고 봅니다.** 지금 여행 날짜를 고르는 중이라면 [대한민국 구석구석에서 국내 여행 코스를 찾는 법](/korea-travel-course-visitkorea-guide/)을 참고해 방문지와 이동 동선부터 정할 수 있습니다. [경상북도 여객선 수요 전망 보도자료](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=)
+경상북도는 여객선 수요 전망에 관한 보도자료에서 울릉공항 개항 시점으로 **2028년**을 제시했습니다. 공항 사업의 계획 시점과 올해 여행을 연도만 놓고 비교하면 `2028년 − 2026년 = 2년`으로 두 해 차이입니다. 면세점에서 물건을 살 수 있는 날짜는 별도 운영 공고에서 확인해야 합니다. **2026년 울릉도 여행 예산은 면세 절감액을 빼기 전 지출로 잡는 편이 낫다고 봅니다.** 지금 여행 날짜를 고르는 중이라면 [대한민국 구석구석에서 국내 여행 코스를 찾는 법](/domestic-travel-booking-transport-admission-guide/)을 참고해 방문지와 이동 동선부터 정할 수 있습니다. [경상북도 여객선 수요 전망 보도자료](https://www.gb.go.kr/Main/open_contents/section/finace/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=512304201&B_STEP=512304200&Start=100&V_NUM=14681&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=)
 
 ## 제주는 여객선 출발장도 포함
 
@@ -78,5 +78,5 @@ image_h: 1067
 - [국가법령정보센터: 조세특례제한법 제121조의13 제주도여행객 면세점에 대한 간접세 등의 특례 바로가기 →](https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1022613567)
 
 같이 보면 좋은 글:
-- [11월 경기도 가볼만한 곳: 공립 수목원 입장료·휴원일 비교](/gyeonggi-public-arboretums-admission-closing-days/)
+- [국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터](/national-recreation-forest-reservation-guide/)
 - [템플스테이 예약과 비용: 연말 1박 8만 원 사례와 프로그램별 차이](/temple-stay-booking-cost-programs/)

@@ -1,0 +1,13 @@
+{% comment %}12-29 분류 화면: 카드만 늘어놓던 것을 상황별 묶음과 글마다의 결론 한 줄로. 묶음은 _data/hubs.yml{% endcomment %}
+{% assign live = site.posts | where_exp: "p", "p.quality_hold == nil" %}{% assign c = site.data.cats[page.cat] %}{% assign hub = site.data.hubs[page.cat] %}{% assign used = "|" %}
+{% assign mine = live | where: "category", page.cat %}
+<section class="cat-head wrap-wide cat-{{ page.cat }}">
+  <h1>{{ hub.h }}</h1>
+  <p>{{ hub.intro }}</p>
+  <p class="hub-jump">{% for g in hub.groups %}<a href="#g{{ forloop.index }}">{{ g.name }}</a>{% endfor %}</p>
+</section>
+{% for g in hub.groups %}{% capture rows %}{% for s in g.posts %}{% assign u = s | prepend: "/" | append: "/" %}{% assign p = live | where: "url", u | first %}{% if p %}{% assign used = used | append: u | append: "|" %}<li><a href="{{ u }}"><strong>{{ p.title }}</strong>{% if p.keypoints %}<span>{{ p.keypoints[0] }}</span>{% endif %}</a></li>{% endif %}{% endfor %}{% endcapture %}{% if rows contains "<li>" %}
+<section class="hub-g wrap-wide" id="g{{ forloop.index }}"><div><h2>{{ g.name }}</h2>{% if g.note %}<p>{{ g.note }}</p>{% endif %}</div><ul>{{ rows }}</ul></section>{% endif %}{% endfor %}
+{% capture rest %}{% for p in mine %}{% assign k = p.url | prepend: "|" | append: "|" %}{% unless used contains k %}<li><a href="{{ p.url }}"><strong>{{ p.title }}</strong>{% if p.keypoints %}<span>{{ p.keypoints[0] }}</span>{% endif %}</a></li>{% endunless %}{% endfor %}{% endcapture %}{% if rest contains "<li>" %}
+<section class="hub-g wrap-wide"><div><h2>새로 올라온 글</h2></div><ul>{{ rest }}</ul></section>{% endif %}
+<section class="wrap-wide hub-end"><p>금액과 기한은 글마다 적은 확인 날짜 기준입니다. 자료를 고르고 고치는 방식은 <a href="/editorial/">편집 원칙</a>에, 날짜순 목록은 <a href="/archive/">모든 글</a>에 있습니다.</p></section>

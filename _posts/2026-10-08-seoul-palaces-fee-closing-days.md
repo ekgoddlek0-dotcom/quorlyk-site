@@ -25,9 +25,8 @@ enriched: 2026-11-18
 linked: 2026-11-18
 last_modified_at: 2026-12-22
 related:
-  - "/seoul-public-museums-admission-reservation/"
   - "/national-park-trail-reservation-guide/"
-  - "/gyeonggi-public-arboretums-admission-closing-days/"
+  - "/national-recreation-forest-reservation-guide/"
 keypoints:
   - "경복궁은 화요일, 나머지 세 궁은 월요일에 쉽니다."
   - "창덕궁 후원은 전각 관람권과 후원 관람권이 각각 필요합니다."
@@ -160,7 +159,7 @@ faq:
 ## 자주 묻는 것
 
 **덕수궁 안 미술관도 같은 표로 들어가나요?**
-아닙니다. 덕수궁 관람권과 미술관 관람권을 따로 사야 합니다. 미술관도 방문할 계획이라면 [관람료와 예약 안내](/seoul-public-museums-admission-reservation/)를 함께 확인할 차례입니다.
+아닙니다. 덕수궁 관람권과 미술관 관람권을 따로 사야 합니다. 미술관도 방문할 계획이라면 관람료와 예약 안내를 함께 확인할 차례입니다.
 
 **외국인 친구도 한복을 입으면 무료인가요?**
 네. 공식 가이드라인은 한복 대중화·세계화가 취지라 내·외국인 구분 없이 무료로 인정한다고 안내합니다.

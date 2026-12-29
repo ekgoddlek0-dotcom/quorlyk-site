@@ -20,7 +20,7 @@ sources:
 related:
   - "/happy-birth-one-stop-benefits/"
   - "/pregnancy-free-folic-acid-iron-public-health-center/"
-  - "/pregnant-eco-friendly-produce-box-2026/"
+  - "/baby-benefit-2026-2027-timeline/"
 keypoints:
   - "배우자 출산휴가 20일은 유급이며 원칙적으로 최대 4구간으로 나눠 쓸 수 있습니다."
   - "휴가는 출산한 다음 날부터 120일 이내에 모두 마쳐야 합니다."
@@ -105,6 +105,6 @@ image_h: 1067
 같이 보면 좋은 글:
 - [행복출산 원스톱 서비스: 출생신고 때 한 번에 신청하는 지원 목록](/happy-birth-one-stop-benefits/)
 - [임산부 철분제·엽산제 무료 지원: 철분제는 16주부터](/pregnancy-free-folic-acid-iron-public-health-center/)
-- [임산부 친환경농산물 꾸러미 24만 원: 12월 15일까지 주문하는 법](/pregnant-eco-friendly-produce-box-2026/)
+- [2026·2027 출산 지원금 정리: 아이맞이지원금부터 신청 순서까지](/baby-benefit-2026-2027-timeline/)
 
 > **임신·출산·육아 지원금 계산기:** 출생 시기·순위·지역·육아휴직을 고르면 받을 수 있는 금액과 신청 순서를 한 번에 보여 줍니다. [내 조건으로 계산하기 →](/tools/baby-benefit/)

@@ -16,7 +16,6 @@ sources:
   - name: "한국불교문화사업단: 템플스테이 공식 예약 홈페이지"
     url: "https://www.templestay.com/"
 related:
-  - "/korea-festival-schedule-by-region-date/"
   - "/domestic-travel-booking-transport-admission-guide/"
   - "/national-recreation-forest-reservation-guide/"
 keypoints:
@@ -63,7 +62,7 @@ image_h: 1067
 
 ## 공식 사이트 신청과 승인 후 입금
 
-1. 템플스테이 공식 홈페이지에서 **예약 → 템플스테이 예약**으로 들어갑니다. 사찰이나 지역을 정하고 희망 날짜에 열리는 프로그램을 찾습니다. 지역부터 정해야 한다면 [대한민국 구석구석에서 국내 여행 코스 찾는 법](/korea-travel-course-visitkorea-guide/)으로 주변 일정을 먼저 살펴볼 수 있습니다.
+1. 템플스테이 공식 홈페이지에서 **예약 → 템플스테이 예약**으로 들어갑니다. 사찰이나 지역을 정하고 희망 날짜에 열리는 프로그램을 찾습니다. 지역부터 정해야 한다면 [국내 여행 준비 순서: 숙박 예약·교통·입장료 공식 사이트 확인법](/domestic-travel-booking-transport-admission-guide/)으로 주변 일정을 먼저 살펴볼 수 있습니다.
 2. 프로그램 상세 화면에서 날짜와 인원별 참가비를 확인합니다. 숙박이면 입·퇴실 시각과 객실 배정 조건을, 당일형이면 시작·종료 시각을 확인합니다. 일행의 이동에 제약이 있다면 [휠체어·유아차 여행 동선 확인법](/accessible-tourism-wheelchair-stroller-guide/)을 참고해 주차장부터 숙소와 체험 장소까지의 이동 경로를 사찰에 문의합니다.
 3. 날짜와 인원을 선택해 신청한 뒤 해당 사찰의 승인·결제 안내를 따릅니다. 묘적사 휴식형은 사찰에서 예약 가능 여부를 확인한 뒤 카카오톡으로 승인 메시지를 보냅니다. 메시지를 받으면 안내받은 계좌로 입금합니다. 승인 후 3일 안에 입금하지 않으면 예약이 자동 취소될 수 있습니다. 신청 마감은 **프로그램 시작일**을, 이체 기한은 **승인일**을 기준으로 합니다. [공식 예약 홈페이지](https://www.templestay.com/) · [묘적사 승인 및 입금 안내](https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535)
 
@@ -84,5 +83,5 @@ image_h: 1067
 - [한국불교문화사업단: 묘적사 휴식형 프로그램 상세 바로가기 →](https://www.templestay.com/fe/MI000000000000000062/reserve/view.do?areaCd=&areaSelect=&pageIndex=1&searchCnt=&searchEndDate=&searchKeyword=%EB%AC%98%EC%A0%81%EC%82%AC&searchStaDate=&templeBookMarkId=Myojeoksa&templeId=&templeIdTmp=&templePrgType=&templestaySeq=27535)
 
 같이 보면 좋은 글:
-- [11월 서울 가볼만한 곳: 공공 박물관·미술관 관람료와 예약 안내](/seoul-public-museums-admission-reservation/)
-- [11월 경기도 가볼만한 곳: 공립 수목원 입장료·휴원일 비교](/gyeonggi-public-arboretums-admission-closing-days/)
+- [서울 4대 궁 관람료·관람시간·휴궁일·무료 입장 총정리 (관람료 인상 일정 확인 포함)](/seoul-palaces-fee-closing-days/)
+- [국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터](/national-recreation-forest-reservation-guide/)

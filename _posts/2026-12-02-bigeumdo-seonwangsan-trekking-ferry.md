@@ -18,7 +18,7 @@ sources:
   - name: "한국해양교통안전공단: 여객선 운항증명서 발급 조회"
     url: "https://www.komsa.or.kr/prog/crtfctSailing/kor/sub03_0206/list.do?searchJbcd=F"
 related:
-  - "/gyeongnam-winter-coastal-trip-geoje/"
+  - "/korea-winter-indoor-trips-daejeon-busan/"
   - "/korail-naeilro-pass-price-seat-reservation/"
   - "/bukhansan-beginner-hiking-trails/"
 keypoints:
@@ -81,5 +81,5 @@ image_h: 1067
 - [한국해양교통안전공단: 여객선 운항증명서 발급 조회 바로가기 →](https://www.komsa.or.kr/prog/crtfctSailing/kor/sub03_0206/list.do?searchJbcd=F)
 
 같이 보면 좋은 글:
-- [경남 가볼만한 곳: 12월 거제 바람의언덕 무료 산책과 케이블카 요금](/gyeongnam-winter-coastal-trip-geoje/)
+- [12월 겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람](/korea-winter-indoor-trips-daejeon-busan/)
 - [고속도로 통행료 할인: 12월 전기차 30%, 다자녀 주말 10~20%](/highway-toll-discounts-hipass-registration/)

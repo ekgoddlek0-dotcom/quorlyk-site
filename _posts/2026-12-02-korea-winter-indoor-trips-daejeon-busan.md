@@ -14,9 +14,8 @@ sources:
   - name: "공공기관 알리오플러스: 국립해양박물관 시설 정보"
     url: "https://www.alioplus.go.kr/facilities/facltDetail.do?facltSeq=2399&typ=region"
 related:
-  - "/seoul-public-museums-admission-reservation/"
-  - "/gyeongnam-winter-coastal-trip-geoje/"
-  - "/korea-travel-course-visitkorea-guide/"
+  - "/seoul-palaces-fee-closing-days/"
+  - "/domestic-travel-booking-transport-admission-guide/"
 keypoints:
   - "두 곳 모두 무료 전시를 관람할 수 있습니다."
   - "대전 유료관은 누리집에서 예약하고 발권합니다."

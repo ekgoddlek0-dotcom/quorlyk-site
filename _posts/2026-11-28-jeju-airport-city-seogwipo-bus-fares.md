@@ -20,7 +20,7 @@ sources:
 related:
   - "/incheon-airport-to-seoul-transport/"
   - "/bukhansan-beginner-hiking-trails/"
-  - "/gyeongnam-winter-coastal-trip-geoje/"
+  - "/korea-winter-indoor-trips-daejeon-busan/"
 keypoints:
   - "제주시청·중앙로행 365번의 성인 교통카드 요금은 1,150원입니다."
   - "중문관광단지는 600번, 서귀포버스터미널은 800번이나 181·182번을 이용합니다."
