@@ -1,5 +1,5 @@
 ---
-title: "영유아 발달검사비 최대 40만 원인데, 치료비는 얼마?"
+title: "영유아 발달 정밀검사비 최대 40만 원, 치료비는 왜 빠질까?"
 category: baby
 image: /assets/img/infant-developmental-assessment-test-cost-support.webp
 image_h: 900
