@@ -41,6 +41,9 @@ faq:
     a: "대기 신청이 표시되면 신청한 뒤 마이페이지에서 순위를 확인할 수 있습니다. 기존 예약자가 취소해야 다음 순번에 예약 기회가 돌아옵니다."
 last_modified_at: 2026-12-22
 image_h: 1067
+noindex: true
+sitemap: false
+quality_hold: "기한 지남"
 ---
 12월 31일에 묵을 국립자연휴양림을 찾는다면 **11월 25일 오전 9시**에 숲나들e를 확인하면 됩니다. 숲나들e 회원은 로그인해 12월 30·31일에 남은 시설을 선착순으로 예약할 수 있습니다. 12월분 주말 추첨과 당첨자 결제는 이미 끝났습니다. 숙박료는 객실과 날짜에 따라 다릅니다. 국립지리산자연휴양림의 4인실 ‘덕평봉’은 1박에 비수기 주중 4만 5천 원, 성수기·주말 8만 2천 원입니다. 일정과 요금은 **2026년 11월 24일 확인 기준**입니다. [12월 예약 공지](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448) · [국립지리산자연휴양림 요금표](https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0190&menuId=004002005&ruleId=205)
 
