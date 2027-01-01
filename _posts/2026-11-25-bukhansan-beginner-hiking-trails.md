@@ -83,5 +83,5 @@ image_h: 1067
 - [국립공원공단 예약시스템: 북한산 우이령 탐방로 이용안내 바로가기 →](https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B14&prdDvcd=T)
 
 같이 보면 좋은 글:
-- [국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터](/national-recreation-forest-reservation-guide/)
+- [2027년 국립자연휴양림 예약: 주중은 5주 전 수요일, 주말은 추첨](/national-recreation-forest-reservation-guide/)
 - [울릉공항 면세점, 배 타고 울릉도에 가도 이용할 수 있나요? 여객선 이용 자격은 미정](/ulleung-airport-duty-free-ferry-passengers/)

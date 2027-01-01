@@ -1,5 +1,5 @@
 ---
-title: "내일로 패스 7만 원부터: 12월 기차여행 가격과 좌석 지정"
+title: "내일로 패스 7만 원부터: 3일권·7일권 가격과 좌석 지정 방법"
 category: travel
 image: /assets/img/korail-naeilro-pass-price-seat-reservation-photo.webp
 image_alt: "승강장으로 들어오는 열차와 여행 가방"
@@ -37,13 +37,11 @@ faq:
     a: "패스 구매 후 탈 열차의 좌석권이나 입석권을 따로 발권해야 합니다."
   - q: "지정한 열차를 못 타면 어떻게 하나요?"
     a: "열차 출발 전에 지정권을 반환하면 사용 횟수가 복구됩니다."
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
+rebuilt: 2027-01-01
 image_h: 1067
-noindex: true
-sitemap: false
-quality_hold: "기한 지남"
 ---
-12월 기차여행에 내일로 패스 7만 원을 결제해도, 탈 열차의 좌석은 아직 정해지지 않습니다. **만 29세 이하 청년권은 선택 3일권 7만 원·연속 7일권 8만 원, 연령 제한 없는 일반권은 각각 10만 원·11만 원**입니다. 이용 시작일 7일 전부터 코레일+에서 구매할 수 있으며, 탑승 전에는 열차별 좌석권이나 입석권을 따로 발권해야 합니다. 2026년 12월 3일 확인 기준입니다. [코레일 요금·예매 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
+내일로 패스를 7만 원에 사도 탈 열차의 좌석은 아직 정해지지 않습니다. **만 29세 이하 청년권은 선택 3일권 7만 원·연속 7일권 8만 원, 연령 제한 없는 일반권은 각각 10만 원·11만 원**입니다. 이용 시작일 7일 전부터 코레일+에서 구매할 수 있으며, 탑승 전에는 열차별 좌석권이나 입석권을 따로 발권해야 합니다. 2027년 1월 1일 확인 기준입니다. [코레일 요금·예매 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
 
 ## 만 29세 이하는 청년권 7만 원부터
 
@@ -54,7 +52,7 @@ quality_hold: "기한 지남"
 | 선택 3일권 | 70,000원 | 100,000원 | 시작일부터 7일 안에 열차를 타는 날이 3일 이내인 일정 |
 | 연속 7일권 | 80,000원 | 110,000원 | 시작일부터 연속 7일 안에 열차를 타는 날이 4일 이상인 일정 |
 
-표의 금액은 코레일이 공개한 하반기 행사 가격에 권종별 할인액 2만 원을 더해 산출한 정상가입니다. 행사 때 보인 청년 선택 3일권 5만 원에 2만 원을 더하면 7만 원입니다. 해당 행사는 2026년 10월과 11월 운행 열차를 대상으로 했으므로 12월 교통비를 짤 때는 표의 금액을 기준으로 잡고, 결제 화면에서 최종 가격을 확인합니다. [코레일 하반기 할인 보도자료](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
+표의 금액은 코레일이 공개한 하반기 행사 가격에 권종별 할인액 2만 원을 더해 산출한 정상가입니다. 행사 때 보인 청년 선택 3일권 5만 원에 2만 원을 더하면 7만 원입니다. 2만 원 할인은 2026년 10월과 11월에 운행한 열차만 대상이라 지금은 적용되지 않습니다. 교통비를 계산할 때는 표의 금액을 기준으로 잡되, 2027년 가격이 바뀌었을 수 있으니 결제 화면에서 최종 가격을 확인합니다. [코레일 하반기 할인 보도자료](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
 
 ## 열차 타는 날이 3일이면 선택권
 
@@ -85,4 +83,4 @@ quality_hold: "기한 지남"
 
 같이 보면 좋은 글:
 - [신안 비금도 선왕산 트레킹 7.4km: 상암마을 코스와 남강항 배편](/bigeumdo-seonwangsan-trekking-ferry/)
-- [12월 겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람](/korea-winter-indoor-trips-daejeon-busan/)
+- [겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람](/korea-winter-indoor-trips-daejeon-busan/)

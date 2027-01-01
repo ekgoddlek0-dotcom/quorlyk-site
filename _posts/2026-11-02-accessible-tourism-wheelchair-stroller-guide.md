@@ -96,5 +96,5 @@ rebuilt: 2026-12-29
 
 같이 보면 좋은 글:
 - [신안 비금도 선왕산 트레킹 7.4km: 상암마을 코스와 남강항 배편](/bigeumdo-seonwangsan-trekking-ferry/)
-- [12월 겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람](/korea-winter-indoor-trips-daejeon-busan/)
-- [내일로 패스 7만 원부터: 12월 기차여행 가격과 좌석 지정](/korail-naeilro-pass-price-seat-reservation/)
+- [겨울 실내 여행지 추천: 대전 과학관·부산 해양박물관 무료 관람](/korea-winter-indoor-trips-daejeon-busan/)
+- [내일로 패스 7만 원부터: 3일권·7일권 가격과 좌석 지정 방법](/korail-naeilro-pass-price-seat-reservation/)

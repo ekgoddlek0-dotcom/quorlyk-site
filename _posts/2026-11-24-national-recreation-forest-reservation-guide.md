@@ -1,15 +1,15 @@
 ---
-title: "국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터"
+title: "2027년 국립자연휴양림 예약: 주중은 5주 전 수요일, 주말은 추첨"
 category: travel
 image: /assets/img/national-recreation-forest-reservation-guide-photo.webp
 image_alt: "아침 햇살이 드는 숲과 개울"
 image_credit: "사진: eberhard grossgasteiger (Pexels)"
-summary: "12월 30·31일 국립자연휴양림 잔여 시설은 11월 25일 오전 9시부터 숲나들e에서 선착순으로 예약할 수 있습니다. 비수기 주말 추첨과 주중 선착순의 차이, 당첨 후 결제, 지리산 4인실 요금 차이를 안내합니다."
-description: "숲나들e 회원은 비수기 주중 객실을 6주 전 수요일 오전 9시부터 신청할 수 있습니다. 다음 달 주말 객실은 매월 4~9일 추첨으로 신청할 수 있습니다. 국립지리산자연휴양림 4인실은 사례로 보면 주중 4만 5천 원, 주말 8만 2천 원입니다."
+summary: "국립자연휴양림 주중 객실은 매주 수요일 오전 9시에 5주 뒤 일주일치가 선착순으로 열립니다. 주말과 공휴일 전날 객실은 전달 4~9일에 추첨을 신청합니다. 2027년 예약 시작일 표와 설 연휴 추첨일, 당첨 뒤 결제 기한을 정리했습니다."
+description: "2027년 국립자연휴양림 예약 시작일을 숙박일별로 정리했습니다. 주중 선착순과 주말 추첨의 차이, 설 연휴 신청 기간, 떨어졌을 때 다시 열리는 날, 지리산 4인실 요금 차이를 안내합니다."
 sources:
-  - name: "국립자연휴양림관리소: 2026년 12월 주말추첨제 당첨발표 알림"
-    url: "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448"
-  - name: "숲나들e: 2026년 국립자연휴양림 선착순·주말 추첨제 예약 가능 기간 안내"
+  - name: "국립자연휴양림관리소: 2027년 1월 주말추첨제 당첨발표 알림"
+    url: "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?hmpgId=FRIP&twbbsId=281112&bbrssMsterId=BBRSSMSTER_00000001&menuId=004001"
+  - name: "숲나들e: 2027년 국립자연휴양림 선착순·주말 추첨제 예약 가능 기간 안내"
     url: "https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004"
   - name: "산림청 국립지리산자연휴양림: 이용요금"
     url: "https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0190&menuId=004002005&ruleId=205"
@@ -22,8 +22,8 @@ related:
   - "/domestic-travel-booking-transport-admission-guide/"
   - "/national-park-trail-reservation-guide/"
 keypoints:
-  - "12월 30·31일 숙박 잔여분은 11월 25일 오전 9시에 선착순으로 열렸습니다."
-  - "선착순 일반 예약은 정해진 결제 기한을 지켜야 합니다."
+  - "주중 객실은 수요일 오전 9시마다 5주 뒤 수요일부터 일주일치가 열립니다."
+  - "주말과 공휴일 전날은 전달 4~9일에 추첨을 신청하고, 남은 객실은 15일부터 열립니다."
   - "원하는 객실이 만실이면 대기를 신청하고 다른 시설도 조회할 수 있습니다."
 checklist:
   - "숲나들e 회원 로그인 여부"
@@ -33,19 +33,17 @@ checklist:
   - "동행 인원과 객실 최대 인원"
   - "예약 결과와 결제 마감 시각"
 faq:
-  - q: "12월 30·31일 숙박 예약은 언제 열렸나요?"
-    a: "잔여 시설의 선착순 예약은 11월 25일 오전 9시에 열렸습니다. 빈 객실은 일반예약 화면에서 시설별로 확인해야 합니다."
+  - q: "설 연휴 숙박은 언제 신청하나요?"
+    a: "2027년 설 연휴인 2월 5~8일 숙박은 주말 추첨 대상입니다. 1월 4일 오전 9시부터 9일 오후 6시까지 신청하고, 10일 오후 4시에 결과를 확인합니다."
   - q: "선착순 예약 후 결제 기한은 언제인가요?"
     a: "약관상 신청 다음 날 오후 11시까지입니다. 이용일까지 7일 이내에 신청했다면 예약 시각부터 3시간 이내입니다."
   - q: "원하는 객실이 만실이면 어떻게 하나요?"
     a: "대기 신청이 표시되면 신청한 뒤 마이페이지에서 순위를 확인할 수 있습니다. 기존 예약자가 취소해야 다음 순번에 예약 기회가 돌아옵니다."
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
+rebuilt: 2027-01-01
 image_h: 1067
-noindex: true
-sitemap: false
-quality_hold: "기한 지남"
 ---
-12월 31일에 묵을 국립자연휴양림을 찾는다면 **11월 25일 오전 9시**에 숲나들e를 확인하면 됩니다. 숲나들e 회원은 로그인해 12월 30·31일에 남은 시설을 선착순으로 예약할 수 있습니다. 12월분 주말 추첨과 당첨자 결제는 이미 끝났습니다. 숙박료는 객실과 날짜에 따라 다릅니다. 국립지리산자연휴양림의 4인실 ‘덕평봉’은 1박에 비수기 주중 4만 5천 원, 성수기·주말 8만 2천 원입니다. 일정과 요금은 **2026년 11월 24일 확인 기준**입니다. [12월 예약 공지](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448) · [국립지리산자연휴양림 요금표](https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0190&menuId=004002005&ruleId=205)
+2월 17일 수요일에 묵을 국립자연휴양림 객실은 **1월 13일 오전 9시**에 열립니다. 2027년에도 수요일 오전 9시마다 5주 뒤 수요일부터 다음 화요일까지 묵을 객실이 선착순으로 열립니다. 금요일·토요일과 공휴일 전날은 전달 4~9일에 추첨으로 신청합니다. 설 연휴인 2월 5~8일도 추첨 대상이라 1월 9일 오후 6시를 넘기면 추첨 기회가 없습니다. 예약 일정과 요금은 **2027년 1월 1일 확인 기준**입니다. [숲나들e 2027년 예약 가능 기간 안내](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
 
 ## 주말은 추첨, 주중은 선착순
 
@@ -54,20 +52,39 @@ quality_hold: "기한 지남"
 | 예약 경로 | 언제 열리는지 | 어떤 일정에 맞는지 |
 | --- | --- | --- |
 | 비수기 주말 추첨 | 이용하는 달의 전달 4일 오전 9시~9일 오후 6시 접수, 10일 오후 4시 발표 | 금요일·토요일이나 공휴일 전날 숙박을 미리 계획할 때 |
-| 비수기 주중 선착순 | 6주 예약 일정에 따라 수요일 오전 9시 개시 | 주중에 갈 수 있고 날짜를 조정할 수 있을 때 |
-| 주말 추첨 뒤 잔여분 선착순 | 전달 15일 오전 9시부터 6주 예약 일정에 맞춰 차례로 개시 | 추첨에 응모하지 못했거나 떨어져 같은 날짜를 다시 찾을 때 |
+| 비수기 주중 선착순 | 매주 수요일 오전 9시에 5주 뒤 일주일치 예약이 열림 | 주중에 갈 수 있고 날짜를 조정할 수 있을 때 |
+| 주말 추첨 뒤 잔여분 선착순 | 전달 15일 오전 9시부터 날짜별로 차례로 열림 | 추첨에 응모하지 못했거나 떨어져 같은 날짜를 다시 찾을 때 |
 
-## 12월 30·31일은 25일 개시
+## 2027년 상반기 주중 예약 시작일
 
-12월 공지는 숙박일을 세 구간으로 나눠 안내합니다. 12월 1~22일분은 11월 15일 오전 9시, 12월 23~29일분은 11월 18일 오전 9시에 열렸습니다. 12월 30~31일분은 11월 25일 오전 9시에 열립니다. 크리스마스이브인 24일과 한 해의 마지막 날인 31일은 둘 다 12월 주말 추첨 대상이었지만 추첨 뒤 잔여분은 서로 다른 날에 열립니다.
+가고 싶은 날이 들어 있는 줄을 찾고, 왼쪽 날짜 오전 9시에 접속하면 됩니다. 모두 수요일입니다.
 
-**크리스마스 연휴와 12월 마지막 이틀을 모두 후보로 두었다면 연휴 숙박분은 지금 조회해 보세요. 11월 18일에 이미 열렸습니다. 30·31일 숙박분은 25일 오전 9시에 확인하는 편이 좋습니다.** 개시 시각부터 예약을 시도할 수 있습니다. 원하는 휴양림에 빈 객실이 있는지는 일반예약 화면에서 시설별로 확인해야 합니다. [12월 주말 추첨 결과 및 선착순 일정](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448)
+| 예약이 열리는 날 | 묵을 수 있는 날 |
+| --- | --- |
+| 1월 6일 | 2월 10~16일 |
+| 1월 13일 | 2월 17~23일 |
+| 1월 20일 | 2월 24일~3월 2일 |
+| 1월 27일 | 3월 3~9일 |
+| 2월 3일 | 3월 10~16일 |
+| 2월 24일 | 3월 31일~4월 6일 |
+| 3월 24일 | 4월 28일~5월 4일 |
+| 3월 31일 | 5월 5~11일 |
+| 4월 28일 | 6월 2~8일 |
+| 5월 26일 | 6월 30일~7월 6일 |
+
+표에 없는 주도 같은 간격으로 열립니다. 전체 날짜는 숲나들e 자주하는 질문에 올라온 2027년 표에서 볼 수 있습니다. 7월 15일부터 8월 24일까지는 이 일정이 아니라 성수기 추첨을 따르고, 추첨 계획은 5월에 공지됩니다. [2027년 선착순 예약 시작일 표](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
+
+## 설 연휴와 주말은 추첨부터
+
+주말 추첨은 한 달에 한 번입니다. 2월에 묵으려면 1월 4일 오전 9시부터 9일 오후 6시까지 신청하고, 10일 오후 4시에 결과를 봅니다. 2027년 2월의 추첨 대상은 5~8일, 12~13일, 19~20일, 26~28일입니다. 5월은 어린이날 전날인 4일과 부처님오신날 전날인 12일도 들어갑니다. [2027년 주말 추첨 대상일](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
+
+떨어졌거나 신청을 놓쳤다면 **15일 오전 9시**를 봅니다. 신청하지 않았거나 당첨되지 않은 객실이 이때부터 선착순으로 풀립니다. 1월분을 보면 12월 15일에 1월 1~19일, 16일에 20~26일, 23일에 27~31일 순서로 열렸습니다. 달의 뒤쪽 날짜일수록 며칠 늦게 열리므로 가려는 날짜를 공지에서 한 번 더 확인해야 합니다. [1월 추첨 결과와 선착순 일정](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?hmpgId=FRIP&twbbsId=281112&bbrssMsterId=BBRSSMSTER_00000001&menuId=004001)
 
 ## 당첨 뒤 결제해야 예약 확정
 
 1. **숙박일에 맞는 메뉴를 엽니다.** 숲나들e에 로그인한 뒤 추첨 접수 기간이면 `통합예약 → 추첨신청 → 주말 추첨`으로 들어갑니다. 주중이나 추첨 뒤 잔여 시설을 찾을 때는 `통합예약 → 일반예약`에서 휴양림과 숙박일을 조회합니다.
-2. **객실과 숙박일을 확인한 뒤 신청합니다.** 연말에 여러 날짜를 함께 찾아볼 때는 입실일과 숙박일수를 확인하고 동행 인원이 객실의 최대 인원을 넘지 않는지 살펴봅니다. 추첨으로 신청했다면 발표일에 `마이페이지 → 예약신청내역 → 추첨신청내역`에서 결과를 확인합니다.
-3. **결제 마감 시각까지 결제합니다.** 당첨됐다면 `결제대기내역`에서 공지에 적힌 기한 안에 결제해야 합니다. 12월분 당첨자는 11월 14일 오후 6시까지 결제해야 했고 기한을 넘기면 당첨이 자동 취소됐습니다. 선착순 일반 예약의 약관상 결제 기한은 신청 다음 날 오후 11시까지입니다. 이용일까지 7일 이내에 신청했다면 예약 시각부터 3시간 이내입니다. 알림을 기다리기보다 마이페이지에서 결과와 결제에 남은 시간을 직접 확인하는 편이 좋습니다. [12월 당첨자 결제 공지](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448) · [숲나들e 이용약관](https://foresttrip.go.kr/pot/mc/ms/insertStplatAgreeView.do?hmpgId=FRIP)
+2. **객실과 숙박일을 확인한 뒤 신청합니다.** 여러 날짜를 함께 찾아볼 때는 입실일과 숙박일수를 확인하고 동행 인원이 객실의 최대 인원을 넘지 않는지 살펴봅니다. 추첨으로 신청했다면 발표일에 마이페이지의 ‘추첨신청내역’에서 결과를 확인합니다.
+3. **결제 마감 시각까지 결제합니다.** 당첨됐다면 `결제대기내역`에서 공지에 적힌 기한 안에 결제해야 합니다. 1월분은 12월 10일에 발표하고 12월 14일 오후 6시까지 결제를 받았으며, 기한을 넘긴 당첨은 자동으로 취소됐습니다. 선착순 일반 예약의 약관상 결제 기한은 신청 다음 날 오후 11시까지입니다. 이용일까지 7일 이내에 신청했다면 예약 시각부터 3시간 이내입니다. 알림을 기다리기보다 마이페이지에서 결과와 결제에 남은 시간을 직접 확인하는 편이 좋습니다. [1월 당첨자 결제 공지](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?hmpgId=FRIP&twbbsId=281112&bbrssMsterId=BBRSSMSTER_00000001&menuId=004001) · [숲나들e 이용약관](https://foresttrip.go.kr/pot/mc/ms/insertStplatAgreeView.do?hmpgId=FRIP)
 
 ## 지리산 4인실 주중은 4만 5천 원
 
@@ -83,8 +100,8 @@ quality_hold: "기한 지남"
 
 ## 바로가기
 
-- [국립자연휴양림관리소: 2026년 12월 주말추첨제 당첨발표 알림 바로가기 →](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001&twbbsId=279448)
-- [숲나들e: 2026년 국립자연휴양림 선착순·주말 추첨제 예약 가능 기간 안내 바로가기 →](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
+- [국립자연휴양림관리소: 2027년 1월 주말추첨제 당첨발표 알림 바로가기 →](https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?hmpgId=FRIP&twbbsId=281112&bbrssMsterId=BBRSSMSTER_00000001&menuId=004001)
+- [숲나들e: 2027년 국립자연휴양림 선착순·주말 추첨제 예약 가능 기간 안내 바로가기 →](https://www.foresttrip.go.kr/pot/cc/fa/selectFaqBbrssListView.do?bbrssMsterId=BBRSSMSTER_00000002&hmpgId=FRIP&menuId=004004)
 - [산림청 국립지리산자연휴양림: 이용요금 바로가기 →](https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0190&menuId=004002005&ruleId=205)
 
 같이 보면 좋은 글:

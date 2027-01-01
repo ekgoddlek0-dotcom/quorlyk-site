@@ -78,5 +78,5 @@ image_h: 1067
 - [국가법령정보센터: 조세특례제한법 제121조의13 제주도여행객 면세점에 대한 간접세 등의 특례 바로가기 →](https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1022613567)
 
 같이 보면 좋은 글:
-- [국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터](/national-recreation-forest-reservation-guide/)
+- [2027년 국립자연휴양림 예약: 주중은 5주 전 수요일, 주말은 추첨](/national-recreation-forest-reservation-guide/)
 - [템플스테이 예약과 비용: 연말 1박 8만 원 사례와 프로그램별 차이](/temple-stay-booking-cost-programs/)

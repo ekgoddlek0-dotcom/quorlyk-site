@@ -84,4 +84,4 @@ image_h: 1067
 
 같이 보면 좋은 글:
 - [서울 4대 궁 관람료·관람시간·휴궁일·무료 입장 총정리 (관람료 인상 일정 확인 포함)](/seoul-palaces-fee-closing-days/)
-- [국립자연휴양림 예약: 12월 30·31일 숙박은 11월 25일 오전 9시부터](/national-recreation-forest-reservation-guide/)
+- [2027년 국립자연휴양림 예약: 주중은 5주 전 수요일, 주말은 추첨](/national-recreation-forest-reservation-guide/)

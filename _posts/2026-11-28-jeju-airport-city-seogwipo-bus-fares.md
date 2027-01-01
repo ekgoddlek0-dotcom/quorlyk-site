@@ -90,5 +90,5 @@ image_h: 1067
 - [제주특별자치도 제주버스정보시스템: 182번 실시간 노선 정보 바로가기 →](https://bus.jeju.go.kr/mobile/line/detailLine/405418201?alarmStationId=0&mode=normal&type=line)
 
 같이 보면 좋은 글:
-- [국립공원 야영장 예약과 요금: 자동차야영장 1박 1만 5천 원부터, 추첨·선착순 일정](/national-park-campsite-reservation-fees/)
+- [국립공원 야영장, 3일 전에는 전액 돌려받는데 이틀 전에는 얼마를 뗄까?](/national-park-campsite-reservation-fees/)
 - [국내 여행 준비 순서: 숙박 예약·교통·입장료 공식 사이트 확인법](/domestic-travel-booking-transport-admission-guide/)

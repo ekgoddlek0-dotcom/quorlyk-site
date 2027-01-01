@@ -1,5 +1,5 @@
 ---
-title: "두루누리 지원율 80%에서 60%로 줄었는데, 2027년 직원과 사장님은 얼마씩 아낄까?"
+title: "두루누리 지원율 80%에서 60%로 줄었는데, 2027년 직원과 사장님은 얼마를 아낄까?"
 category: money
 image: /assets/img/durunuri-social-insurance-subsidy.webp
 image_h: 1071
@@ -100,6 +100,6 @@ rebuilt: 2026-12-29
 - [고용노동부: 고용·산재보험 가입 촉진기간 운영 보도자료 바로가기 →](https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18507)
 
 같이 보면 좋은 글:
-- [어린이집 보육료와 가정양육수당 차이: 월 10만 원~54만 원 기준과 변경 신청일](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
+- [어린이집 보육료 전환, 15일 기준으로 달라지는 돈은?](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
 - [첫만남이용권 200만·300만 원 사용처: 온라인 결제와 현금화 제한](/first-meeting-voucher-usage-cash-rules/)
 - [배우자 출산휴가 20일, 4번으로 나눠 쓰는 방법과 급여 신청](/spouse-childbirth-leave-split-benefit-guide/)

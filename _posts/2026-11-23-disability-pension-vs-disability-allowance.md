@@ -84,4 +84,4 @@ image_h: 1067
 
 같이 보면 좋은 글:
 - [복지로 기초연금 배우자 동의: 국민연금공단이 안내한 문자 링크](/bokjiro-basic-pension-spouse-mobile-consent/)
-- [국민내일배움카드 기본 300만 원: 고용24 발급부터 11·12월 훈련 찾기까지](/national-learning-card-work24-training-guide/)
+- [국민내일배움카드 기본 300만 원: 고용24 발급부터 훈련 고르는 법까지](/national-learning-card-work24-training-guide/)

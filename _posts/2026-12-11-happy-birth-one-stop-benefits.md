@@ -95,7 +95,7 @@ image_h: 1067
 
 같이 보면 좋은 글:
 - [KTX·SRT 임산부 할인: 수서 출발도 코레일+에서 일반실 40%](/ktx-srt-pregnancy-discount-registration/)
-- [신생아 특례 디딤돌·버팀목 대출 금리 연 1.3~4.5%: 2026년 소득·한도 기준](/newborn-special-didimdol-buteommok-loan-2026/)
+- [신생아 특례대출 최대 4억인데, 2027년 순자산 기준은?](/newborn-special-didimdol-buteommok-loan-2026/)
 - [첫만남이용권 200만·300만 원 사용처: 온라인 결제와 현금화 제한](/first-meeting-voucher-usage-cash-rules/)
 
 > **임신·출산·육아 지원금 계산기:** 출생 시기·순위·지역·육아휴직을 고르면 받을 수 있는 금액과 신청 순서를 한 번에 보여 줍니다. [내 조건으로 계산하기 →](/tools/baby-benefit/)

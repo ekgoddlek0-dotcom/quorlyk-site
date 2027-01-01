@@ -86,8 +86,8 @@ image_h: 1067
 - [보건복지부: 사회보장급여 관련 공통서식에 관한 고시 별지 제6호서식 바로가기 →](https://law.go.kr/LSW/flDownload.do?bylClsCd=200203&flSeq=163660207#page=12)
 
 같이 보면 좋은 글:
-- [어린이집 보육료와 가정양육수당 차이: 월 10만 원~54만 원 기준과 변경 신청일](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
+- [어린이집 보육료 전환, 15일 기준으로 달라지는 돈은?](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
 - [KTX·SRT 임산부 할인: 수서 출발도 코레일+에서 일반실 40%](/ktx-srt-pregnancy-discount-registration/)
-- [신생아 특례 디딤돌·버팀목 대출 금리 연 1.3~4.5%: 2026년 소득·한도 기준](/newborn-special-didimdol-buteommok-loan-2026/)
+- [신생아 특례대출 최대 4억인데, 2027년 순자산 기준은?](/newborn-special-didimdol-buteommok-loan-2026/)
 
 > **임신·출산·육아 지원금 계산기:** 출생 시기·순위·지역·육아휴직을 고르면 받을 수 있는 금액과 신청 순서를 한 번에 보여 줍니다. [내 조건으로 계산하기 →](/tools/baby-benefit/)

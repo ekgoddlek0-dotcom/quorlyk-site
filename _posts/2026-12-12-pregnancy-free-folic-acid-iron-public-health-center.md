@@ -92,7 +92,7 @@ image_h: 1067
 - [횡성군보건소: 임산부 등록관리 바로가기 →](https://www.hsg.go.kr/health/contents.do?key=2130)
 
 같이 보면 좋은 글:
-- [신생아 특례 디딤돌·버팀목 대출 금리 연 1.3~4.5%: 2026년 소득·한도 기준](/newborn-special-didimdol-buteommok-loan-2026/)
+- [신생아 특례대출 최대 4억인데, 2027년 순자산 기준은?](/newborn-special-didimdol-buteommok-loan-2026/)
 - [첫만남이용권 200만·300만 원 사용처: 온라인 결제와 현금화 제한](/first-meeting-voucher-usage-cash-rules/)
 - [행복출산 원스톱 서비스: 출생신고 때 한 번에 신청하는 지원 목록](/happy-birth-one-stop-benefits/)
 

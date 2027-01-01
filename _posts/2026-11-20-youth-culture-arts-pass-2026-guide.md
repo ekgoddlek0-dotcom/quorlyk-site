@@ -118,6 +118,6 @@ rebuilt: 2026-12-29
 - [인천광역시: 2026년 청년문화예술패스 추가 발급 안내 바로가기 →](https://www.incheon.go.kr/culture/CU050101/view?curPage=1&nttNo=2046241)
 
 같이 보면 좋은 글:
-- [어린이집 보육료와 가정양육수당 차이: 월 10만 원~54만 원 기준과 변경 신청일](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
+- [어린이집 보육료 전환, 15일 기준으로 달라지는 돈은?](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
 - [첫만남이용권 200만·300만 원 사용처: 온라인 결제와 현금화 제한](/first-meeting-voucher-usage-cash-rules/)
 - [배우자 출산휴가 20일, 4번으로 나눠 쓰는 방법과 급여 신청](/spouse-childbirth-leave-split-benefit-guide/)

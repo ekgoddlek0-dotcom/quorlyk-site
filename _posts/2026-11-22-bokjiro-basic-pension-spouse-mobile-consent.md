@@ -78,5 +78,5 @@ image_h: 1067
 - [국민연금공단: 기초연금서비스 바로가기 →](https://www.nps.or.kr/pbcpgdnc/mainbiz/getOHAG0059M0.do)
 
 같이 보면 좋은 글:
-- [두루누리 사회보험료 월 최대 10만 3,960원: 11월분을 지원받는 조건](/durunuri-social-insurance-subsidy/)
-- [국민내일배움카드 기본 300만 원: 고용24 발급부터 11·12월 훈련 찾기까지](/national-learning-card-work24-training-guide/)
+- [두루누리 지원율 80%에서 60%로 줄었는데, 2027년 직원과 사장님은 얼마를 아낄까?](/durunuri-social-insurance-subsidy/)
+- [국민내일배움카드 기본 300만 원: 고용24 발급부터 훈련 고르는 법까지](/national-learning-card-work24-training-guide/)

@@ -87,5 +87,5 @@ image_h: 1067
 - [성남시 비전성남: 6월 호국보훈의 달, 성남은 기억합니다! 바로가기 →](https://snvision.seongnam.go.kr/21074)
 
 같이 보면 좋은 글:
-- [국민내일배움카드 기본 300만 원: 고용24 발급부터 11·12월 훈련 찾기까지](/national-learning-card-work24-training-guide/)
+- [국민내일배움카드 기본 300만 원: 고용24 발급부터 훈련 고르는 법까지](/national-learning-card-work24-training-guide/)
 - [장애인연금과 장애수당 차이: 월 최대 43만 9,700원과 월 6만 원을 받는 기준](/disability-pension-vs-disability-allowance/)
