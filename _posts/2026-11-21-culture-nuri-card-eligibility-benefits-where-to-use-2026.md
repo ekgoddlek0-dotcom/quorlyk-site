@@ -43,6 +43,9 @@ related:
   - "/spouse-childbirth-leave-split-benefit-guide/"
 last_modified_at: 2026-12-29
 rebuilt: 2026-12-29
+noindex: true
+sitemap: false
+quality_hold: "기한 지남"
 ---
 문화누리카드에 남은 2026년 지원금, 얼마가 12월 31일에 사라질까요? 기초생활수급자·차상위계층이 올해 받은 정부 지원금의 미사용 잔액은 **12월 31일 23시 59분**이 지나면 국고로 반납됩니다. 올해 기본 지원금은 1인당 15만 원입니다. 2027년 자동재충전에는 2026년 카드 발급 후 지원금 5만 원 이상 사용과 2027년 수급 자격 유지가 필요합니다. 먼저 문화누리 누리집이나 앱에서 사용액과 잔액을 확인해야 합니다. **2026년 12월 29일 확인 기준**입니다. [문화누리 카드 사용 안내](https://m.mnuri.kr/useOfCard/useInfo.do) · [진도군청 자동재충전 안내](https://jindo.go.kr/home/board/B0052.cs?act=read&articleId=200488)
 

@@ -39,6 +39,9 @@ faq:
     a: "열차 출발 전에 지정권을 반환하면 사용 횟수가 복구됩니다."
 last_modified_at: 2026-12-22
 image_h: 1067
+noindex: true
+sitemap: false
+quality_hold: "기한 지남"
 ---
 12월 기차여행에 내일로 패스 7만 원을 결제해도, 탈 열차의 좌석은 아직 정해지지 않습니다. **만 29세 이하 청년권은 선택 3일권 7만 원·연속 7일권 8만 원, 연령 제한 없는 일반권은 각각 10만 원·11만 원**입니다. 이용 시작일 7일 전부터 코레일+에서 구매할 수 있으며, 탑승 전에는 열차별 좌석권이나 입석권을 따로 발권해야 합니다. 2026년 12월 3일 확인 기준입니다. [코레일 요금·예매 안내](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&integrDeptCode=&key=911&nttNo=27300&pageIndex=16&searchCnd=all&searchCtgry=&searchKrwd=)
 
