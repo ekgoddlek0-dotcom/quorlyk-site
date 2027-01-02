@@ -17,3 +17,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ ga_id }}');
 if(location.hostname==='quorlyk.com'&&!navigator.webdriver){var g_=document.createElement('script');g_.async=1;g_.src='https://www.googletagmanager.com/gtag/js?id={{ ga_id }}';document.head.appendChild(g_)}</script>
 {% endif %}
+<script>/* 신청이 어느 채널, 어느 글과 도구를 거쳐 왔는지(2027-01-02). 이 탭에만 적어 두고, 신청하실 때만 함께 보낸다 */
+(function(){try{var S=sessionStorage;if(!S.getItem("from")){var u=new URLSearchParams(location.search),r=document.referrer?new URL(document.referrer).hostname:"";
+  var from=["utm_source","utm_medium","utm_campaign","utm_content"].map(function(k){return u.get(k)||""}).filter(Boolean);if(/^[A-Z0-9]{6,16}$/.test(u.get("r")||""))from.push("소개 "+u.get("r"));if(r&&r!==location.hostname)from.push(r);from=from.map(function(x){return x.slice(0,60)});S.setItem("from",JSON.stringify(from))}
+var t=JSON.parse(S.getItem("trail")||"[]");if(t[t.length-1]!==location.pathname)t.push(location.pathname);if(t.length>6)t.splice(1,t.length-6);S.setItem("trail",JSON.stringify(t))}catch(_){}})()</script>

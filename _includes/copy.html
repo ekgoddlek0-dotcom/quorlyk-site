@@ -29,5 +29,5 @@
   document.querySelector("[data-all]").addEventListener("click",function(){넣기([].map.call(document.querySelectorAll(".ci"),function(x){return "["+x.querySelector("h2").textContent+"]\n"+x.querySelector("pre").textContent}).join("\n\n\n"),this)});
 })();
 </script>
-{% else %}<section class="wl cpy"><div class="w"><h1>복사해서 바로 쓰는<br>문구 모음</h1><p class="ld">손님에게 보낼 말과 회사에 낼 서류를 매번 새로 쓰지 마세요. 가입 없이 복사하고 〔 〕 안만 바꾸면 됩니다.</p>
+{% else %}<section class="wl cpy"><div class="w"><h1>아직도 매번 새로 쓰세요?<br>복사해서 쓰는 문구 모음</h1><p class="ld">손님에게 보낼 말과 회사에 낼 서류를 매번 새로 쓰지 마세요. 가입 없이 복사하고 〔 〕 안만 바꾸면 됩니다.</p>
 {% assign gs = "사장님,직장인" | split: "," %}{% for g in gs %}<h2 style="margin-top:64px">{{ g }}이 쓰는 문구</h2><ul class="cl">{% for c in site.data.copy %}{% if c.who == g %}<li><a href="/copy/{{ c.id }}/"><b>{{ c.name }}</b><span>{{ c.list }}</span></a></li>{% endif %}{% endfor %}</ul>{% endfor %}</div></section>{% endif %}

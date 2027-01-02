@@ -15,5 +15,6 @@ layout: sales
 {% endfor %}{% if F.kinds %}<label>업종<select name="업종">{% for k in F.kinds %}<option>{{ k }}</option>{% endfor %}</select></label>{% endif %}
 <label class="f">받으실 메일<input name="이메일" type="email" required autocomplete="email"></label>
 <label class="ck f"><input type="checkbox" required><span>적어 주신 내용을 답장을 보내는 데 쓰는 것에 동의합니다. 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
+{% assign w0 = F.worry[0] %}{% assign w1 = F.worry[1] %}{% assign w2 = F.worry[2] %}{% include worry.html a=w0 b=w1 c=w2 %}
 <button class="b f">{{ F.button }}</button></form></div></section>
 {% else %}<section class="sec st" id="next"><div class="w nxk"><h2>{{ page.next_h }}</h2><p class="ld">{{ page.next }}</p><p class="nb"><a class="b" href="/auto/?utm_source=tool&amp;utm_content={{ page.tool }}#start" data-ev="tool_next_{{ page.tool }}">{{ page.next_b | default: "되는지 물어보기" }}</a></p>{% unless page.url == "/tools/" %}<p><a class="u" href="/tools/">다른 무료 도구 보기</a></p>{% endunless %}</div></section>{% endif %}

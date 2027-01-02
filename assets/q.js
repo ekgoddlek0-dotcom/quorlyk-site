@@ -5,8 +5,7 @@ var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){retur
 var ev=function(n,p){try{gtag("event",n,p||{})}catch(_){}};
 var one=function(v){return String(v||"").replace(/\s+/g," ").trim()};
 function oid(){var d=new Date(),p=function(n){return String(n).padStart(2,"0")};return"Q"+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+p(d.getHours())+p(d.getMinutes())+Math.random().toString(36).slice(2,5).padEnd(3,"0").toUpperCase()}
-var from=[];try{from=JSON.parse(sessionStorage.getItem("from")||"null");if(!from){var u=new URLSearchParams(location.search),r=document.referrer?new URL(document.referrer).hostname:"";
-  from=["utm_source","utm_medium","utm_campaign","utm_content"].map(function(k){return u.get(k)||""}).filter(Boolean);if(/^[A-Z0-9]{6,16}$/.test(u.get("r")||""))from.push("소개 "+u.get("r"));if(r&&r!==location.hostname)from.push(r);from=from.map(function(x){return x.slice(0,60)});sessionStorage.setItem("from",JSON.stringify(from))}}catch(_){from=[]}
+var got=function(k){try{return JSON.parse(sessionStorage.getItem(k)||"[]")}catch(_){return[]}},from=got("from"),trail=got("trail");   // 적는 곳은 _includes/analytics.html (모든 화면)
 document.addEventListener("click",function(e){var a=e.target.closest("[data-ev]");if(a)ev(a.dataset.ev)});
 
 // 꾸미는 말(한·두·네·이·그·더…)과 숫자가 줄 끝에 홀로 남지 않게 뒷말과 묶는다(12-26 "빠지는 네")
@@ -78,7 +77,7 @@ $$("form[data-lead]").forEach(function(f){var began=0;f.addEventListener("input"
     var L=["주문번호: "+id,"상품: "+(f.dataset.item||"대행"),"구성: "+f.dataset.lead,"금액: 0","이름: "+(one(fd.get("이름"))||one(fd.get("상호"))||"사장"),"이메일: "+mail];
     ["연락처","상호","업종","지역","고민","채널","시안","선택","사례동의","결제방법"].forEach(function(k){var v=one(fd.get(k));if(v)L.push(k+": "+v.slice(0,900))});
     if(dx)L.push("진단: "+dx);
-    L.push("결제: 무료","유입: "+(from.concat([location.pathname,f.id]).join(" / ")));btn.disabled=true;btn.textContent="보내는 중입니다";
+    L.push("결제: 무료","유입: "+(from.concat(trail.length>1?["거쳐 온 화면 "+trail.slice(0,-1).join(" > ")]:[],[location.pathname,f.id]).join(" / ")));btn.disabled=true;btn.textContent="보내는 중입니다";
     window.quorlykSend(L).then(function(){ev("generate_lead",{form_id:f.id});var x=document.createElement("div");x.className="done f";x.setAttribute("role","status");
       x.innerHTML='<b></b><p class="m"></p><p class="n"></p>';$("b",x).textContent=f.dataset.done||"신청이 들어왔습니다";(f.dataset.msg||"").split("{메일}").forEach(function(t,k){if(k)$(".m",x).appendChild(Object.assign(document.createElement("span"),{className:"ml",textContent:mail}));$(".m",x).append(tie(t))});$(".n",x).textContent="신청번호 "+id;
       if(f.dataset.after){var t=document.getElementById(f.dataset.after);if(t){var c=t.content.cloneNode(true);$$("[data-v]",c).forEach(function(n){var k=n.dataset.v;n.textContent=k==="번호"?id:one(fd.get(k))});x.appendChild(c)}}
