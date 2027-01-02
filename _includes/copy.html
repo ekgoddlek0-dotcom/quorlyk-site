@@ -1,0 +1,33 @@
+<style>
+.cpy{padding:clamp(40px,5vw,76px) 0 clamp(56px,6vw,88px)}.cpy h1{font-size:clamp(32px,4vw,54px)}.cpy .ld{margin-top:22px;max-width:34em}.cpy .mt{margin-top:16px;font-size:15.5px;color:var(--ts)}.cpy .b{margin-top:30px}
+.ci{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(20px,4vw,64px);padding:clamp(34px,3.6vw,54px) 0;border-top:1px solid #cfcabf;align-items:start}.ci h2,.ci h3{font-size:clamp(22px,1.9vw,27px);line-height:1.42}.ci p{margin-top:8px;color:var(--ts);font-size:16px}.ci .b{margin-top:20px;min-height:52px;padding:10px 24px;font-size:16.5px;line-height:1.4}
+.ci pre{margin:0;background:var(--paper);box-shadow:var(--sh);padding:clamp(24px,2.8vw,42px);font:400 17px/1.85 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:var(--ls,.02em);white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink)}.ci mark{background:#fbe9c9;color:inherit;padding:1px 2px;white-space:nowrap}
+.ct{width:100%;border-collapse:collapse;margin-top:34px;font-size:17px;line-height:1.6}.ct th{text-align:left;font-weight:600;padding:14px 18px 14px 0;border-bottom:2px solid var(--ink);color:var(--sub);white-space:nowrap}.ct td{padding:18px 18px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}.ct td:first-child{font-weight:700;width:22%}.ct+h2{margin-top:72px}.cn{margin-top:24px;color:var(--sub);font-size:16px}
+.cd{margin:30px 0 0;padding:0;list-style:none;max-width:46em}.cd li{padding:18px 0;border-top:1px solid #cfcabf}.cs{margin-top:34px;font-size:15.5px;line-height:1.9;color:var(--sub)}.cs a{text-decoration:underline;text-underline-offset:4px}
+.cl{margin:34px 0 0;padding:0;list-style:none}.cl a{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px 40px;padding:26px 0;border-top:1px solid #cfcabf;align-items:baseline}.cl b{font-size:clamp(20px,1.8vw,25px);line-height:1.4}.cl a:hover b{text-decoration:underline;text-underline-offset:6px}.cl span{color:var(--ts)}
+@media(max-width:760px){.cpy h1{font-size:min(8.4vw,36px)}.ci,.cl a{grid-template-columns:minmax(0,1fr)}.cpy .b,.ci .b{width:100%}.ci pre{font-size:16.5px}.ct,.ct tbody,.ct tr,.ct td{display:block;width:auto!important}.ct thead{display:none}.ct tr{padding:20px 0;border-bottom:1px solid var(--line)}.ct td{border:0;padding:4px 0}.ct td:first-child{font-size:19px;padding-bottom:8px}.ct td:not(:first-child):before{content:attr(data-h);display:block;font-size:14.5px;font-weight:600;color:var(--sub)}}
+#copy{background:var(--wall)}
+</style>
+{% if include.id %}{% assign c = site.data.copy | where: "id", include.id | first %}
+<section class="wl cpy"><div class="w"><h1>{{ c.h1 }}</h1><p class="ld">{{ c.lead }}</p><p class="mt">고친 날 2027년 1월 1일, 읽는 데 {{ c.min }}분</p><button class="b" type="button" data-all data-ev="copy_all_{{ c.id }}">문구 {{ c.items | size }}개 모두 복사</button></div></section>
+{% capture table %}<section class="sec"><div class="w"><h2>{{ c.tt }}</h2><table class="ct"><thead><tr>{% for h in c.th %}<th>{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in c.rows %}<tr>{% for x in r %}<td data-h="{{ c.th[forloop.index0] }}">{{ x }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>{% if c.rows2 %}<h2>{{ c.tt2 }}</h2><table class="ct"><thead><tr>{% for h in c.th %}<th>{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in c.rows2 %}<tr>{% for x in r %}<td data-h="{{ c.th[forloop.index0] }}">{{ x }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>{% endif %}{% if c.note %}<p class="cn">{{ c.note }}</p>{% endif %}{% if c.src %}<p class="cs">{% for s in c.src %}<a href="{{ s[1] | escape }}" rel="noopener">{{ s[0] }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>{% endif %}</div></section>{% endcapture %}
+{% if c.table_first %}{{ table }}{% endif %}
+<section class="wl cpy" id="copy"><div class="w">{% for x in c.items %}<div class="ci"><div><h2>{{ x[0] }}</h2><p>{{ x[1] }}</p><button class="b o" type="button" data-one data-ev="copy_one_{{ c.id }}" aria-label="{{ x[0] }} 복사">{{ forloop.index }}번 문구 복사</button></div><pre>{{ x[2] | escape | replace: "〔", "<mark>〔" | replace: "〕", "〕</mark>" }}</pre></div>{% endfor %}</div></section>
+{% unless c.table_first %}{{ table }}{% endunless %}
+<section class="sec soft"><div class="w"><h2>{{ c.dt | default: "이럴 때는 쓰지 마세요" }}</h2><ul class="cd">{% for d in c.dont %}<li>{{ d }}</li>{% endfor %}</ul></div></section>
+<section class="sec"><div class="w"><h2>{{ c.next }}</h2><p class="ld">한 주에 몇 시간이 들어가는지 30초면 계산해 볼 수 있습니다. 가입이나 연락처는 필요 없습니다.</p><p style="margin-top:28px"><a class="b" href="/auto/?utm_source=copy&amp;utm_content={{ c.id }}#check" data-ev="copy_next_{{ c.id }}">30초 진단 해 보기</a></p><p class="cs"><a href="/auto/?utm_source=copy&amp;utm_content={{ c.id }}#start" data-ev="copy_ask_{{ c.id }}">{% if c.who == "사장님" %}우리 가게{% else %}우리 회사{% endif %}에 맞게 만들 수 있는지 물어보기</a><br><a href="/copy/">다른 문구 보기</a></p>{% if c.see %}<ul class="cl">{% for s in c.see %}<li><a href="{{ s[0] }}"><b>{{ s[1] }}</b><span>{{ s[2] }}</span></a></li>{% endfor %}</ul>{% endif %}</div></section>
+<div id="cpok" role="status" aria-live="polite" class="skip"></div>
+<script>
+(function(){
+  var 말=document.getElementById("cpok");
+  function 넣기(t,b){
+    var 됨=function(){var 전=b.dataset.t||(b.dataset.t=b.textContent);b.textContent="복사했습니다";말.textContent="복사했습니다";clearTimeout(b.tm);b.tm=setTimeout(function(){b.textContent=전;말.textContent=""},1800)};
+    var 옛=function(){var a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;top:0;opacity:0";document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();if(ok)됨();else b.textContent="글을 길게 눌러 복사해 주세요"};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(됨,옛);else 옛();
+  }
+  document.querySelectorAll("[data-one]").forEach(function(b){b.addEventListener("click",function(){넣기(b.closest(".ci").querySelector("pre").textContent,b)})});
+  document.querySelector("[data-all]").addEventListener("click",function(){넣기([].map.call(document.querySelectorAll(".ci"),function(x){return "["+x.querySelector("h2").textContent+"]\n"+x.querySelector("pre").textContent}).join("\n\n\n"),this)});
+})();
+</script>
+{% else %}<section class="wl cpy"><div class="w"><h1>복사해서 바로 쓰는<br>문구 모음</h1><p class="ld">손님에게 보낼 말과 회사에 낼 서류를 매번 새로 쓰지 마세요. 가입 없이 복사하고 〔 〕 안만 바꾸면 됩니다.</p>
+{% assign gs = "사장님,직장인" | split: "," %}{% for g in gs %}<h2 style="margin-top:64px">{{ g }}이 쓰는 문구</h2><ul class="cl">{% for c in site.data.copy %}{% if c.who == g %}<li><a href="/copy/{{ c.id }}/"><b>{{ c.name }}</b><span>{{ c.list }}</span></a></li>{% endif %}{% endfor %}</ul>{% endfor %}</div></section>{% endif %}
