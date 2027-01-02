@@ -26,3 +26,40 @@ id-photo:
   preview: {unit: 90, buy_rate: 0.03}
   inflow: {way: 네이버 검색, monthly: 2390}
   stop: 여권과 주민등록증에 쓸 수 없고 제출을 금지하는 채용 공고가 있다
+
+# ── 2027-01-02 대표님 "전부 외부 공개, 가격은 시중 시세로", "할 수 있는 것도 그냥 해" ── 가격은 _data/pack.yml, 근거는 products/시세-2027-01-02.md
+# 원가와 미리보기가 0원인 까닭: 구독 안에 있는 도구와 우리 컴퓨터만 쓴다(유료 API 없음). 사람이 확인하는 시간은 셈에 넣지 않았다.
+ai-search:
+  name: AI 검색 노출 무료 진단
+  path: /tools/ai-search/
+  state: live
+  approved: 2027-01-02
+  pain: {who: 홈페이지가 있는 가게와 회사, want: AI에게 물었을 때 우리 이름이 나오는 것, proof: AEO, monthly: 1950}
+  cost: {price: 290000, unit: 0}
+  preview: {unit: 0, buy_rate: 0.03}
+  inflow: {way: 네이버 검색, monthly: 1950}
+ad-pack:
+  name: 광고 이미지와 상세페이지
+  path: /tools/ad-pack/
+  state: live
+  approved: 2027-01-02
+  pain: {who: 온라인으로 파는 사장님, want: 광고비를 쓰고도 손님이 나가는 손해 줄이기, proof: 배너제작, monthly: 6720}
+  cost: {price: 90000, unit: 0}
+  preview: {unit: 0, buy_rate: 0.03}
+  inflow: {way: 네이버 검색, monthly: 2720}
+shorts:
+  name: 얼굴 없이 만드는 짧은 영상
+  path: /tools/shorts/
+  state: live
+  approved: 2027-01-02
+  pain: {who: 찍을 사람과 시간이 없는 사장님, want: 영상을 꾸준히 올리는 것, proof: AI영상제작, monthly: 4330}
+  cost: {price: 90000, unit: 0}
+  preview: {unit: 0, buy_rate: 0.03}
+  inflow: {way: 네이버 검색, monthly: 4330}
+review-reply: {name: 리뷰 답글 만들기, path: /tools/review-reply/, state: free}
+report: {name: 매출 보고서 만들기, path: /tools/report/, state: free}
+minutes: {name: 회의록 정리, path: /tools/minutes/, state: free}
+risk: {name: 위험성평가표 양식, path: /tools/risk/, state: free}
+hwp: {name: 한글 파일 보기, path: /tools/hwp/, state: free}
+price: {name: 할인율과 마진 계산, path: /tools/price/, state: free}
+missed-call: {name: 부재중 전화 답장 문구, path: /tools/missed-call/, state: free}

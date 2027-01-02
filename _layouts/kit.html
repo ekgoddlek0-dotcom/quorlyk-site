@@ -1,0 +1,19 @@
+---
+layout: sales
+---
+{% comment %}새 도구와 새 상품 화면의 공통 틀. 본문이 도구와 고유 구역, 그 뒤에 요금·질문·신청(_data/pack.yml)이나 다음 걸음이 붙는다.{% endcomment %}
+{% assign P = site.data.pack[page.pack] %}
+<link rel="stylesheet" href="/assets/kit.css?v={{ site.time | date: '%s' }}">
+<script src="/assets/t/kit.js?v={{ site.time | date: '%s' }}"></script>
+{{ content }}
+{% if P %}<section class="sec" id="price"><div class="w"><h2>{{ P.price_h }}</h2><div class="pr">{% for r in P.rows %}<a class="ro" href="{% if r[2] == 0 and page.pack == 'review-reply' %}#main{% else %}#start{% endif %}" data-ev="price_{{ page.pack }}_{{ forloop.index }}"><b>{{ r[0] }}</b><ul>{% for x in r[1] %}<li>{{ x }}</li>{% endfor %}</ul><strong>{% if r[2] == 0 %}0{% else %}{{ r[2] | divided_by: 1000 }},000{% endif %}<small>원{% if r[3] != "" %}, {{ r[3] }}{% endif %}</small></strong></a>{% endfor %}</div><p class="pc">적힌 금액이 내시는 전부입니다. 세금계산서가 꼭 필요하시면 신청하실 때 적어 주세요. 쿼릭은 간이과세자라 발행하지 못합니다.</p></div></section>{% endif %}
+{% assign Q = P.faq | default: page.faq %}{% if Q %}<section class="sec soft"><div class="w fq"><h2>자주 묻는 <br>질문</h2><div>{% for x in Q %}<details{% if forloop.first %} open{% endif %}><summary>{{ x[0] }}</summary><p>{{ x[1] }}</p></details>{% endfor %}</div></div></section>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{% for x in Q %}{"@type":"Question","name":{{ x[0] | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ x[1] | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% if P %},{"@type":"Service","name":{{ P.service | jsonify }},"areaServed":"KR","provider":{"@id":"https://quorlyk.com/#org"},"offers":[{% for r in P.rows %}{"@type":"Offer","name":{{ r[0] | jsonify }},"price":{{ r[2] }},"priceCurrency":"KRW"}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endif %}]}</script>{% endif %}
+{% if P %}{% assign F = P.form %}<section class="sec st" id="start"><div class="w go"><div><h2>{{ F.h }}</h2><p class="ld">{{ F.ld }}</p></div>
+<form id="{{ F.id }}" data-item="새상품" data-lead="{{ F.lead }}" data-done="{{ F.done }}" data-msg="{{ F.msg }}">
+{% for x in F.fields %}<label{% if x[3] == 2 or x[0] == "채널" %} class="f"{% endif %}>{{ x[1] }}{% if x[3] == 0 %} (없으면 비워 두세요){% endif %}{% if x[3] == 2 %}<textarea name="{{ x[0] }}" maxlength="800" required placeholder="{{ x[2] }}"></textarea>{% else %}<input name="{{ x[0] }}" maxlength="120"{% if x[3] == 1 %} required{% endif %} placeholder="{{ x[2] }}">{% endif %}</label>
+{% endfor %}{% if F.kinds %}<label>업종<select name="업종">{% for k in F.kinds %}<option>{{ k }}</option>{% endfor %}</select></label>{% endif %}
+<label class="f">받으실 메일<input name="이메일" type="email" required autocomplete="email"></label>
+<label class="ck f"><input type="checkbox" required><span>적어 주신 내용을 답장을 보내는 데 쓰는 것에 동의합니다. 내용은 쿼릭의 구글 설문지에 보관하고 1년 안에 지웁니다. <a href="/privacy/" style="text-decoration:underline">개인정보처리방침</a></span></label>
+<button class="b f">{{ F.button }}</button></form></div></section>
+{% else %}<section class="sec st" id="next"><div class="w nxk"><h2>{{ page.next_h }}</h2><p class="ld">{{ page.next }}</p><p class="nb"><a class="b" href="/auto/?utm_source=tool&amp;utm_content={{ page.tool }}#start" data-ev="tool_next_{{ page.tool }}">{{ page.next_b | default: "되는지 물어보기" }}</a></p>{% unless page.url == "/tools/" %}<p><a class="u" href="/tools/">다른 무료 도구 보기</a></p>{% endunless %}</div></section>{% endif %}

@@ -1,0 +1,41 @@
+---
+layout: kit
+tool: report
+title: "보고서 양식, 매출 엑셀을 넣으면 주간·월간 보고서로 | 쿼릭"
+description: "매출이나 접수 엑셀을 넣으면 이번 기간과 지난 기간을 비교한 보고서가 바로 나옵니다. 파일은 이 화면 안에서만 읽습니다. 회원가입 없이 무료입니다."
+permalink: /tools/report/
+stage: 1
+cta: "#next"
+cta_text: 맞춤 보고서 문의
+faq: [["파일이 어디로 보내지나요?", "보내지 않습니다. 파일은 지금 쓰시는 컴퓨터의 이 화면 안에서만 읽고, 화면을 닫으면 사라집니다."], ["어떤 엑셀이면 되나요?", "날짜 칸이 있는 표면 됩니다. 매출, 주문, 예약, 접수 명부가 모두 됩니다. 금액 칸이 있으면 금액을 더하고, 없으면 건수를 셉니다."], ["칸을 잘못 읽었어요", "‘읽은 칸’에서 날짜, 금액, 나누어 볼 칸을 직접 고르시면 바로 다시 계산합니다."], ["매주 같은 보고서를 자동으로 받을 수 있나요?", "쓰시는 파일과 보고서 모양에 맞춘 프로그램으로 만들어 드립니다. 엑셀 한 종류는 290,000원부터이고, 되는지부터 무료로 알려 드립니다."]]
+next_h: "매주 같은 보고서를<br>만들고 계세요?"
+next: "판매처가 여럿이거나 회사 양식이 따로 있으면 맞춰서 만들어 드립니다. 지금 하시는 순서만 적어 주시면 되는 일과 안 되는 일을 먼저 알려 드립니다."
+next_b: 우리 회사 양식 문의하기
+---
+<section class="wl kh"><div class="w"><h1>엑셀을 넣으면<br>보고서가 나옵니다</h1><p class="ld">날짜와 금액이 있는 파일이면 됩니다. 지난주나 지난달과 견주어 무엇이 늘고 줄었는지 글과 표로 정리합니다.</p>
+<div class="kt"><div class="in"><label class="drop f" id="d"><b>여기에 엑셀 파일을 놓으세요.</b><span>눌러서 고르셔도 됩니다.</span><input type="file" accept=".xlsx,.xls,.csv" aria-label="엑셀 파일 고르기"></label><p class="f er" id="er" role="alert" hidden></p>
+<label>기간<select id="u"><option value="">알아서</option><option value="주">한 주씩</option><option value="월">한 달씩</option><option value="전체">전체 한 번에</option></select></label><label>날짜 칸<select id="c0"></select></label><label>금액 칸<select id="c1"></select></label><label>나누어 볼 칸<select id="c2"></select></label>
+<label class="f">보고서 제목<input id="tt" maxlength="40" value="매출 보고"></label><p class="f"><small id="nm"></small></p></div>
+<div class="out"><h2 id="h">매출 보고</h2><p class="nt" id="g" style="margin-top:4px"></p><div class="num" id="n"></div><ul class="say" id="s"></ul><div class="tb"><table id="t"></table></div><div class="act"><button type="button" class="b" id="cp">보고서 글 복사</button><button type="button" class="b o" id="xl">엑셀로 받기</button><button type="button" class="b o" id="pr">인쇄하거나 PDF로</button></div></div></div></div></section>
+<section class="sec"><div class="w"><h2>보고서에서<br>보는 것</h2><ul class="rw"><li><b>이번과 지난번</b><p>같은 길이의 기간끼리 견줍니다. 아직 끝나지 않은 주는 지난주의 같은 요일까지만 봅니다</p></li><li><b>무엇이 바뀌었나</b><p>상품이나 판매처별로 나누어 가장 많이 늘고 줄어든 것을 먼저 적습니다</p></li><li><b>요일</b><p>하루 평균이 높은 요일과 낮은 요일을 알려 줍니다</p></li><li><b>빠진 줄</b><p>날짜나 금액을 읽지 못한 줄은 버리지 않고 몇 줄인지 적어 둡니다</p></li></ul></div></section>
+<style>.say{margin-top:20px}.say li{position:relative;padding:5px 0 5px 20px}.say li:before{content:"";position:absolute;left:2px;top:1.05em;width:7px;height:7px;background:var(--ink)}</style>
+<script src="/assets/t/report.js?v={{ site.time | date: '%s' }}"></script>
+<script>
+(function(){var $=K.$,표=null,이름="",R=null;
+function 견본(){var L=[["주문일","판매처","상품","금액"]],g=[["스마트스토어","극세사 담요",19900],["쿠팡","스텐 텀블러",14900],["스마트스토어","실리콘 주걱",4900],["매장","극세사 담요",19900],["쿠팡","극세사 담요",19900]];for(var d=0;d<14;d++)for(var i=0;i<(d<7?3:4)+(d%7>4?1:0);i++){var x=g[(d*2+i)%5],t=new Date(2026,11,14+d);L.push([t.getFullYear()+"-"+(t.getMonth()+1)+"-"+t.getDate(),x[0],x[1],x[2]*(1+(d+i)%3)])}return L}
+function 그리기(고름){R=qReport.정리(표,고름||{},{단위:$("#u").value||undefined,해:new Date().getFullYear()});var er=$("#er");er.hidden=!R.잘못;if(R.잘못){er.textContent=R.잘못;if(!R.칸)return}
+var 머=((R.칸&&R.칸.칸)||[]).map(String);[["#c0","날짜"],["#c1","금액"],["#c2","나눔"]].forEach(function(k){var s=$(k[0]),v=R.칸[k[1]];s.innerHTML=(k[1]==="날짜"?"":'<option value="-1">없음</option>')+머.map(function(h,i){return'<option value="'+i+'"'+(i===v?" selected":"")+">"+K.e(h||i+1+"번째 칸")+"</option>"}).join("")});
+if(R.잘못)return;$("#h").textContent=$("#tt").value||"보고서";$("#g").textContent=기(R.기간)+(R.지난기간?", 지난번은 "+기(R.지난기간):"");$("#nm").textContent=이름+"에서 "+R.줄수+"줄을 셌습니다."+[["취소","취소하거나 환불한"],["날짜","날짜를 읽지 못한"],["금액","금액을 읽지 못한"]].map(function(k){return R.빠짐[k[0]]?" "+k[1]+" "+R.빠짐[k[0]]+"줄은 뺐습니다.":""}).join("");
+var u=R.단위;$("#n").innerHTML="<div class=r><span>이번</span><b>"+K.won(R.이번)+u+"</b></div>"+(R.지난!=null?"<div><span>지난번</span><b>"+K.won(R.지난)+u+"</b></div><div><span>차이</span><b>"+(R.이번>=R.지난?"+":"-")+K.won(Math.abs(R.이번-R.지난))+u+"</b></div>":"");
+$("#s").innerHTML=R.문장.map(function(x){return"<li>"+K.e(x)+"</li>"}).join("");
+$("#t").innerHTML=R.항목.length?"<thead><tr><th>"+K.e(머[R.칸.나눔]||"나눔")+'</th><th class="n">이번</th>'+(R.지난!=null?'<th class="n">지난번</th>':"")+"</tr></thead><tbody>"+R.항목.slice(0,12).map(function(x){return"<tr><td>"+K.e(x.이름)+'</td><td class="n">'+K.won(x.이번)+"</td>"+(R.지난!=null?'<td class="n">'+K.won(x.지난||0)+"</td>":"")+"</tr>"}).join("")+"</tbody>":""}
+function 기(s){return String(s).replace(/20\d\d-0?(\d+)-0?(\d+)/g,"$1월 $2일").replace(/\s*~\s*/,"부터 ")+(/~/.test(s)?"까지":"")}
+function 고른(){return{날짜:+$("#c0").value,금액:+$("#c1").value,나눔:+$("#c2").value}}
+["#c0","#c1","#c2"].forEach(function(s){$(s).addEventListener("change",function(){그리기(고른())})});$("#u").addEventListener("change",function(){그리기(고른())});$("#tt").addEventListener("input",function(){$("#h").textContent=this.value||"보고서"});
+K.파일($("#d"),function(f){f.arrayBuffer().then(function(b){return K.엑셀도구().then(function(X){var w;if(/\.csv$/i.test(f.name)){var t=new TextDecoder("utf-8").decode(b);if(t.indexOf("\ufffd")>=0)t=new TextDecoder("euc-kr").decode(b);w=X.read(t,{type:"string",raw:true})}else w=X.read(b,{cellDates:true});
+var best=[];w.SheetNames.forEach(function(n){var a=X.utils.sheet_to_json(w.Sheets[n],{header:1,raw:true,defval:""});if(a.length>best.length)best=a});표=best;이름=f.name;그리기();K.ev("report_file")})}).catch(function(){var e=$("#er");e.hidden=false;e.textContent="파일을 읽지 못했습니다. 암호가 걸려 있으면 풀고 다시 넣어 주세요."})});
+$("#cp").addEventListener("click",function(){R&&!R.잘못&&K.복사(qReport.글(R,$("#tt").value||"보고서"),this);K.ev("report_copy")});
+$("#xl").addEventListener("click",function(){if(!R||R.잘못)return;K.엑셀({"보고서":[[$("#tt").value||"보고서"],["기간",R.기간],["이번",R.이번],["지난번",R.지난==null?"":R.지난],[]].concat(R.문장.map(function(x){return[x]}),[[],["나눔","이번","지난번"]],R.항목.map(function(x){return[x.이름,x.이번,x.지난==null?"":x.지난]}))},$("#tt").value||"보고서",this,[40,18,18]);K.ev("report_xls")});
+$("#pr").addEventListener("click",function(){K.ev("report_print");print()});
+표=견본();이름="예로 넣어 둔 표";그리기()})();
+</script>

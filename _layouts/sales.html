@@ -26,14 +26,14 @@
 <body class="p-{{ page.biz | default: page.doc | default: page.tool | default: page.name | replace: '.html', '' | replace: '.md', '' }}{% if page.look %} p-{{ page.look }}{% endif %}">
 <a class="skip" href="#main">본문으로</a>
 <header class="hd{% if kk or page.stage %} on{% endif %}"><div class="w"><a class="lg" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="26" height="26"><path d="M50 20a30 30 0 1 0 0 60h30V50a30 30 0 0 0-30-30Zm0 15a15 15 0 1 1 0 30a15 15 0 0 1 0-30Z" fill="#16181b" fill-rule="evenodd"/><rect x="65" y="65" width="15" height="15" fill="#d9301a"/></svg>쿼릭</a>
-<nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a></nav>
+<nav aria-label="메뉴"><a href="/#work">견본</a><a href="/auto/"{% if page.url == '/auto/' %} aria-current="page"{% endif %}>업무 자동화</a><a href="{% unless page.url == '/auto/' or page.pack %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a></nav>
 <a class="b s" href="{{ page.cta | default: '/#start' }}" data-ev="cta_top">{{ page.cta_text | default: '무료 시안 받기' }}</a>
-<details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="{% unless page.url == '/auto/' %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
+<details class="mnu"><summary aria-label="메뉴 열기"></summary><nav aria-label="전체 메뉴"><a href="/#work">견본</a><a href="/auto/">업무 자동화</a><a href="{% unless page.url == '/auto/' or page.pack %}/{% endunless %}#price">요금</a><a href="/#faq">질문</a><a href="/quote/">무료 견적서 양식</a></nav></details></div></header>
 <main id="main">{{ content }}</main>
 <footer class="ft"><div class="w">
-<nav aria-label="만드는 것"><b>만드는 것</b><a href="/work/">견본 홈페이지 14개</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/#price">요금</a></nav>
+<nav aria-label="만드는 것"><b>만드는 것</b><a href="/work/">견본 홈페이지 14개</a><a href="/auto/">업무 자동화</a><a href="/landing/">랜딩페이지</a><a href="/renewal/">홈페이지 리뉴얼</a><a href="/tools/ad-pack/">광고 이미지와 상세페이지</a><a href="/tools/shorts/">짧은 영상</a><a href="/tools/ai-search/">AI 검색 노출 진단</a><a href="/#price">요금</a></nav>
 <nav aria-label="업종별"><b>업종별</b><a href="/homepage/hospital/">병원 홈페이지</a><a href="/homepage/company/">기업 홈페이지</a><a href="/homepage/pension/">펜션 홈페이지</a><a href="/homepage/academy/">학원 홈페이지</a><a href="/homepage/interior/">인테리어 홈페이지</a><a href="/homepage/law/">법률·세무 홈페이지</a><a href="/homepage/">업종별·지역별 전체</a></nav>
-<nav aria-label="무료 양식"><b>무료 양식</b><a href="/quote/">견적서</a><a href="/statement/">거래명세서</a><a href="/order/">발주서</a><a href="/copy/">복사해 쓰는 문구</a></nav>
+<nav aria-label="무료 양식"><b>무료 양식</b><a href="/quote/">견적서</a><a href="/statement/">거래명세서</a><a href="/order/">발주서</a><a href="/copy/">복사해 쓰는 문구</a><a href="/tools/risk/">위험성평가표</a><a href="/tools/review-reply/">리뷰 답글</a><a href="/tools/">무료 도구 전체</a></nav>
 <nav aria-label="생활정보"><b>생활정보</b><a href="/info/">생활정보 첫 화면</a><a href="/category/money/">돈·지원금</a><a href="/category/life/">생활 절차</a><a href="/category/baby/">임신·출산·육아</a><a href="/category/travel/">여행 준비</a><a href="/archive/">모든 글</a></nav>
 <nav aria-label="쿼릭"><b>쿼릭</b><a href="/about/">쿼릭 소개</a><a href="/contact/">문의</a><a href="/partner/">소개하고 10% 받기</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a></nav>
 <span class="big" aria-hidden="true">쿼릭</span>

@@ -1,0 +1,34 @@
+---
+layout: kit
+tool: ai-search
+pack: ai-search
+title: "AI 검색 노출 무료 진단, 챗GPT가 우리 가게를 말하나 | 쿼릭"
+description: "손님이 챗GPT에 물을 말 열 개를 바로 만들어 드립니다. 우리 가게 이름이 나오는지, 사이트의 어디가 막혀 있는지 진단표로 무료로 보내 드립니다."
+permalink: /tools/ai-search/
+stage: 1
+cta: "#start"
+cta_text: 무료 진단 받기
+---
+<section class="wl kh"><div class="w"><h1>챗GPT에 물으면<br>우리 가게가 나올까요?</h1><p class="ld">검색창 대신 AI에게 묻는 손님이 있습니다. 하는 일과 지역을 적으시면 손님이 물을 말 열 개가 나옵니다. 복사해서 챗GPT에 그대로 물어보세요.</p>
+<div class="kt"><form class="in" id="ai" onsubmit="return false"><label class="f">업종<select name="업종">{% for k in site.data.pack.ai-search.form.kinds %}<option>{{ k }}</option>{% endfor %}</select></label><label>하는 일<input name="일" maxlength="24" value="국밥"></label><label>지역<input name="지역" maxlength="16" value="전주"></label><label class="f">상호<input name="상호" maxlength="24" value="가나식당"></label><p class="f"><small>적은 내용은 이 화면 안에서만 쓰고 어디에도 보내지 않습니다.</small></p>
+<p class="f"><a class="b" href="#start" data-ev="aeo_ask">대신 물어봐 드릴까요?</a></p></form>
+<div class="out"><h2>손님이 AI에게 물을 말 열 개</h2><ol class="lst" id="q"></ol><p class="nt" id="cnt" role="status">물어보시고 우리 가게가 나온 줄에 표시해 보세요.</p></div></div></div></section>
+
+<section class="sec"><div class="w"><h2>이런 진단표를<br>보내 드립니다</h2><p class="ld">아래는 저희가 만든 가상 가게 두 곳을 실제로 점검한 결과입니다. 가상 가게라서 AI에게 묻는 일은 하지 않았습니다.</p>
+<div class="two">{% for g in site.data.aeo %}{% assign x = g[1] %}<div class="out"><h3>{{ x.name }}<small>가상 가게, {{ x.city }} {{ x.job }}</small></h3><p class="bigp">점검 {{ x.all }}가지 가운데 <b>{{ x.ok }}가지</b> 통과</p><ol class="fx">{% for f in x.fix %}<li><b>{{ f[0] }}</b><span>지금 {{ f[1] }}</span><p>{{ f[2] }}.</p></li>{% endfor %}</ol></div>{% endfor %}</div></div></section>
+
+<section class="sec soft"><div class="w"><h2>진단표에<br>들어가는 것</h2><ul class="rw"><li><b>손님이 물을 질문</b><p>업종과 지역에 맞춰 열 개를 만들고, 하나씩 AI에게 물어 우리 이름이 나오는지 적습니다</p></li><li><b>AI가 못 읽는 곳</b><p>로봇을 막은 설정, 그림 속에만 있는 가격, 빠진 지역과 연락처처럼 스무 가지를 봅니다</p></li><li><b>먼저 고칠 곳 다섯</b><p>급한 것부터 순서를 매기고, 어떻게 바꾸면 되는지 한 줄로 적습니다</p></li><li><b>잰 방법과 날짜</b><p>어느 AI에게 언제 몇 번 물었는지 적어 둡니다. 한 번 잰 결과라 다음에 물으면 달라질 수 있습니다</p></li></ul></div></section>
+
+<section class="sec"><div class="w"><h2>돈을 받고<br>하지 않는 일</h2><p class="ld">효과가 없다고 밝혀졌거나 손님에게 해가 되는 일은 권하지 않습니다.</p><ul class="rw">
+<li><b>llms.txt 파일 만들기</b><p>구글은 AI 답변에 나오려고 이 파일을 만들 필요가 없다고 안내합니다</p></li>
+<li><b>AI용 글 몇백 개 올리기</b><p>질문마다 비슷한 페이지를 찍어 내면 구글의 스팸 정책에 걸릴 수 있습니다</p></li>
+<li><b>가짜 후기와 언급 늘리기</b><p>손님을 속이는 일이고, 구글도 도움이 되지 않는다고 말합니다</p></li>
+<li><b>몇 번째로 나온다는 약속</b><p>어떤 가게를 말할지는 AI 회사가 정합니다. 누구도 약속할 수 없습니다</p></li></ul>
+<p class="src">근거로 삼은 안내<br><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">구글 검색 센터, AI 검색 안내</a><br><a href="https://developers.openai.com/api/docs/bots" rel="noopener">오픈AI, 챗GPT 검색 로봇 안내</a></p></div></section>
+<style>.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:clamp(36px,4.4vw,60px)}.out h3 small{display:block;font-size:16px;font-weight:400;color:var(--sub);margin-top:4px}.out .bigp{margin-top:16px;padding:14px 0;border:solid var(--ink);border-width:2px 0 1px;font-size:19px;font-weight:600}.bigp b{color:var(--red);font-size:1.25em}.fx li{padding:16px 0;border-bottom:1px solid var(--line)}.fx li:last-child{border:0}.fx b{display:block;font-size:17.5px;font-weight:600}.fx span{display:block;color:var(--sub);font-size:15.5px;margin-top:2px}.fx p{margin-top:4px;font-size:16px}#q li>span{display:flex;gap:16px;align-items:center}#q label{display:flex;gap:7px;align-items:center;min-height:44px;font-size:15.5px;font-weight:600;cursor:pointer;white-space:nowrap}#q label input{width:20px;height:20px;min-height:0;accent-color:var(--red)}@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){#q li{grid-template-columns:minmax(0,1fr)}}</style>
+<script src="/assets/t/aeo.js?v={{ site.time | date: '%s' }}"></script>
+<script>
+(function(){var f=K.$("#ai"),L=K.$("#q"),C=K.$("#cnt"),셈=function(){var n=K.$$(":checked",L).length;C.innerHTML=n?"열 번 물어서 <b>"+n+"번</b> 나왔습니다. AI의 답은 물을 때마다 달라질 수 있습니다.":"물어보시고 우리 가게가 나온 줄에 표시해 보세요."};
+function 그리기(){var d=new FormData(f);L.innerHTML=qAeo.질문({업종:d.get("업종"),일:d.get("일"),지역:d.get("지역"),상호:d.get("상호")}).map(function(q,i){return"<li><p>"+K.e(q)+'</p><span><button type="button" class="mini">'+(i+1)+'번 복사</button><label><input type="checkbox">나왔어요</label></span></li>'}).join("");셈()}
+f.addEventListener("input",그리기);f.addEventListener("change",function(){K.ev("aeo_fill")});L.addEventListener("click",function(e){var b=e.target;if(b.matches(".mini")){K.복사(K.$("p",b.closest("li")).textContent,b);K.ev("aeo_copy")}});L.addEventListener("change",셈);그리기()})();
+</script>
