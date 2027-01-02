@@ -84,7 +84,7 @@ image_h: 1067
 - [대전광역시: 임신·출산 행복꾸러미 맘편한KTX 바로가기 →](https://daejeon.go.kr/djbaby/contentsHtmlView.do?menuSeq=7381)
 
 같이 보면 좋은 글:
-- [아이돌봄서비스 한 달 40시간, 같은 시간인데 본인부담금은 왜 7만 원에서 51만 원까지?](/childcare-service-support-types-and-copayment-2026/)
+- [아이돌봄 요금은 5% 올랐는데, 2018년생 본인부담금은 왜 줄었을까?](/childcare-service-support-types-and-copayment-2026/)
 - [어린이집 보육료 전환, 15일 기준으로 달라지는 돈은?](/childcare-subsidy-vs-home-childrearing-allowance-switch/)
 - [신생아 특례대출 최대 4억인데, 2027년 순자산 기준은?](/newborn-special-didimdol-buteommok-loan-2026/)
 
